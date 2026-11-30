@@ -1,6 +1,294 @@
 {
- "updated": "2026-11-30T01:02:23+00:00",
+ "updated": "2026-11-30T04:03:22+00:00",
  "articles": [
+  {
+   "title": "‘Hasır Dünya’nın öyküleri",
+   "link": "https://www.birgun.net/makale/hasir-dunyanin-oykuleri-749141",
+   "author": "Uğur Kutay",
+   "date": "2026-11-30T05:00:00+03:00",
+   "photo": "https://static.birgun.net/resim/yazar-profil/2019/08/04/ugur-kutay-395-4.jpg",
+   "source": "BirGün"
+  },
+  {
+   "title": "Hastane patronları faturayı doktorlara kesiyor",
+   "link": "https://www.birgun.net/makale/hastane-patronlari-faturayi-doktorlara-kesiyor-749143",
+   "author": "Osman Öztürk",
+   "date": "2026-11-30T05:00:00+03:00",
+   "photo": "https://static.birgun.net/resim/profile/2023/07/31/osman-ozturk.jpeg",
+   "source": "BirGün"
+  },
+  {
+   "title": "Bilal’e sandalye, iktidara koltuk!",
+   "link": "https://www.birgun.net/makale/bilale-sandalye-iktidara-koltuk-749145",
+   "author": "Yaşar Aydın",
+   "date": "2026-11-30T05:00:00+03:00",
+   "photo": "https://static.birgun.net/resim/yazar-profil/2021/05/17/yasar-aydin-941-4.jpg",
+   "source": "BirGün"
+  },
+  {
+   "title": "“Fon vurgunu” için basın toplantısı öyle olmaz",
+   "link": "https://www.birgun.net/makale/fon-vurgunu-icin-basin-toplantisi-oyle-olmaz-749147",
+   "author": "Faruk Bildirici",
+   "date": "2026-11-30T05:00:00+03:00",
+   "photo": "https://static.birgun.net/resim/yazar-profil/2022/01/31/medya-ombudsmani-faruk-bildirici-967-4.jpg",
+   "source": "BirGün"
+  },
+  {
+   "title": "Bir mitingin dersleri: DİSK’in ruhu Kartal’daydı!",
+   "link": "https://www.birgun.net/makale/bir-mitingin-dersleri-diskin-ruhu-kartaldaydi-749146",
+   "author": "Aziz Çelik",
+   "date": "2026-11-30T05:00:00+03:00",
+   "photo": "https://static.birgun.net/resim/yazar-profil/2019/08/04/aziz-celik-311-4.jpg",
+   "source": "BirGün"
+  },
+  {
+   "title": "Yalnız değiliz, yan yanayız",
+   "link": "https://www.birgun.net/makale/yalniz-degiliz-yan-yanayiz-749155",
+   "author": "Semra Kardeşoğlu",
+   "date": "2026-11-30T05:00:00+03:00",
+   "photo": "https://static.birgun.net/resim/profile/2025/01/03/semra-kardesoglu.jpg",
+   "source": "BirGün"
+  },
+  {
+   "title": "Savaşan zihin",
+   "link": "https://www.birgun.net/makale/savasan-zihin-749144",
+   "author": "Selçuk Candansayar",
+   "date": "2026-11-30T05:00:00+03:00",
+   "photo": "https://static.birgun.net/resim/profile/2024/02/20/selcuk-candansayar.jpg",
+   "source": "BirGün"
+  },
+  {
+   "title": "Etikette Başka, Kasada Başka Fiyat! Tüketici Ne Yapmalı?",
+   "link": "https://www.nefes.com.tr/yazarlar/damla-turgutlu-soybas/etikette-baska-kasada-baska-fiyat-tuketici-ne-yapmali-167762",
+   "author": "Damla Turgutlu Soybas",
+   "date": "2026-11-30T05:00:00+03:00",
+   "photo": "https://img.nefes.com.tr/rcman/Cw150h84q95gc/storage/files/images/2026/11/18/damla-turgutlu-soybas-ihni.jpg",
+   "source": "Nefes"
+  },
+  {
+   "title": "Sevgiyi bile hakaret sanıyoruz",
+   "link": "https://www.nefes.com.tr/yazarlar/memduh-bayraktaroglu/sevgiyi-bile-hakaret-saniyoruz-167765",
+   "author": "Memduh Bayraktaroglu",
+   "date": "2026-11-30T05:00:00+03:00",
+   "photo": "https://img.nefes.com.tr/rcman/Cw150h84q95gc/storage/files/images/2026/11/18/memduh-bayraktaroglu-a5bz.jpg",
+   "source": "Nefes"
+  },
+  {
+   "title": "Demokrasi ve hukuk devleti ne halde?",
+   "link": "https://www.nefes.com.tr/yazarlar/deniz-zeyrek/demokrasi-ve-hukuk-devleti-ne-halde-167766",
+   "author": "Deniz Zeyrek",
+   "date": "2026-11-30T05:00:00+03:00",
+   "photo": "https://img.nefes.com.tr/rcman/Cw150h84q95gc/storage/files/images/2026/11/18/deniz-zeyrek-oyfs.jpg",
+   "source": "Nefes"
+  },
+  {
+   "title": "Döviz rezervi suyunu çekti!",
+   "link": "https://www.nefes.com.tr/yazarlar/murat-muratoglu/doviz-rezervi-suyunu-cekti-167769",
+   "author": "Murat Muratoglu",
+   "date": "2026-11-30T05:00:00+03:00",
+   "photo": "https://img.nefes.com.tr/rcman/Cw150h84q95gc/storage/files/images/2026/11/18/murat-muratoglu-sghq.jpg",
+   "source": "Nefes"
+  },
+  {
+   "title": "Üç bakan ikna edemedi. AKP Grubu’nda ‘Fatma’ meselesi!",
+   "link": "https://www.nefes.com.tr/yazarlar/nuray-babacan/uc-bakan-ikna-edemedi-akp-grubunda-fatma-meselesi-167770",
+   "author": "Nuray Babacan",
+   "date": "2026-11-30T05:00:00+03:00",
+   "photo": "https://img.nefes.com.tr/rcman/Cw150h84q95gc/storage/files/images/2026/11/18/nuray-babacan-kvda.jpg",
+   "source": "Nefes"
+  },
+  {
+   "title": "Sonradan olma sağcılar!",
+   "link": "https://www.nefes.com.tr/yazarlar/umit-zileli/sonradan-olma-sagcilar-167772",
+   "author": "Umit Zileli",
+   "date": "2026-11-30T05:00:00+03:00",
+   "photo": "https://img.nefes.com.tr/rcman/Cw150h84q95gc/storage/files/images/2026/11/18/umit-zileli-opup.jpg",
+   "source": "Nefes"
+  },
+  {
+   "title": "Fenerbahçe ablukası",
+   "link": "https://www.nefes.com.tr/yazarlar/argun-darici/fenerbahce-ablukasi-167773",
+   "author": "Argun Darici",
+   "date": "2026-11-30T05:00:00+03:00",
+   "photo": "https://img.nefes.com.tr/rcman/Cw150h84q95gc/storage/files/images/2026/11/18/argun-darici-ifdd.jpg",
+   "source": "Nefes"
+  },
+  {
+   "title": "TFF artık buna engel olmalıdır",
+   "link": "https://www.sozcu.com.tr/tff-artik-buna-engel-olmalidir-p385412",
+   "author": "Burak Özcan",
+   "date": "2026-11-30T04:03:22+00:00",
+   "photo": "https://sozcu01.sozcucdn.com/sozcu/production/uploads/images/2026/4/whatsappimage20260422at120733removebgpreviewpng-hwgTC_8OnkeDv-Ar_acSuA.png",
+   "source": "Sözcü"
+  },
+  {
+   "title": "Rum Kesimi’nde sansürlenen cümlem…",
+   "link": "https://www.milliyet.com.tr/yazarlar/ozay-sendir/rum-kesiminde-sansurlenen-cumlem-7710611",
+   "author": "Özay Şendir",
+   "date": "2026-11-30T04:03:22+00:00",
+   "source": "Milliyet"
+  },
+  {
+   "title": "Özel ne derse ne olur?..",
+   "link": "https://www.milliyet.com.tr/yazarlar/tunca-bengin/ozel-ne-derse-ne-olur-7710627",
+   "author": "Tunca Bengin",
+   "date": "2026-11-30T04:03:22+00:00",
+   "source": "Milliyet"
+  },
+  {
+   "title": "GSS borcuna af, prim teşvikine uzatma geliyor",
+   "link": "https://www.milliyet.com.tr/yazarlar/cem-kilic/gss-borcuna-af-prim-tesvikine-uzatma-geliyor-7710592",
+   "author": "Cem Kılıç",
+   "date": "2026-11-30T04:03:22+00:00",
+   "source": "Milliyet"
+  },
+  {
+   "title": "Bütçe görüşmeleri Meclis’i hareketlendirecek",
+   "link": "https://www.milliyet.com.tr/yazarlar/didem-ozel-tumer/butce-gorusmeleri-meclisi-hareketlendirecek-7710691",
+   "author": "Didem Özel Tümer",
+   "date": "2026-11-30T04:03:22+00:00",
+   "source": "Milliyet"
+  },
+  {
+   "title": "Siber tehditler ve yeni düşmanlar",
+   "link": "https://www.milliyet.com.tr/yazarlar/abdullah-karakus/siber-tehditler-ve-yeni-dusmanlar-7710604",
+   "author": "Abdullah Karakuş",
+   "date": "2026-11-30T04:03:22+00:00",
+   "source": "Milliyet"
+  },
+  {
+   "title": "Avrupa’nın ‘değerlerine’ yeni bir bakış!",
+   "link": "https://www.milliyet.com.tr/yazarlar/hakki-ocal/avrupanin-degerlerine-yeni-bir-bakis-7710624",
+   "author": "Hakkı Öcal",
+   "date": "2026-11-30T04:03:22+00:00",
+   "source": "Milliyet"
+  },
+  {
+   "title": "Tabak kırmayanlara müzik rotası",
+   "link": "https://www.milliyet.com.tr/yazarlar/asu-maro/tabak-kirmayanlara-muzik-rotasi-7710612",
+   "author": "Asu Maro",
+   "date": "2026-11-30T04:03:22+00:00",
+   "source": "Milliyet"
+  },
+  {
+   "title": "Tabağımızdaki gizli savunma kalkanları",
+   "link": "https://www.milliyet.com.tr/yazarlar/dr-demet-erciyes/tabagimizdaki-gizli-savunma-kalkanlari-7710589",
+   "author": "Dr. Demet Erciyes",
+   "date": "2026-11-30T04:03:22+00:00",
+   "source": "Milliyet"
+  },
+  {
+   "title": "Kesin karar yok tartışması var!",
+   "link": "https://www.milliyet.com.tr/yazarlar/levent-koprulu/kesin-karar-yok-tartismasi-var-7710687",
+   "author": "Levent Köprülü",
+   "date": "2026-11-30T04:03:22+00:00",
+   "source": "Milliyet"
+  },
+  {
+   "title": "Eğitim ve Doğurganlık İlişkisinde Ezberler Bozuluyor",
+   "link": "https://www.milliyet.com.tr/yazarlar/prof-dr-mahmut-ozer/egitim-ve-dogurganlik-iliskisinde-ezberler-bozuluyor-7710525",
+   "author": "Prof. Dr. Mahmut Özer",
+   "date": "2026-11-30T04:03:22+00:00",
+   "source": "Milliyet"
+  },
+  {
+   "title": "Altılı ganyanda bugün (30 Kasım)",
+   "link": "https://www.milliyet.com.tr/skorer/afsin-yakuboglu/altili-ganyanda-bugun-30-kasim-7710617",
+   "author": "Afşın Yakuboğlu",
+   "date": "2026-11-30T04:03:22+00:00",
+   "source": "Milliyet"
+  },
+  {
+   "title": "Anahtar savunma",
+   "link": "https://www.milliyet.com.tr/skorer/bilal-mese/anahtar-savunma-7710590",
+   "author": "Bilal Meşe",
+   "date": "2026-11-30T04:03:22+00:00",
+   "source": "Milliyet"
+  },
+  {
+   "title": "Greenwood sihiri",
+   "link": "https://www.milliyet.com.tr/skorer/halil-ozer/greenwood-sihiri-7710610",
+   "author": "Halil Özer",
+   "date": "2026-11-30T04:03:22+00:00",
+   "source": "Milliyet"
+  },
+  {
+   "title": "Üç gol her şeyi örtmesin",
+   "link": "https://www.milliyet.com.tr/skorer/tayfun-bayindir/uc-gol-her-seyi-ortmesin-7710601",
+   "author": "Tayfun Bayındır",
+   "date": "2026-11-30T04:03:22+00:00",
+   "source": "Milliyet"
+  },
+  {
+   "title": "Kartal’ın test maçı",
+   "link": "https://www.milliyet.com.tr/skorer/mert-aydin/kartalin-test-maci-7710593",
+   "author": "Mert Aydın",
+   "date": "2026-11-30T04:03:22+00:00",
+   "source": "Milliyet"
+  },
+  {
+   "title": "Emre Belözoğlu direnmeyi öğretebilecek mi?",
+   "link": "https://www.milliyet.com.tr/skorer/uzay-gokerman/emre-belozoglu-direnmeyi-ogretebilecek-mi-7710620",
+   "author": "Uzay Gökerman",
+   "date": "2026-11-30T04:03:22+00:00",
+   "source": "Milliyet"
+  },
+  {
+   "title": "Favorisi yok",
+   "link": "https://www.milliyet.com.tr/skorer/osman-senher/favorisi-yok-7710591",
+   "author": "Osman Şenher",
+   "date": "2026-11-30T04:03:22+00:00",
+   "source": "Milliyet"
+  },
+  {
+   "title": "Titreye titreye",
+   "link": "https://www.milliyet.com.tr/skorer/attila-gokce/titreye-titreye-7710588",
+   "author": "Attila Gökçe",
+   "date": "2026-11-30T04:03:22+00:00",
+   "source": "Milliyet"
+  },
+  {
+   "title": "Asıl sizin bir özür borcunuz var!",
+   "link": "https://www.aksam.com.tr/yazarlar/hikmet-genc/asil-sizin-bir-ozur-borcunuz-var/haber-1718437",
+   "author": "Hikmet Genç",
+   "date": "2026-11-30T04:03:22+00:00",
+   "source": "Akşam"
+  },
+  {
+   "title": "Başı bozuk linç çetesi",
+   "link": "https://www.aksam.com.tr/yazarlar/kurtulus-tayiz/basi-bozuk-linc-cetesi/haber-1718441",
+   "author": "Kurtuluş Tayiz",
+   "date": "2026-11-30T04:03:22+00:00",
+   "source": "Akşam"
+  },
+  {
+   "title": "Asıl anlatılması gereken",
+   "link": "https://www.aksam.com.tr/yazarlar/taceddin-kutay/asil-anlatilmasi-gereken/haber-1718440",
+   "author": "Taceddin Kutay",
+   "date": "2026-11-30T04:03:22+00:00",
+   "source": "Akşam"
+  },
+  {
+   "title": "Beşiktaş ve karakter",
+   "link": "https://www.aksam.com.tr/yazarlar/oguzhan-bilgin/besiktas-ve-karakter/haber-1718439",
+   "author": "Oğuzhan Bilgin",
+   "date": "2026-11-30T04:03:22+00:00",
+   "source": "Akşam"
+  },
+  {
+   "title": "Bütün mesele ilk gol",
+   "link": "https://www.aksam.com.tr/yazarlar/engin-verel/butun-mesele-ilk-gol/haber-1718472",
+   "author": "Engin Verel",
+   "date": "2026-11-30T04:03:22+00:00",
+   "source": "Akşam"
+  },
+  {
+   "title": "Asgari ücret görüşmeleri ne zaman başlar?",
+   "link": "https://www.aksam.com.tr/yazarlar/tarkan-zengin/asgari-ucret-gorusmeleri-ne-zaman-baslar/haber-1718438",
+   "author": "Tarkan Zengin",
+   "date": "2026-11-30T04:03:22+00:00",
+   "source": "Akşam"
+  },
   {
    "title": "Başkasının hayatında yaşamak",
    "link": "https://www.yenisafak.com/yazarlar/gokhan-ozcan/baskasinin-hayatinda-yasamak-4877824",
@@ -70,6 +358,48 @@
    "author": "Turgay Yerlikaya",
    "date": "2026-11-30T04:00:00+03:00",
    "source": "Yeni Şafak"
+  },
+  {
+   "title": "Sigorta hasar çeteleri ile çalışan oto tamirhanelerine yakın takip",
+   "link": "https://www.hurriyet.com.tr/yazarlar/noyan-dogan/sigorta-hasar-ceteleri-ile-calisan-oto-tamirhanelerine-yakin-takip-43395578",
+   "author": "Noyan Doğan",
+   "date": "2026-11-30T03:29:52+00:00",
+   "source": "Hürriyet"
+  },
+  {
+   "title": "Güzellik ağır işten muafiyet belgesi mi",
+   "link": "https://www.hurriyet.com.tr/yazarlar/fulya-soybas/guzellik-agir-isten-muafiyet-belgesi-mi-43395567",
+   "author": "Fulya Soybaş",
+   "date": "2026-11-30T03:29:00+00:00",
+   "source": "Hürriyet"
+  },
+  {
+   "title": "Yeni Parti komisyona katılmazsa ne olur",
+   "link": "https://www.hurriyet.com.tr/yazarlar/fatih-cekirge/yeni-parti-komisyona-katilmazsa-ne-olur-43395588",
+   "author": "Fatih ÇEKİRGE",
+   "date": "2026-11-30T03:28:14+00:00",
+   "source": "Hürriyet"
+  },
+  {
+   "title": "Özgür Özel’e iktidardan teşekkür",
+   "link": "https://www.hurriyet.com.tr/yazarlar/abdulkadir-selvi/ozgur-ozele-iktidardan-tesekkur-43395559",
+   "author": "Abdulkadir SELVİ",
+   "date": "2026-11-30T03:27:44+00:00",
+   "source": "Hürriyet"
+  },
+  {
+   "title": "Turizm ‘COP’tu mu?",
+   "link": "https://www.hurriyet.com.tr/yazarlar/salim-uzun/turizm-coptu-mu-43395536",
+   "author": "Salim Uzun",
+   "date": "2026-11-30T03:16:00+00:00",
+   "source": "Hürriyet"
+  },
+  {
+   "title": "Türk dünyasına arabuluculuk konvansiyonu… Hukukta sınırlar kalkıyor mu",
+   "link": "https://www.hurriyet.com.tr/yazarlar/oya-armutcu/turk-dunyasina-arabuluculuk-konvansiyonu-hukukta-sinirlar-kalkiyor-mu-43395590",
+   "author": "Oya ARMUTÇU",
+   "date": "2026-11-30T02:04:24+00:00",
+   "source": "Hürriyet"
   },
   {
    "title": "Karadelik yama tutmaz",
