@@ -1,6 +1,153 @@
 {
- "updated": "2026-12-01T22:38:50+00:00",
+ "updated": "2026-12-02T01:49:09+00:00",
  "articles": [
+  {
+   "title": "Haliç’in etrafı açılıyor",
+   "link": "https://www.yenisafak.com/yazarlar/mustafa-kutlu/halicin-etrafi-aciliyor-4878668",
+   "author": "Mustafa Kutlu",
+   "date": "2026-12-02T04:00:00+03:00",
+   "source": "Yeni Şafak"
+  },
+  {
+   "title": "Hayatın olağan akışı",
+   "link": "https://www.yenisafak.com/yazarlar/ersin-celik/hayatin-olagan-akisi-4878672",
+   "author": "Ersin Çelik",
+   "date": "2026-12-02T04:00:00+03:00",
+   "source": "Yeni Şafak"
+  },
+  {
+   "title": "Ricâlu’l-Fecr",
+   "link": "https://www.yenisafak.com/yazarlar/taha-kilinc/ricalul-fecr-4878704",
+   "author": "Taha Kılınç",
+   "date": "2026-12-02T04:00:00+03:00",
+   "source": "Yeni Şafak"
+  },
+  {
+   "title": "Mustafa Öztürk Hocaefendi ve şakirtleri",
+   "link": "https://www.yenisafak.com/yazarlar/yasin-aktay/mustafa-ozturk-hocaefendi-ve-sakirtleri-4878699",
+   "author": "Yasin Aktay",
+   "date": "2026-12-02T04:00:00+03:00",
+   "source": "Yeni Şafak"
+  },
+  {
+   "title": "İş hayatında yapay zekâ yetmiyor, insan şart",
+   "link": "https://www.yenisafak.com/yazarlar/yasar-sungu/is-hayatinda-yapay-zeka-yetmiyor-insan-sart-4878675",
+   "author": "Yaşar Süngü",
+   "date": "2026-12-02T04:00:00+03:00",
+   "source": "Yeni Şafak"
+  },
+  {
+   "title": "Türkiye Kongo değil!",
+   "link": "https://www.yenisafak.com/yazarlar/huseyin-likoglu/turkiye-kongo-degil-4878696",
+   "author": "Hüseyin Likoğlu",
+   "date": "2026-12-02T04:00:00+03:00",
+   "source": "Yeni Şafak"
+  },
+  {
+   "title": "İngiltere ve Avrupa, seçim sonuçlarını ‘ayarlamak’ için ‘Ayı’yı dürtüyor…",
+   "link": "https://www.yenisafak.com/yazarlar/nedret-ersanel/ingiltere-ve-avrupa-secim-sonuclarini-ayarlamak-icin-ayiyi-durtuyor-4878688",
+   "author": "Nedret Ersanel",
+   "date": "2026-12-02T04:00:00+03:00",
+   "source": "Yeni Şafak"
+  },
+  {
+   "title": "Bu fırsat kaçmamalı",
+   "link": "https://www.yenisafak.com/yazarlar/ali-kemal-yazici/bu-firsat-kacmamali-4878712",
+   "author": "Ali Kemal Yazıcı",
+   "date": "2026-12-02T04:00:00+03:00",
+   "source": "Yeni Şafak"
+  },
+  {
+   "title": "Mekke anlaşması ve güvenliğin bölgeselleşmesi",
+   "link": "https://www.yenisafak.com/yazarlar/kadir-ustun/mekke-anlasmasi-ve-guvenligin-bolgesellesmesi-4878683",
+   "author": "Kadir Üstün",
+   "date": "2026-12-02T04:00:00+03:00",
+   "source": "Yeni Şafak"
+  },
+  {
+   "title": "Ekran zorbalığı",
+   "link": "https://www.yenisafak.com/yazarlar/ozgur-bayram-soylu/ekran-zorbaligi-4878678",
+   "author": "Özgür Bayram Soylu",
+   "date": "2026-12-02T04:00:00+03:00",
+   "source": "Yeni Şafak"
+  },
+  {
+   "title": "Başarı mı sınav mı?",
+   "link": "https://www.cumhuriyet.com.tr/yazarlar/tugrul-aksar/342-milyon-dolarlik-yayin-ihalesi-surdurulebilir-hale-gelirse-anlam-kazanir-basari-mi-sinav-mi-2561205",
+   "author": "Tuğrul Akşar",
+   "date": "2026-12-02T01:49:09+00:00",
+   "source": "Cumhuriyet"
+  },
+  {
+   "title": "Yanlış strateji, yanlış siyaset!",
+   "link": "https://www.cumhuriyet.com.tr/yazarlar/zulal-kalkandelen/yanlis-strateji-yanlis-siyaset-2561200",
+   "author": "Zülal Kalkandelen",
+   "date": "2026-12-02T01:49:09+00:00",
+   "source": "Cumhuriyet"
+  },
+  {
+   "title": "Dört önemli konu",
+   "link": "https://www.cumhuriyet.com.tr/yazarlar/baris-pehlivan/dort-onemli-konu-2561199",
+   "author": "Barış Pehlivan",
+   "date": "2026-12-02T01:49:09+00:00",
+   "source": "Cumhuriyet"
+  },
+  {
+   "title": "Çöküş geliyorum demiş!",
+   "link": "https://www.cumhuriyet.com.tr/yazarlar/arif-kizilyalin/cokus-geliyorum-demis-2561203",
+   "author": "Arif Kızılyalın",
+   "date": "2026-12-02T01:49:09+00:00",
+   "source": "Cumhuriyet"
+  },
+  {
+   "title": "Belediye başkanışehremini",
+   "link": "https://www.cumhuriyet.com.tr/yazarlar/oztin-akguc/belediye-baskanisehremini-2561204",
+   "author": "Öztin Akgüç",
+   "date": "2026-12-02T01:49:09+00:00",
+   "source": "Cumhuriyet"
+  },
+  {
+   "title": "Kitaplarım-çocuklarım",
+   "link": "https://www.cumhuriyet.com.tr/yazarlar/evin-ilyasoglu/kitaplarim-cocuklarim-2561206",
+   "author": "Evin İlyasoğlu",
+   "date": "2026-12-02T01:49:09+00:00",
+   "source": "Cumhuriyet"
+  },
+  {
+   "title": "Irak ‘Oryantalist federasyonu’nda görev tamamlandı mı?",
+   "link": "https://www.cumhuriyet.com.tr/yazarlar/deniz-tansi/irak-oryantalist-federasyonu-nda-gorev-tamamlandi-mi-2561198",
+   "author": "Deniz Tansi",
+   "date": "2026-12-02T01:49:09+00:00",
+   "source": "Cumhuriyet"
+  },
+  {
+   "title": "Kıbrıs: İki devletli çözüm",
+   "link": "https://www.cumhuriyet.com.tr/yazarlar/ahmet-suha-umar/kibris-iki-devletli-cozum-2561201",
+   "author": "Ahmet Süha Umar",
+   "date": "2026-12-02T01:49:09+00:00",
+   "source": "Cumhuriyet"
+  },
+  {
+   "title": "Ege’de barış ve refah moratoryumu - Şükrü Elekdağ",
+   "link": "https://www.cumhuriyet.com.tr/yazarlar/olaylar-ve-gorusler/ege-de-baris-ve-refah-moratoryumu-sukru-elekdag-2561195",
+   "author": "Olaylar Ve Görüşler",
+   "date": "2026-12-02T01:49:09+00:00",
+   "source": "Cumhuriyet"
+  },
+  {
+   "title": "Bir özrün düşündürdükleri - Metin Devrim",
+   "link": "https://www.cumhuriyet.com.tr/yazarlar/olaylar-ve-gorusler/bir-ozrun-dusundurdukleri-metin-devrim-2561196",
+   "author": "Olaylar Ve Görüşler",
+   "date": "2026-12-02T01:49:09+00:00",
+   "source": "Cumhuriyet"
+  },
+  {
+   "title": "Son çıkış! - Ekrem Demiröz",
+   "link": "https://www.cumhuriyet.com.tr/yazarlar/olaylar-ve-gorusler/son-cikis-ekrem-demiroz-2561197",
+   "author": "Olaylar Ve Görüşler",
+   "date": "2026-12-02T01:49:09+00:00",
+   "source": "Cumhuriyet"
+  },
   {
    "title": "Kaderin terkibi",
    "link": "https://www.haberturk.com/ozel-icerikler/muhsin-kizilkaya-2291/3931638-kaderin-terkibi",
