@@ -1,6 +1,116 @@
 {
- "updated": "2026-12-02T19:51:31+00:00",
+ "updated": "2026-12-02T22:45:18+00:00",
  "articles": [
+  {
+   "title": "Az gittik, uz gittik, bir de baktık ki!",
+   "link": "https://t24.com.tr/yazarlar/mehmet-y-yilmaz/az-gittik-uz-gittik-bir-de-baktik-ki,60173",
+   "author": "Mehmet Y Yilmaz",
+   "date": "2026-12-02T22:45:18+00:00",
+   "photo": "https://media-cdn.t24.com.tr/media/library/2026/12/b85c6bcc-4384-42a2-8eb9-202334b32187.webp",
+   "source": "T24"
+  },
+  {
+   "title": "Direnme hakkı, diploma ve adaylık ihtimalleri",
+   "link": "https://t24.com.tr/yazarlar/gokcer-tahincioglu-yuzlesme/direnme-hakki-diploma-ve-adaylik-ihtimalleri,60164",
+   "author": "Gokcer Tahincioglu Yuzlesme",
+   "date": "2026-12-02T22:45:18+00:00",
+   "photo": "https://media-cdn.t24.com.tr/media/library/2026/12/295cb423-9e00-42f5-aad5-d641e0e1e284.webp",
+   "source": "T24"
+  },
+  {
+   "title": "Gazetecilik ne zaman suçtur, ne zaman rant kapısıdır?",
+   "link": "https://t24.com.tr/yazarlar/mine-sogut/gazetecilik-ne-zaman-suctur-ne-zaman-rant-kapisidir,60169",
+   "author": "Mine Sogut",
+   "date": "2026-12-02T22:45:18+00:00",
+   "photo": "https://media-cdn.t24.com.tr/media/library/2026/12/239409c8-ba8c-4d50-bf84-f0bcd84dcf23.webp",
+   "source": "T24"
+  },
+  {
+   "title": "“Parlamenter sisteme dönelim” diyenlerin oranı 2022’den beri en yüksek düzeye çıktı",
+   "link": "https://t24.com.tr/yazarlar/ertugrul-ozkok/parlamenter-sisteme-donelim-diyenlerin-orani-2022den-beri-en-yuksek-duzeye-cikti,60170",
+   "author": "Ertugrul Ozkok",
+   "date": "2026-12-02T22:45:18+00:00",
+   "photo": "https://media-cdn.t24.com.tr/media/library/2026/12/5feb38fb-f7f2-4ace-9e8e-3b1b7625f6c3.webp",
+   "source": "T24"
+  },
+  {
+   "title": "ODTÜ dış mihrakların oyununu bozdu!",
+   "link": "https://t24.com.tr/yazarlar/sengun-kilic/odtu-dis-mihraklarin-oyununu-bozdu,60174",
+   "author": "Sengun Kilic",
+   "date": "2026-12-02T22:45:18+00:00",
+   "photo": "https://media-cdn.t24.com.tr/media/library/2026/12/d2f6316f-b7bf-4fed-ae66-bddd8478a454.webp",
+   "source": "T24"
+  },
+  {
+   "title": "Otoriterlerin enternasyonali, demokrasinin arayışı",
+   "link": "https://t24.com.tr/yazarlar/haluk-tukel/otoriterlerin-enternasyonali-demokrasinin-arayisi,60172",
+   "author": "Haluk Tukel",
+   "date": "2026-12-02T22:45:18+00:00",
+   "photo": "https://media-cdn.t24.com.tr/media/library/2026/12/f119599f-cb6d-4874-bf32-b0c91288f5a7.webp",
+   "source": "T24"
+  },
+  {
+   "title": "Slopaganda ve human bize ne söylüyor?",
+   "link": "https://t24.com.tr/yazarlar/yasemin-giritli-inceoglu/slopaganda-ve-human-bize-ne-soyluyor,60175",
+   "author": "Yasemin Giritli Inceoglu",
+   "date": "2026-12-02T22:45:18+00:00",
+   "photo": "https://media-cdn.t24.com.tr/media/library/2026/12/2415826d-5c77-40d8-8021-4f5f3abf8daf.webp",
+   "source": "T24"
+  },
+  {
+   "title": "Çin’de bir Şenjin (申京) fenomeni nüveleniyor...",
+   "link": "https://t24.com.tr/yazarlar/cevdet-kadri-kirimli/cinde-bir-senjin-fenomeni-nuveleniyor,60165",
+   "author": "Cevdet Kadri Kirimli",
+   "date": "2026-12-02T22:45:18+00:00",
+   "photo": "https://media-cdn.t24.com.tr/media/library/2026/12/b1483500-1960-48ed-b4ca-23961d8ed77b.webp",
+   "source": "T24"
+  },
+  {
+   "title": "Kıbrıs’ta adaletsizliğin yeni adı: Schengen",
+   "link": "https://t24.com.tr/yazarlar/zeynel-lule/kibrista-adaletsizligin-yeni-adi-schengen,60171",
+   "author": "Zeynel Lule",
+   "date": "2026-12-02T22:45:18+00:00",
+   "photo": "https://media-cdn.t24.com.tr/media/library/2026/12/5b38da06-0053-4174-8108-aa0366a3aa5e.webp",
+   "source": "T24"
+  },
+  {
+   "title": "Kapalıçarşı’da 26 yıldır esnaflık yapan Emin Yakışık: Çukur Han'da geçti ömrümüz, sonrasını düşünemiyorum",
+   "link": "https://t24.com.tr/yazarlar/asli-atasoy/kapalicarsida-26-yildir-esnaflik-yapan-emin-yakisik-cukur-han-da-gecti-omrumuz-sonrasini-dusunemiyorum,60167",
+   "author": "Asli Atasoy",
+   "date": "2026-12-02T22:45:18+00:00",
+   "photo": "https://media-cdn.t24.com.tr/media/library/2026/12/d2b284d1-2f09-4eeb-9902-97f1baf211a7.webp",
+   "source": "T24"
+  },
+  {
+   "title": "Çanakkale Savaşı ve ‘serbest şehit ekonomisi’",
+   "link": "https://t24.com.tr/yazarlar/gursel-goncu/canakkale-savasi-ve-serbest-sehit-ekonomisi,60168",
+   "author": "Gursel Goncu",
+   "date": "2026-12-02T22:45:18+00:00",
+   "photo": "https://media-cdn.t24.com.tr/media/library/2026/12/c63c6fa1-937a-4844-8395-164cc5101a33.webp",
+   "source": "T24"
+  },
+  {
+   "title": "Sanatçının yapıtı üzerine söz hakkı (2): “Domestik nesne”, özerklik, statü...",
+   "link": "https://t24.com.tr/yazarlar/umit-inatci/sanatcinin-yapiti-uzerine-soz-hakki-2-domestik-nesne-ozerklik-statu,60166",
+   "author": "Umit Inatci",
+   "date": "2026-12-02T22:45:18+00:00",
+   "photo": "https://media-cdn.t24.com.tr/media/library/2026/12/da7dc6eb-90f3-4c98-951e-a425171efb8c.webp",
+   "source": "T24"
+  },
+  {
+   "title": "Çocuğu okula giden aileye devlet desteği",
+   "link": "https://www.hurriyet.com.tr/yazarlar/noyan-dogan/cocugu-okula-giden-aileye-devlet-destegi-43399248",
+   "author": "Noyan Doğan",
+   "date": "2026-12-02T21:19:01+00:00",
+   "source": "Hürriyet"
+  },
+  {
+   "title": "Kadının adı yok",
+   "link": "https://www.hurriyet.com.tr/yazarlar/fulya-soybas/kadinin-adi-yok-43399245",
+   "author": "Fulya Soybaş",
+   "date": "2026-12-02T21:14:01+00:00",
+   "source": "Hürriyet"
+  },
   {
    "title": "Amacı dışındaki aparat futbola verilen para",
    "link": "https://www.birgun.net/makale/amaci-disindaki-aparat-futbola-verilen-para-749788",
