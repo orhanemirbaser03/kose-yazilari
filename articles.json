@@ -1,6 +1,286 @@
 {
- "updated": "2026-12-06T00:57:23+00:00",
+ "updated": "2026-12-06T03:53:45+00:00",
  "articles": [
+  {
+   "title": "Üniversite demeye…",
+   "link": "https://www.birgun.net/makale/universite-demeye-750354",
+   "author": "Yakup Kepenek",
+   "date": "2026-12-06T05:00:00+03:00",
+   "photo": "https://static.birgun.net/resim/yazar-profil/2020/05/07/yakup-kepenek-511-4.jpg",
+   "source": "BirGün"
+  },
+  {
+   "title": "Foça’da satış listeleri ve Bilimler Köyü",
+   "link": "https://www.birgun.net/makale/focada-satis-listeleri-ve-bilimler-koyu-750351",
+   "author": "Gözde Bedeloğlu",
+   "date": "2026-12-06T05:00:00+03:00",
+   "photo": "https://static.birgun.net/resim/yazar-profil/2019/08/04/gozde-bedeloglu-343-4.jpg",
+   "source": "BirGün"
+  },
+  {
+   "title": "Siyasallaşmış birleşik sınıf hareketine doğru",
+   "link": "https://www.birgun.net/makale/siyasallasmis-birlesik-sinif-hareketine-dogru-750371",
+   "author": "Metin Özuğurlu",
+   "date": "2026-12-06T05:00:00+03:00",
+   "photo": "https://static.birgun.net/resim/profile/2026/11/16/metin-ozugurlu.jpeg",
+   "source": "BirGün"
+  },
+  {
+   "title": "Su ayısı Mars’a gitse bin yıl yaşar mı?",
+   "link": "https://www.birgun.net/makale/su-ayisi-marsa-gitse-bin-yil-yasar-mi-750356",
+   "author": "H. Tuğça Şener",
+   "date": "2026-12-06T05:00:00+03:00",
+   "photo": "https://static.birgun.net/resim/profile/2025/05/19/h-tugca-sener.jpg",
+   "source": "BirGün"
+  },
+  {
+   "title": "Bir arada yaşam için birlikte mücadele",
+   "link": "https://www.birgun.net/makale/bir-arada-yasam-icin-birlikte-mucadele-750372",
+   "author": "Bayazıt İlhan",
+   "date": "2026-12-06T05:00:00+03:00",
+   "photo": "https://static.birgun.net/resim/yazar-profil/2020/06/26/bayazit-ilhan-911-4.jpg",
+   "source": "BirGün"
+  },
+  {
+   "title": "Diktatör ve sahtekâr",
+   "link": "https://www.birgun.net/makale/diktator-ve-sahtekar-750357",
+   "author": "Vecdi Sayar",
+   "date": "2026-12-06T05:00:00+03:00",
+   "photo": "https://static.birgun.net/resim/yazar-profil/2020/04/01/vecdi-sayar-495-4.jpg",
+   "source": "BirGün"
+  },
+  {
+   "title": "Metafor",
+   "link": "https://www.birgun.net/makale/metafor-750352",
+   "author": "Halis Dokgöz",
+   "date": "2026-12-06T05:00:00+03:00",
+   "photo": "https://static.birgun.net/resim/profile/2025/01/15/halis-dokgoz.jpg",
+   "source": "BirGün"
+  },
+  {
+   "title": "Lorca",
+   "link": "https://www.birgun.net/makale/lorca-750367",
+   "author": "Haydar Ergülen",
+   "date": "2026-12-06T05:00:00+03:00",
+   "photo": "https://static.birgun.net/resim/yazar-profil/2019/08/04/haydar-ergulen-351-4.jpg",
+   "source": "BirGün"
+  },
+  {
+   "title": "İşsizlik oranlarında farkı yaratan 5 neden",
+   "link": "https://www.birgun.net/makale/issizlik-oranlarinda-farki-yaratan-5-neden-750353",
+   "author": "Hüseyin İrfan Fırat",
+   "date": "2026-12-06T05:00:00+03:00",
+   "photo": "https://static.birgun.net/resim/profile/2024/10/21/huseyin-irfan-firat.jpg",
+   "source": "BirGün"
+  },
+  {
+   "title": "Fenerbahçe'nin çok işi var çok",
+   "link": "https://www.nefes.com.tr/yazarlar/argun-darici/fenerbahcenin-cok-isi-var-cok-169105",
+   "author": "Argun Darici",
+   "date": "2026-12-06T05:00:00+03:00",
+   "photo": "https://img.nefes.com.tr/rcman/Cw150h84q95gc/storage/files/images/2026/11/18/argun-darici-ifdd.jpg",
+   "source": "Nefes"
+  },
+  {
+   "title": "Meclis’i savunmak",
+   "link": "https://www.nefes.com.tr/yazarlar/nevsin-mengu/meclisi-savunmak-169109",
+   "author": "Nevsin Mengu",
+   "date": "2026-12-06T05:00:00+03:00",
+   "photo": "https://img.nefes.com.tr/rcman/Cw150h84q95gc/storage/files/images/2026/11/18/nevsin-mengu-d4s3.jpg",
+   "source": "Nefes"
+  },
+  {
+   "title": "Bas gaza Vali Bey bas gaza!",
+   "link": "https://www.nefes.com.tr/yazarlar/murat-muratoglu/bas-gaza-vali-bey-bas-gaza-169110",
+   "author": "Murat Muratoglu",
+   "date": "2026-12-06T05:00:00+03:00",
+   "photo": "https://img.nefes.com.tr/rcman/Cw150h84q95gc/storage/files/images/2026/11/18/murat-muratoglu-sghq.jpg",
+   "source": "Nefes"
+  },
+  {
+   "title": "Kim korundu kim tasfiye edildi? Bir aile bir fonla karşılaştı ve...",
+   "link": "https://www.nefes.com.tr/yazarlar/aytunc-erkin/kim-korundu-kim-tasfiye-edildi-bir-aile-bir-fonla-karsilasti-ve-169111",
+   "author": "Aytunc Erkin",
+   "date": "2026-12-06T05:00:00+03:00",
+   "photo": "https://img.nefes.com.tr/rcman/Cw150h84q95gc/storage/files/images/2026/11/18/aytunc-erkin-icui.jpg",
+   "source": "Nefes"
+  },
+  {
+   "title": "Aman abi başımı yakma",
+   "link": "https://www.nefes.com.tr/yazarlar/can-atakli/aman-abi-basimi-yakma-169115",
+   "author": "Can Atakli",
+   "date": "2026-12-06T05:00:00+03:00",
+   "photo": "https://img.nefes.com.tr/rcman/Cw150h84q95gc/storage/files/images/2026/11/18/can-atakli-kz2v.jpg",
+   "source": "Nefes"
+  },
+  {
+   "title": "Nazi-Siyonistler kiliseleri de yakıyorlar...",
+   "link": "https://www.yenisafak.com/yazarlar/abdullah-muradoglu/nazi-siyonistler-kiliseleri-de-yakiyorlar-4880260",
+   "author": "Abdullah Muradoğlu",
+   "date": "2026-12-06T04:00:00+03:00",
+   "source": "Yeni Şafak"
+  },
+  {
+   "title": "Eşit olmayan işe eşit ücret, memurlara adaleti sağlayamaz",
+   "link": "https://www.yenisafak.com/yazarlar/ahmet-unlu/esit-olmayan-ise-esit-ucret-memurlara-adaleti-saglayamaz-4880255",
+   "author": "Ahmet Ünlü",
+   "date": "2026-12-06T04:00:00+03:00",
+   "source": "Yeni Şafak"
+  },
+  {
+   "title": "Kendini bir şey sanma",
+   "link": "https://www.yenisafak.com/yazarlar/ersin-celik/kendini-bir-sey-sanma-4880265",
+   "author": "Ersin Çelik",
+   "date": "2026-12-06T04:00:00+03:00",
+   "source": "Yeni Şafak"
+  },
+  {
+   "title": "İsimlerin, markaların talihi, tarihi ve dahi yol arkadaşının talimi",
+   "link": "https://www.yenisafak.com/yazarlar/fatma-barbarosoglu/isimlerin-markalarin-talihi-tarihi-ve-dahi-yol-arkadasinin-talimi-4880269",
+   "author": "Fatma Barbarosoğlu",
+   "date": "2026-12-06T04:00:00+03:00",
+   "source": "Yeni Şafak"
+  },
+  {
+   "title": "Geleceği göremeyen dâhiler!",
+   "link": "https://www.yenisafak.com/yazarlar/yasar-sungu/gelecegi-goremeyen-dahiler-4880248",
+   "author": "Yaşar Süngü",
+   "date": "2026-12-06T04:00:00+03:00",
+   "source": "Yeni Şafak"
+  },
+  {
+   "title": "Ebu Medyen babaya bazı sorular",
+   "link": "https://www.yenisafak.com/yazarlar/ismail-kilicarslan/ebu-medyen-babaya-bazi-sorular-4880272",
+   "author": "İsmail Kılıçarslan",
+   "date": "2026-12-06T04:00:00+03:00",
+   "source": "Yeni Şafak"
+  },
+  {
+   "title": "Adamlar ve kendilerini adam yerine koyanlar",
+   "link": "https://www.yenisafak.com/yazarlar/hayreddin-karaman/adamlar-ve-kendilerini-adam-yerine-koyanlar-4880243",
+   "author": "Hayreddin Karaman",
+   "date": "2026-12-06T04:00:00+03:00",
+   "source": "Yeni Şafak"
+  },
+  {
+   "title": "Anadolu’dan dünyanın kalbine yolculuk: 51 yıllık hasretin ardından Medine’ye…",
+   "link": "https://www.yenisafak.com/yazarlar/yusuf-kaplan/anadoludan-dunyanin-kalbine-yolculuk-51-yillik-hasretin-ardindan-medineye-4880258",
+   "author": "Yusuf Kaplan",
+   "date": "2026-12-06T04:00:00+03:00",
+   "source": "Yeni Şafak"
+  },
+  {
+   "title": "Para kazanmayı geç, para kaybetmemeye bakalım",
+   "link": "https://www.yenisafak.com/yazarlar/yusuf-dinc/para-kazanmayi-gec-para-kaybetmemeye-bakalim-4880251",
+   "author": "Yusuf Dinç",
+   "date": "2026-12-06T04:00:00+03:00",
+   "source": "Yeni Şafak"
+  },
+  {
+   "title": "Diploma bize siyasetsizliğin yeni adresini gösterdi",
+   "link": "https://www.yenisafak.com/yazarlar/ihsan-aktas/diploma-bize-siyasetsizligin-yeni-adresini-gosterdi-4880262",
+   "author": "İhsan Aktaş",
+   "date": "2026-12-06T04:00:00+03:00",
+   "source": "Yeni Şafak"
+  },
+  {
+   "title": "Avrupa'nın evrensel maskesi",
+   "link": "https://www.haberturk.com/ozel-icerikler/idris-kardas/3932675-avrupanin-evrensel-maskesi",
+   "author": "Idris Kardas",
+   "date": "2026-12-06T03:53:45+00:00",
+   "source": "Habertürk"
+  },
+  {
+   "title": "Yitirilmiş bir duygu: Utanç",
+   "link": "https://www.milliyet.com.tr/yazarlar/ozay-sendir/yitirilmis-bir-duygu-utanc-7715031",
+   "author": "Özay Şendir",
+   "date": "2026-12-06T03:53:45+00:00",
+   "source": "Milliyet"
+  },
+  {
+   "title": "Türkiye’nin Siyasal Gündemi",
+   "link": "https://www.cumhuriyet.com.tr/yazarlar/olaylarin-ardindaki-gercek/turkiye-nin-siyasal-gundemi-2562308",
+   "author": "Olayların Ardındaki Gerçek",
+   "date": "2026-12-06T03:53:45+00:00",
+   "source": "Cumhuriyet"
+  },
+  {
+   "title": "Devrimcilik ve karşıdevrimcilik?",
+   "link": "https://www.cumhuriyet.com.tr/yazarlar/emre-kongar/devrimcilik-ve-karsidevrimcilik-2562309",
+   "author": "Emre Kongar",
+   "date": "2026-12-06T03:53:45+00:00",
+   "source": "Cumhuriyet"
+  },
+  {
+   "title": "Bülent Ecevit’in evi",
+   "link": "https://www.cumhuriyet.com.tr/yazarlar/ozdemir-ince/bulent-ecevit-in-evi-2562310",
+   "author": "Özdemir İnce",
+   "date": "2026-12-06T03:53:45+00:00",
+   "source": "Cumhuriyet"
+  },
+  {
+   "title": "Sayın savcım...",
+   "link": "https://www.cumhuriyet.com.tr/yazarlar/orhan-bursali/sayin-savcim-2562314",
+   "author": "Orhan Bursalı",
+   "date": "2026-12-06T03:53:45+00:00",
+   "source": "Cumhuriyet"
+  },
+  {
+   "title": "‘Veritas filia temporis’",
+   "link": "https://www.cumhuriyet.com.tr/yazarlar/zulal-kalkandelen/veritas-filia-temporis-2562313",
+   "author": "Zülal Kalkandelen",
+   "date": "2026-12-06T03:53:45+00:00",
+   "source": "Cumhuriyet"
+  },
+  {
+   "title": "İtibarın israfı, devletin iflası",
+   "link": "https://www.cumhuriyet.com.tr/yazarlar/mine-g-kirikkanat/itibarin-israfi-devletin-iflasi-2562320",
+   "author": "Mine G. Kırıkkanat",
+   "date": "2026-12-06T03:53:45+00:00",
+   "source": "Cumhuriyet"
+  },
+  {
+   "title": "Paris-Hatay hattı",
+   "link": "https://www.cumhuriyet.com.tr/yazarlar/zeynep-oral/paris-hatay-hatti-2562322",
+   "author": "Zeynep Oral",
+   "date": "2026-12-06T03:53:45+00:00",
+   "source": "Cumhuriyet"
+  },
+  {
+   "title": "Kaç Türkiye var?",
+   "link": "https://www.cumhuriyet.com.tr/yazarlar/isil-ozgenturk/kac-turkiye-var-2562321",
+   "author": "Işıl Özgentürk",
+   "date": "2026-12-06T03:53:45+00:00",
+   "source": "Cumhuriyet"
+  },
+  {
+   "title": "‘Enternasyonel kara dalga’ işbaşında",
+   "link": "https://www.cumhuriyet.com.tr/yazarlar/nilgun-cerrahoglu/enternasyonel-kara-dalga-isbasinda-2562317",
+   "author": "Nilgün Cerrahoğlu",
+   "date": "2026-12-06T03:53:45+00:00",
+   "source": "Cumhuriyet"
+  },
+  {
+   "title": "Bu iş bitmiştir",
+   "link": "https://www.cumhuriyet.com.tr/yazarlar/hilmi-turkay/bu-is-bitmistir-2562323",
+   "author": "Hilmi Türkay",
+   "date": "2026-12-06T03:53:45+00:00",
+   "source": "Cumhuriyet"
+  },
+  {
+   "title": "Altına kulaç atan Emre, Pekin’den aradı: ‘Fatih Abi Öyle Bir Moral Verdin Ki Bize’",
+   "link": "https://www.hurriyet.com.tr/yazarlar/fatih-cekirge/altina-kulac-atan-emre-pekinden-aradi-fatih-abi-oyle-bir-moral-verdin-ki-bize-43403160",
+   "author": "Fatih ÇEKİRGE",
+   "date": "2026-12-06T03:09:26+00:00",
+   "source": "Hürriyet"
+  },
+  {
+   "title": "F-35 işi beklenenden çok daha hızlı bitecek",
+   "link": "https://www.hurriyet.com.tr/yazarlar/yunus-paksoy/f-35-isi-beklenenden-cok-daha-hizli-bitecek-43403131",
+   "author": "Yunus Paksoy",
+   "date": "2026-12-06T03:07:57+00:00",
+   "source": "Hürriyet"
+  },
   {
    "title": "Aynı evin içinde üç uyumsuz",
    "link": "https://www.haberturk.com/ozel-icerikler/mehmet-acar/3932673-ayni-evin-icinde-uc-uyumsuz",
