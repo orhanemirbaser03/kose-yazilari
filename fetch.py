@@ -50,10 +50,25 @@ def slugify(s):
 
 def image_stem(url):
     """Resim dosya adından yazar adı kalıbını çıkarır:
+    .../sule-perincek-rxbb-tp2x.jpg -> sule-perincek
     .../murteza-ocakli-kose-yazari-aydinlik-rv4m.jpg -> murteza-ocakli"""
     name = urlparse(url).path.rsplit("/", 1)[-1]
-    stem = re.sub(r"\.[A-Za-z0-9]+$", "", name)
-    stem = re.sub(r"-[a-z0-9]{4}$", "", stem)            # sondaki rastgele 4 karakter
+    stem = re.sub(r"\.[A-Za-z0-9]+$", "", name).lower()
+    parts = stem.split("-")
+
+    def random_tail(t, strict):
+        if not re.fullmatch(r"[a-z0-9]{4}", t):
+            return False
+        if not strict:
+            return True
+        # ikinci kod: sayı içeriyorsa ya da hiç sesli harf yoksa rastgele sayılır
+        return bool(re.search(r"\d", t)) or not re.search(r"[aeiou]", t)
+
+    if len(parts) > 2 and random_tail(parts[-1], False):
+        parts.pop()
+        if len(parts) > 2 and random_tail(parts[-1], True):
+            parts.pop()
+    stem = "-".join(parts)
     stem = re.sub(r"-kose-yazari(-[a-z]+)?$", "", stem)
     return stem
 
@@ -63,6 +78,17 @@ def looks_like_title(stem, title):
     t = slugify(title)
     n = min(len(stem), len(t), 15)
     return n >= 6 and stem[:n] == t[:n]
+
+
+def fix_name(author, fixes):
+    """name_fixes: tam eşleşme ya da 'kısmi başlangıç' eşleşmesi ('Sule Perincek Rxbb' -> 'Şule Perinçek')."""
+    low = author.lower()
+    if low in fixes:
+        return fixes[low]
+    for k, v in fixes.items():
+        if low.startswith(k + " "):
+            return v
+    return author
 
 
 def img_url(img, base):
@@ -342,10 +368,10 @@ def main():
                 # Eski kayıtta fotoğraf yoksa akıştaki bulunanı ekle
                 if it.get("photo") and not prev.get("photo"):
                     prev["photo"] = it["photo"]
+                # from_img: ağ isteği gerektirmediği için her çalıştırmada yeniden hesaplanır
                 need = ((from_page and not prev.get("author"))
                         or (photo_page and not prev.get("photo"))
-                        or (from_img and (not prev.get("author")
-                                          or (src.get("photo") and not prev.get("photo")))))
+                        or from_img)
                 if not need:
                     continue
             if from_page and (not it["author"] or photo_page) and fetched < MAX_PAGE_FETCH:
@@ -361,8 +387,8 @@ def main():
                     it["author"] = tr_title(ma.group(1).replace("-", " "))
             if from_img:
                 apply_image_author(src, it)
-            if it["author"] and it["author"].lower() in fixes:
-                it["author"] = fixes[it["author"].lower()]
+            if it["author"]:
+                it["author"] = fix_name(it["author"], fixes)
             it.pop("_img", None)
             if prev:
                 it["date"] = prev["date"]
