@@ -16,6 +16,7 @@ NOW = dt.datetime.now(dt.timezone.utc).isoformat(timespec="seconds")
 MRSS = "{http://search.yahoo.com/mrss/}"
 STATE = {"err": 0, "dbg": 0}   # kaynak başına sıfırlanan log sayaçları
 TR_MAP = str.maketrans("çğıöşüÇĞİÖŞÜâîû", "cgiosucgiosuaiu")
+TR_CHARS = set("çğıöşüÇĞİÖŞÜ")
 
 
 def get(url):
@@ -32,6 +33,10 @@ def soup_of(url):
 def clean(s):
     """Her türlü boşluğu (görünmeyen boşluklar dahil) tek boşluğa çevirir."""
     return re.sub(r"\s+", " ", s or "").strip()
+
+
+def has_tr(s):
+    return any(c in TR_CHARS for c in s or "")
 
 
 def tr_title(s):
@@ -81,7 +86,8 @@ def looks_like_title(stem, title):
 
 
 def fix_name(author, fixes):
-    """name_fixes: tam eşleşme ya da 'kısmi başlangıç' eşleşmesi ('Sule Perincek Rxbb' -> 'Şule Perinçek')."""
+    """Elle düzeltme listesi: tam eşleşme ya da 'kısmi başlangıç' eşleşmesi
+    ('Sule Perincek Rxbb' -> 'Şule Perinçek'). Anahtarlar küçük harf olmalı."""
     low = author.lower()
     if low in fixes:
         return fixes[low]
@@ -89,6 +95,44 @@ def fix_name(author, fixes):
         if low.startswith(k + " "):
             return v
     return author
+
+
+def restore_word(w, tok):
+    sw = slugify(w)
+    if sw in tok:
+        return tok[sw]
+    if len(w) > 4 and re.search(r"oglu$", w, re.I):   # Tahincioglu -> Tahincioğlu
+        return w[:-4] + "oğlu"
+    return w
+
+
+def restore_name(name, book, tok):
+    """Türkçe karakteri kaybolmuş adı, diğer kaynaklardan öğrenilen adlarla onarır."""
+    s = slugify(name)
+    if s in book:
+        return book[s]
+    return " ".join(restore_word(w, tok) for w in name.split())
+
+
+def finalize_names(arts, manual):
+    """1) Doğru adlardan 'yazar defteri' öğren. 2) names.json'daki elle listeyi uygula.
+    3) Linkten/resimden çıkarılmış (derived) adları defterle onar."""
+    book, tok = {}, {}
+    for a in arts:
+        n = a.get("author") or ""
+        if n and not a.get("derived") and has_tr(n):
+            book[slugify(n)] = n
+            for w in n.split():
+                if has_tr(w):
+                    tok[slugify(w)] = w.strip(".,|")
+    for a in arts:
+        n = a.get("author") or ""
+        if not n:
+            continue
+        new = fix_name(n, manual)
+        if new == n and a.get("derived") and not has_tr(n):
+            new = restore_name(n, book, tok)
+        a["author"] = new
 
 
 def img_url(img, base):
@@ -305,12 +349,17 @@ def from_html(src):
         title = title or text
         if author and author.isupper():
             author = tr_title(author)
+        derived = False
         if not author and not g["slug"].isdigit():
             author = re.sub(r"-\d+$", "", g["slug"]).replace("-", " ").title()
+            derived = True                              # linkten çıkarıldı: Türkçe karakter eksik olabilir
         if not title:
             continue
-        out.append({"title": title, "link": full, "author": author, "date": NOW,
-                    "photo": g["photo"] if src.get("photo") else ""})
+        rec = {"title": title, "link": full, "author": author, "date": NOW,
+               "photo": g["photo"] if src.get("photo") else ""}
+        if derived:
+            rec["derived"] = True
+        out.append(rec)
     return out
 
 
@@ -333,6 +382,7 @@ def apply_image_author(src, it):
     else:                                               # yazarı dosya adından çıkar
         if not it["author"] and re.fullmatch(r"[a-z0-9]+(-[a-z0-9]+){0,4}", stem):
             it["author"] = tr_title(stem.replace("-", " "))
+            it["derived"] = True
         if it["author"] and src.get("photo"):
             it["photo"] = img
 
@@ -343,6 +393,11 @@ def main():
         old = json.load(open("articles.json", encoding="utf-8"))["articles"]
     except Exception:
         old = []
+    try:   # isteğe bağlı: tüm kaynaklarda geçerli elle düzeltme listesi
+        manual = {k.lower(): v for k, v in
+                  json.load(open("names.json", encoding="utf-8")).items()}
+    except Exception:
+        manual = {}
     by_link = {a["link"]: a for a in old}  # eski kayıtlar (ilk görülme tarihi korunur)
 
     for src in sources:
@@ -385,6 +440,7 @@ def main():
                 ma = re.search(src["author_regex"], it["link"])
                 if ma:
                     it["author"] = tr_title(ma.group(1).replace("-", " "))
+                    it["derived"] = True
             if from_img:
                 apply_image_author(src, it)
             if it["author"]:
@@ -394,8 +450,16 @@ def main():
                 it["date"] = prev["date"]
             by_link[it["link"]] = it
 
+    arts_all = list(by_link.values())
+    finalize_names(arts_all, manual)
+    todo = sorted({a["author"] for a in arts_all
+                   if a.get("derived") and a.get("author") and not has_tr(a["author"])})
+    if todo:
+        print("Linkten/resimden çıkarılan, Türkçe karakter içermeyen adlar "
+              "(eksik olabilir): " + "; ".join(todo[:80]))
+
     limit = (dt.datetime.now(dt.timezone.utc) - dt.timedelta(days=KEEP_DAYS)).isoformat()
-    arts = sorted((a for a in by_link.values() if a["date"] >= limit),
+    arts = sorted((a for a in arts_all if a["date"] >= limit),
                   key=lambda a: a["date"], reverse=True)
     for a in arts:
         if not a.get("photo"):
