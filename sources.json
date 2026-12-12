@@ -87,19 +87,23 @@
     "name": "Nefes",
     "type": "rss",
     "url": "https://www.nefes.com.tr/export/rss/yazarlar",
-    "author_from_page": true,
     "author_regex": "/yazarlar/([^/]+)/",
-    "author_box": "/yazarlar/[^/]+/?$",
+    "author_from_image": true,
     "photo": true,
-    "photo_from_page": true
+    "name_fixes": {
+      "Nevsin Mengu": "Nevşin Mengü",
+      "Soner Yalcin": "Soner Yalçın",
+      "Firat Ozdemir": "Fırat Özdemir",
+      "Damla Turgutlu Soybas": "Damla Turgutlu Soybaş"
+  }
   },
   {
     "name": "Aydınlık",
     "type": "rss",
     "url": "https://www.aydinlik.com.tr/export/rss/yazarlar",
-    "author_from_page": true,
-    "author_box": "/yazarlar/[^/]+/?$",
+    "author_from_image": true,
     "photo": true,
-    "photo_from_page": true
+    "name_fixes": {
+      "Murteza Ocakli": "Doç. Dr. Murteza Ocaklı"
   }
 ]
