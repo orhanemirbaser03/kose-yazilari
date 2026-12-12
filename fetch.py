@@ -54,28 +54,41 @@ def slugify(s):
 
 
 def image_stem(url):
-    """Resim dosya adından yazar adı kalıbını çıkarır:
+    """Resim dosya adından yazar adı kalıbını çıkarır (sondaki boyut, sayaç ve rastgele kodlar atılır):
     .../sule-perincek-rxbb-tp2x.jpg -> sule-perincek
+    .../akin-cavdarli-1wg1-1-1280x720.jpg -> akin-cavdarli
     .../murteza-ocakli-kose-yazari-aydinlik-rv4m.jpg -> murteza-ocakli"""
     name = urlparse(url).path.rsplit("/", 1)[-1]
     stem = re.sub(r"\.[A-Za-z0-9]+$", "", name).lower()
     parts = stem.split("-")
 
-    def random_tail(t, strict):
-        if not re.fullmatch(r"[a-z0-9]{4}", t):
-            return False
-        if not strict:
+    def junk(t):
+        if re.fullmatch(r"\d+x\d+", t) or re.fullmatch(r"\d{1,4}", t):
             return True
-        # ikinci kod: sayı içeriyorsa ya da hiç sesli harf yoksa rastgele sayılır
-        return bool(re.search(r"\d", t)) or not re.search(r"[aeiou]", t)
+        return bool(re.fullmatch(r"[a-z0-9]{4}", t)
+                    and (re.search(r"\d", t) or not re.search(r"[aeiou]", t)))
 
-    if len(parts) > 2 and random_tail(parts[-1], False):
-        parts.pop()
-        if len(parts) > 2 and random_tail(parts[-1], True):
+    first = True
+    while len(parts) > 2:
+        t = parts[-1]
+        if junk(t) or (first and re.fullmatch(r"[a-z0-9]{4}", t)):
             parts.pop()
+            first = False
+        else:
+            break
     stem = "-".join(parts)
     stem = re.sub(r"-kose-yazari(-[a-z]+)?$", "", stem)
     return stem
+
+
+def match_known(stem, known):
+    """Dosya adının başından, tanınan yazar adlarından en uzun eşleşmeyi bulur."""
+    parts = re.sub(r"\.[A-Za-z0-9]+$", "", stem).split("-")
+    for n in range(len(parts), 1, -1):
+        s = "-".join(parts[:n])
+        if s in known:
+            return known[s]
+    return ""
 
 
 def looks_like_title(stem, title):
@@ -116,7 +129,7 @@ def restore_name(name, book, tok):
 
 def finalize_names(arts, manual):
     """1) Doğru adlardan 'yazar defteri' öğren. 2) names.json'daki elle listeyi uygula.
-    3) Linkten/resimden çıkarılmış (derived) adları defterle onar."""
+    3) Linkten çıkarılmış (derived) adları defterle onar."""
     book, tok = {}, {}
     for a in arts:
         n = a.get("author") or ""
@@ -366,12 +379,22 @@ def from_html(src):
 PARSERS = {"rss": from_rss, "html": from_html}
 
 
-def apply_image_author(src, it):
-    """RSS resminin dosya adından yazar ve portre çıkarır (author_from_image)."""
+def apply_image_author(src, it, known):
+    """RSS resminin dosya adından yazar ve portre çıkarır (author_from_image).
+    authors_only: ad yalnızca 'known' (names.json) listesindeki bir yazara uyuyorsa kabul edilir.
+    Uymayan adayın adını döndürür (log için), aksi halde None."""
     img = it.get("_img") or ""
     stem = image_stem(img) if img else ""
     if not stem or looks_like_title(stem, it["title"]):
-        return                                          # yazının kendi görseli: kullanma
+        return None                                     # yazının kendi görseli: kullanma
+    if src.get("authors_only"):
+        name = match_known(urlparse(img).path.rsplit("/", 1)[-1].lower(), known)
+        if name:
+            it["author"] = it["author"] or name
+            if src.get("photo"):
+                it["photo"] = img
+            return None
+        return tr_title(stem.replace("-", " "))
     slug = ""
     if src.get("author_regex"):
         ma = re.search(src["author_regex"], it["link"])
@@ -385,6 +408,7 @@ def apply_image_author(src, it):
             it["derived"] = True
         if it["author"] and src.get("photo"):
             it["photo"] = img
+    return None
 
 
 def main():
@@ -393,11 +417,15 @@ def main():
         old = json.load(open("articles.json", encoding="utf-8"))["articles"]
     except Exception:
         old = []
-    try:   # isteğe bağlı: tüm kaynaklarda geçerli elle düzeltme listesi
+    try:   # isteğe bağlı: tüm kaynaklarda geçerli elle düzeltme listesi + tanınan yazarlar
         manual = {k.lower(): v for k, v in
                   json.load(open("names.json", encoding="utf-8")).items()}
     except Exception:
         manual = {}
+    known = {}     # slug -> doğru yazar adı (authors_only kaynaklar için izin listesi)
+    for k, v in manual.items():
+        known[slugify(k)] = v
+        known[slugify(v)] = v
     by_link = {a["link"]: a for a in old}  # eski kayıtlar (ilk görülme tarihi korunur)
 
     for src in sources:
@@ -414,6 +442,7 @@ def main():
         from_img = src.get("author_from_image")
         fixes = {k.lower(): v for k, v in (src.get("name_fixes") or {}).items()}
         fetched = 0
+        rejected = set()
         for it in items:
             if not (it["link"] and it["title"]):
                 continue
@@ -442,13 +471,26 @@ def main():
                     it["author"] = tr_title(ma.group(1).replace("-", " "))
                     it["derived"] = True
             if from_img:
-                apply_image_author(src, it)
+                rej = apply_image_author(src, it, known)
+                if rej:
+                    rejected.add(rej)
             if it["author"]:
                 it["author"] = fix_name(it["author"], fixes)
             it.pop("_img", None)
             if prev:
                 it["date"] = prev["date"]
             by_link[it["link"]] = it
+        if rejected:
+            print(f'  {src["name"]}: tanınmayan resim adları (yazarsa names.json\'a ekle): '
+                  + "; ".join(sorted(rejected)[:60]))
+
+    # authors_only kaynaklarda eski, tahmini adları temizle
+    strict = {s["name"] for s in sources if s.get("authors_only")}
+    for a in by_link.values():
+        if a.get("source") in strict and a.get("derived"):
+            a["author"] = ""
+            a.pop("photo", None)
+            a.pop("derived", None)
 
     arts_all = list(by_link.values())
     finalize_names(arts_all, manual)
