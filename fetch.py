@@ -540,8 +540,11 @@ def main():
 
     arts_all = list(by_link.values())
     finalize_names(arts_all, manual)
+    # names.json'da adı geçen yazarlar kontrol listesine girmez
+    confirmed = set(manual.keys()) | {slugify(v) for v in manual.values()}
     todo = sorted({a["author"] for a in arts_all
-                   if a.get("derived") and a.get("author") and not has_tr(a["author"])})
+                   if a.get("derived") and a.get("author") and not has_tr(a["author"])
+                   and slugify(a["author"]) not in confirmed})
     if todo:
         print("Linkten/resimden çıkarılan, Türkçe karakter içermeyen adlar "
               "(eksik olabilir): " + "; ".join(todo[:80]))
