@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T22:22:06+00:00",
+ "updated": "2026-12-12T22:26:54+00:00",
  "articles": [
   {
    "title": "ABD’nin teknoloji balonu",
@@ -28,7 +28,7 @@
   {
    "title": "Neco veya \"Çay, kahve, muhabbet!\"",
    "link": "https://www.haberturk.com/ozel-icerikler/muhsin-kizilkaya-2291/3934557-neco-veya-cay-kahve-muhabbet-",
-   "author": "Muhsin Kizilkaya",
+   "author": "Muhsin Kızılkaya",
    "date": "2026-12-12T22:22:06+00:00",
    "derived": true,
    "source": "Habertürk"
@@ -265,7 +265,7 @@
   {
    "title": "Üç İttihatçı Paşa, bir kaçış hikayesi",
    "link": "https://www.haberturk.com/ozel-icerikler/muhsin-kizilkaya-2291/3933402-uc-ittihatci-pasa-bir-kacis-hikayesi",
-   "author": "Muhsin Kizilkaya",
+   "author": "Muhsin Kızılkaya",
    "date": "2026-12-12T20:59:49+00:00",
    "source": "Habertürk"
   },
@@ -2373,8 +2373,9 @@
   {
    "title": "Diploma",
    "link": "https://www.aydinlik.com.tr/koseyazisi/diploma-602635",
-   "author": "",
+   "author": "Güneş Batum",
    "date": "2026-12-08T09:51:45+03:00",
+   "photo": "https://img.aydinlik.com.tr/rcman/Cw150h84q95gc/storage/files/images/2026/06/06/gunes-batum-urtb-msim.jpg",
    "source": "Aydınlık"
   },
   {
@@ -2615,8 +2616,9 @@
   {
    "title": "Geceler gündüz mü olacak?",
    "link": "https://www.aydinlik.com.tr/koseyazisi/geceler-gunduz-mu-olacak-602586",
-   "author": "",
+   "author": "Uğur Güven",
    "date": "2026-12-08T00:01:00+03:00",
+   "photo": "https://img.aydinlik.com.tr/rcman/Cw150h84q95gc/storage/files/images/2026/12/07/ugur-guven-ugn6-twc2.jpg",
    "source": "Aydınlık"
   },
   {
@@ -2867,15 +2869,17 @@
   {
    "title": "Suriye’de yeni tezgâh",
    "link": "https://www.aydinlik.com.tr/koseyazisi/suriyede-yeni-tezgah-602422",
-   "author": "",
+   "author": "Doğan Akdeniz",
    "date": "2026-12-07T00:01:00+03:00",
+   "photo": "https://img.aydinlik.com.tr/rcman/Cw150h84q95gc/storage/files/images/2026/12/06/dogan-akdeniz-f1rt-v3ii.jpg",
    "source": "Aydınlık"
   },
   {
    "title": "SEDEFED 18. Rekabet Kongresi",
    "link": "https://www.aydinlik.com.tr/koseyazisi/sedefed-18-rekabet-kongresi-602424",
-   "author": "",
+   "author": "Melih Baş",
    "date": "2026-12-07T00:01:00+03:00",
+   "photo": "https://img.aydinlik.com.tr/rcman/Cw150h84q95gc/storage/files/images/2026/12/06/melih-bas-iodf-kwpm.jpg",
    "source": "Aydınlık"
   },
   {
@@ -2897,8 +2901,9 @@
   {
    "title": "Dersine çalışan Türkiye",
    "link": "https://www.aydinlik.com.tr/koseyazisi/dersine-calisan-turkiye-602434",
-   "author": "",
+   "author": "Serdar Alıçavuşoğlu",
    "date": "2026-12-07T00:01:00+03:00",
+   "photo": "https://img.aydinlik.com.tr/rcman/Cw150h84q95gc/storage/files/images/2026/12/06/serdar-alicavusoglu-pl3w-flci-gbyo.jpg",
    "source": "Aydınlık"
   },
   {
@@ -2950,8 +2955,9 @@
   {
    "title": "Kış mevsiminde sağlığı korumak",
    "link": "https://www.aydinlik.com.tr/koseyazisi/kis-mevsiminde-sagligi-korumak-602319",
-   "author": "",
+   "author": "Ramazan İnci",
    "date": "2026-12-06T14:00:00+03:00",
+   "photo": "https://img.aydinlik.com.tr/rcman/Cw150h84q95gc/storage/files/images/2026/12/06/ramazan-inci-gwy3.jpg",
    "source": "Aydınlık"
   },
   {
@@ -3116,8 +3122,9 @@
   {
    "title": "Dünyanın damarları-7: Avrasya’nın üretim hattı",
    "link": "https://www.aydinlik.com.tr/koseyazisi/dunyanin-damarlari-7-avrasyanin-uretim-hatti-602275",
-   "author": "",
+   "author": "Ali Alsaç",
    "date": "2026-12-06T00:01:00+03:00",
+   "photo": "https://img.aydinlik.com.tr/rcman/Cw150h84q95gc/storage/files/images/2026/12/05/ali-alsac-yivc-ofzj.jpg",
    "source": "Aydınlık"
   },
   {
