@@ -109,15 +109,6 @@
     "photo": true
   },
   {
-    "name": "Oksijen",
-    "type": "html",
-    "url": "https://gazeteoksijen.com/yazarlar",
-    "link_regex": "^/(?:yazarlar/[^/]+|gastronomi-ozel|o2|turkiye|dunya|seyahat-ozel|2026-dunya-kupasi)/[^/]+-(\\d+)/?$",
-    "author_from": "prev_img_alt",
-    "dates_from_parent": true,
-    "photo": true
-  },
-  {
     "name": "Ensonhaber",
     "type": "html",
     "url": "https://www.ensonhaber.com/yazarlar",
