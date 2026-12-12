@@ -100,21 +100,13 @@
       "Damla Turgutlu Soybas": "Damla Turgutlu Soybaş"
     }
   },
-  {
+    {
     "name": "Aydınlık",
     "type": "rss",
     "url": "https://www.aydinlik.com.tr/export/rss/yazarlar",
     "author_from_image": true,
-    "photo": true,
-    "name_fixes": {
-      "Murteza Ocakli": "Doç. Dr. Murteza Ocaklı",
-      "Sule Perincek": "Şule Perinçek",
-      "Hakan Topkurulu": "Hakan Topkurulu",
-      "Huseyin Haydar": "Hüseyin Haydar",
-      "Savas Eskigulek": "Savaş Eskigülek",
-      "Zerrin Ozturk": "Zerrin Öztürk",
-      "Ismet Ozcelik": "İsmet Özçelik",
-      "Fikret Akfirat": "Fikret Akfırat"
-    }
+    "authors_only": true,
+    "photo": true
+  }
   }
 ]
