@@ -14,6 +14,7 @@ KEEP_DAYS = 30
 MAX_PAGE_FETCH = 40  # bir çalıştırmada yazar için en fazla bu kadar sayfa açılır
 NOW = dt.datetime.now(dt.timezone.utc).isoformat(timespec="seconds")
 MRSS = "{http://search.yahoo.com/mrss/}"
+_page_errors = 0
 
 
 def get(url):
@@ -62,22 +63,47 @@ def rss_photo(it):
     return m.group(1).strip() if m else ""
 
 
-def page_author(url):
-    """Yazı sayfasının <meta name="author"> alanından yazar adını okur."""
+def page_author(url, box=None):
+    """Yazı sayfasından (yazar adı, yazar fotoğrafı) okur.
+    Ad: <meta name/property="author" ya da "articleAuthor">.
+    box (kalıp verilirse): bu kalıba uyan yazar sayfası linkinin içindeki resim;
+    resmin alt metni yazar adı, kendisi yazar portresidir."""
+    global _page_errors
     try:
         soup = soup_of(url)
-        for key in ("author", "articleAuthor"):
-            tag = soup.find("meta", attrs={"name": key})
-            if tag and tag.get("content"):
-                return tag["content"].strip()
-    except Exception:
-        pass
-    return ""
+    except Exception as e:
+        if _page_errors < 2:
+            print(f'    sayfa okunamadı: {e}')
+            _page_errors += 1
+        return "", ""
+    name = ""
+    for key in ("author", "articleAuthor"):
+        for attr in ("name", "property"):
+            tag = soup.find("meta", attrs={attr: key})
+            if tag and tag.get("content") and clean(tag["content"]):
+                name = clean(tag["content"])
+                break
+        if name:
+            break
+    photo = ""
+    if box:
+        rx = re.compile(box)
+        for a in soup.find_all("a", href=True):
+            if not rx.search(urlparse(a["href"]).path):
+                continue
+            img = a.find("img")
+            alt = clean(img.get("alt")) if img else ""
+            if img and alt and alt.lower() != "yazar":
+                name = name or alt
+                photo = img_url(img, url)
+                break
+    return name, photo
 
 
 def from_rss(src):
     root = ET.fromstring(get(src["url"]).content)
     dc = {"dc": "http://purl.org/dc/elements/1.1/"}
+    use_feed_photo = src.get("photo") and not src.get("photo_from_page")
     out = []
     for it in root.iter("item"):
         link = (it.findtext("link") or "").strip()
@@ -93,7 +119,7 @@ def from_rss(src):
             "author": (it.findtext("dc:creator", namespaces=dc)
                        or it.findtext("author") or "").strip(),
             "date": date,
-            "photo": rss_photo(it) if src.get("photo") else "",
+            "photo": rss_photo(it) if use_feed_photo else "",
         })
     return out
 
@@ -246,19 +272,27 @@ def main():
         except Exception as e:
             print(f'{src["name"]}: HATA {e}')
             continue
+        from_page = src.get("author_from_page")
+        photo_page = src.get("photo_from_page")
         fetched = 0
         for it in items:
             if not (it["link"] and it["title"]):
                 continue
             it["source"] = src["name"]
             prev = by_link.get(it["link"])
-            # Eski kayıtta fotoğraf yoksa şimdi bulunanı ekle
-            if prev and it.get("photo") and not prev.get("photo"):
-                prev["photo"] = it["photo"]
-            if prev and (prev.get("author") or not src.get("author_from_page")):
-                continue
-            if src.get("author_from_page") and not it["author"] and fetched < MAX_PAGE_FETCH:
-                it["author"] = page_author(it["link"])
+            if prev:
+                # Eski kayıtta fotoğraf yoksa akıştaki bulunanı ekle
+                if it.get("photo") and not prev.get("photo"):
+                    prev["photo"] = it["photo"]
+                done = ((prev.get("author") or not from_page)
+                        and (prev.get("photo") or not photo_page))
+                if done:
+                    continue
+            if from_page and (not it["author"] or photo_page) and fetched < MAX_PAGE_FETCH:
+                name, photo = page_author(it["link"], src.get("author_box"))
+                it["author"] = it["author"] or name
+                if photo and src.get("photo"):
+                    it["photo"] = photo
                 fetched += 1
             # Yazar hâlâ yoksa linkten çıkar (author_regex: ilk grup yazar adı slug'ıdır)
             if not it["author"] and src.get("author_regex"):
