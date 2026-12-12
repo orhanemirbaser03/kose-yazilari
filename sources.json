@@ -95,7 +95,7 @@
       "Soner Yalcin": "Soner Yalçın",
       "Firat Ozdemir": "Fırat Özdemir",
       "Damla Turgutlu Soybas": "Damla Turgutlu Soybaş"
-  }
+    }
   },
   {
     "name": "Aydınlık",
@@ -105,5 +105,6 @@
     "photo": true,
     "name_fixes": {
       "Murteza Ocakli": "Doç. Dr. Murteza Ocaklı"
+    }
   }
 ]
