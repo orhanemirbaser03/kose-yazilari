@@ -1,6 +1,27 @@
 {
- "updated": "2026-12-12T20:59:49+00:00",
+ "updated": "2026-12-12T21:07:05+00:00",
  "articles": [
+  {
+   "title": "ABD’nin teknoloji balonu",
+   "link": "https://www.aydinlik.com.tr/koseyazisi/abdnin-teknoloji-balonu-603332",
+   "author": "",
+   "date": "2026-12-13T00:01:00+03:00",
+   "source": "Aydınlık"
+  },
+  {
+   "title": "Türkiye’ye kurulan tuzaklar… Sırlar ortaya dökülüyor",
+   "link": "https://www.aydinlik.com.tr/koseyazisi/turkiyeye-kurulan-tuzaklar-sirlar-ortaya-dokuluyor-603340",
+   "author": "",
+   "date": "2026-12-13T00:01:00+03:00",
+   "source": "Aydınlık"
+  },
+  {
+   "title": "Kefeni ceplilere dair",
+   "link": "https://www.aydinlik.com.tr/koseyazisi/kefeni-ceplilere-dair-603346",
+   "author": "",
+   "date": "2026-12-13T00:01:00+03:00",
+   "source": "Aydınlık"
+  },
   {
    "title": "Netanyahu ve Eisenkot",
    "link": "https://www.sozcu.com.tr/netanyahu-ve-eisenkot-p387436",
@@ -1782,42 +1803,42 @@
   {
    "title": "Gol düellosuna hazır mıyız?",
    "link": "https://www.hurriyet.com.tr/sporarena/yazarlar/murat-fevzi-tanirli/gol-duellosuna-hazir-miyiz-43408480",
-   "author": "",
+   "author": "Murat Fevzi Tanırlı",
    "date": "2026-12-10T03:28:26+00:00",
    "source": "Hürriyet"
   },
   {
    "title": "Kazanabilirdik!",
    "link": "https://www.hurriyet.com.tr/sporarena/yazarlar/mehmet-ayan/kazanabilirdik-43408513",
-   "author": "",
+   "author": "Mehmet Ayan",
    "date": "2026-12-10T03:28:26+00:00",
    "source": "Hürriyet"
   },
   {
    "title": "Bugün Umut’a üzüldük peki yarın",
    "link": "https://www.hurriyet.com.tr/yazarlar/fulya-soybas/bugun-umuta-uzulduk-peki-yarin-43408459",
-   "author": "",
+   "author": "Fulya Soybaş",
    "date": "2026-12-10T03:02:52+00:00",
    "source": "Hürriyet"
   },
   {
    "title": "Erdoğan’ın Irak’a mesajı: İstikrar ve suhulet",
    "link": "https://www.hurriyet.com.tr/yazarlar/hande-firat/erdoganin-iraka-mesaji-istikrar-ve-suhulet-43408481",
-   "author": "",
+   "author": "Hande FIRAT",
    "date": "2026-12-10T03:01:24+00:00",
    "source": "Hürriyet"
   },
   {
    "title": "Sosyal güvenlik borçlarına ödeme kolaylığı",
    "link": "https://www.hurriyet.com.tr/yazarlar/noyan-dogan/sosyal-guvenlik-borclarina-odeme-kolayligi-43408432",
-   "author": "",
+   "author": "Noyan Doğan",
    "date": "2026-12-10T03:00:18+00:00",
    "source": "Hürriyet"
   },
   {
    "title": "Hiçbir kayba benzemez Manisa’yı kaybetmek",
    "link": "https://www.hurriyet.com.tr/yazarlar/ahmet-hakan/hicbir-kayba-benzemez-manisayi-kaybetmek-43408482",
-   "author": "",
+   "author": "Ahmet HAKAN",
    "date": "2026-12-10T02:59:09+00:00",
    "source": "Hürriyet"
   },
@@ -1873,7 +1894,7 @@
   {
    "title": "Takipçi mi yetenek mi?",
    "link": "https://www.hurriyet.com.tr/yazarlar/orkun-un/takipci-mi-yetenek-mi-43407663",
-   "author": "",
+   "author": "Orkun Ün",
    "date": "2026-12-09T09:35:00+00:00",
    "source": "Hürriyet"
   },
@@ -2032,21 +2053,21 @@
   {
    "title": "Ya belediye başkanları!",
    "link": "https://www.hurriyet.com.tr/yazarlar/salim-uzun/ya-belediye-baskanlari-43407191",
-   "author": "",
+   "author": "Salim Uzun",
    "date": "2026-12-09T03:58:00+00:00",
    "source": "Hürriyet"
   },
   {
    "title": "Yüzümüze gösterdiğimiz özeni vücudumuza da gösteriyor muyuz?",
    "link": "https://www.hurriyet.com.tr/yazarlar/suheyla-buyrukcu/yuzumuze-gosterdigimiz-ozeni-vucudumuza-da-gosteriyor-muyuz-43406540",
-   "author": "",
+   "author": "Süheyla Buyrukçu",
    "date": "2026-12-09T03:28:25+00:00",
    "source": "Hürriyet"
   },
   {
    "title": "Yılda 100 uçağın kuyruğu piste vuruyor",
    "link": "https://www.hurriyet.com.tr/yazarlar/ugur-cebeci/yilda-100-ucagin-kuyrugu-piste-vuruyor-43407140",
-   "author": "",
+   "author": "Uğur CEBECİ",
    "date": "2026-12-09T03:28:25+00:00",
    "source": "Hürriyet"
   },
@@ -2725,7 +2746,7 @@
   {
    "title": "Su ayısı Mars’a gitse bin yıl yaşar mı?",
    "link": "https://www.birgun.net/makale/su-ayisi-marsa-gitse-bin-yil-yasar-mi-750356",
-   "author": "",
+   "author": "H. Tuğça Şener",
    "date": "2026-12-06T05:00:00+03:00",
    "photo": "https://static.birgun.net/resim/profile/2025/05/19/h-tugca-sener.jpg",
    "source": "BirGün"
@@ -2733,7 +2754,7 @@
   {
    "title": "Diktatör ve sahtekâr",
    "link": "https://www.birgun.net/makale/diktator-ve-sahtekar-750357",
-   "author": "",
+   "author": "Vecdi Sayar",
    "date": "2026-12-06T05:00:00+03:00",
    "photo": "https://static.birgun.net/resim/yazar-profil/2020/04/01/vecdi-sayar-495-4.jpg",
    "source": "BirGün"
@@ -2741,7 +2762,7 @@
   {
    "title": "Foça’da satış listeleri ve Bilimler Köyü",
    "link": "https://www.birgun.net/makale/focada-satis-listeleri-ve-bilimler-koyu-750351",
-   "author": "",
+   "author": "Gözde Bedeloğlu",
    "date": "2026-12-06T05:00:00+03:00",
    "photo": "https://static.birgun.net/resim/yazar-profil/2019/08/04/gozde-bedeloglu-343-4.jpg",
    "source": "BirGün"
@@ -2749,7 +2770,7 @@
   {
    "title": "Üniversite demeye…",
    "link": "https://www.birgun.net/makale/universite-demeye-750354",
-   "author": "",
+   "author": "Yakup Kepenek",
    "date": "2026-12-06T05:00:00+03:00",
    "photo": "https://static.birgun.net/resim/yazar-profil/2020/05/07/yakup-kepenek-511-4.jpg",
    "source": "BirGün"
@@ -2757,7 +2778,7 @@
   {
    "title": "Bir arada yaşam için birlikte mücadele",
    "link": "https://www.birgun.net/makale/bir-arada-yasam-icin-birlikte-mucadele-750372",
-   "author": "",
+   "author": "Bayazıt İlhan",
    "date": "2026-12-06T05:00:00+03:00",
    "photo": "https://static.birgun.net/resim/yazar-profil/2020/06/26/bayazit-ilhan-911-4.jpg",
    "source": "BirGün"
@@ -2765,7 +2786,7 @@
   {
    "title": "Metafor",
    "link": "https://www.birgun.net/makale/metafor-750352",
-   "author": "",
+   "author": "Halis Dokgöz",
    "date": "2026-12-06T05:00:00+03:00",
    "photo": "https://static.birgun.net/resim/profile/2025/01/15/halis-dokgoz.jpg",
    "source": "BirGün"
@@ -2941,7 +2962,7 @@
   {
    "title": "Shenzen Zirvesi, Avrupa ve tehlikeli askerileşme",
    "link": "https://www.birgun.net/makale/shenzen-zirvesi-avrupa-ve-tehlikeli-askerilesme-749832",
-   "author": "",
+   "author": "İlhan Uzgel",
    "date": "2026-12-03T05:00:00+03:00",
    "photo": "https://static.birgun.net/resim/yazar-profil/2021/11/15/ilhan-uzgel-957-4.jpg",
    "source": "BirGün"
@@ -2949,7 +2970,7 @@
   {
    "title": "Diplomatik kelime savaşları",
    "link": "https://www.birgun.net/makale/diplomatik-kelime-savaslari-749852",
-   "author": "",
+   "author": "Ümit Kartoğlu",
    "date": "2026-12-03T05:00:00+03:00",
    "photo": "https://static.birgun.net/resim/profile/2025/10/30/umit-kartoglu.jpg",
    "source": "BirGün"
@@ -2957,7 +2978,7 @@
   {
    "title": "Siber güvenlik: Bir dijital Leviathan öyküsü",
    "link": "https://www.birgun.net/makale/siber-guvenlik-bir-dijital-leviathan-oykusu-749563",
-   "author": "",
+   "author": "Can Ertuna",
    "date": "2026-12-02T05:00:00+03:00",
    "photo": "https://static.birgun.net/resim/profile/2025/10/28/can-ertuna.jpg",
    "source": "BirGün"
@@ -2965,7 +2986,7 @@
   {
    "title": "Bir mitingin dersleri: DİSK’in ruhu Kartal’daydı!",
    "link": "https://www.birgun.net/makale/bir-mitingin-dersleri-diskin-ruhu-kartaldaydi-749146",
-   "author": "",
+   "author": "Aziz Çelik",
    "date": "2026-11-30T05:00:00+03:00",
    "photo": "https://static.birgun.net/resim/yazar-profil/2019/08/04/aziz-celik-311-4.jpg",
    "source": "BirGün"
@@ -2973,7 +2994,7 @@
   {
    "title": "Meydanlarda yeni bir muhalefet doğuyor",
    "link": "https://www.birgun.net/makale/meydanlarda-yeni-bir-muhalefet-doguyor-749040",
-   "author": "",
+   "author": "Önder İşleyen",
    "date": "2026-11-29T05:58:00+03:00",
    "photo": "https://static.birgun.net/resim/yazar-profil/2019/08/04/onder-isleyen-393-4.jpg",
    "source": "BirGün"
@@ -2981,7 +3002,7 @@
   {
    "title": "Beyni emekli etmeden önce otopsi yapalım mı?",
    "link": "https://www.birgun.net/makale/beyni-emekli-etmeden-once-otopsi-yapalim-mi-749031",
-   "author": "",
+   "author": "Tolga Mırmırık",
    "date": "2026-11-29T05:00:00+03:00",
    "photo": "https://static.birgun.net/resim/profile/2025/05/19/tolga-mirmirik.jpg",
    "source": "BirGün"
@@ -2989,7 +3010,7 @@
   {
    "title": "Bilim ve demokrasi",
    "link": "https://www.birgun.net/makale/bilim-ve-demokrasi-749032",
-   "author": "",
+   "author": "Esin Davutoğlu Şenol",
    "date": "2026-11-29T05:00:00+03:00",
    "photo": "https://static.birgun.net/resim/profile/2025/05/19/esin-davutoglu-senol.jpg",
    "source": "BirGün"
@@ -2997,7 +3018,7 @@
   {
    "title": "‘‘Ayağa kalkın’’ vurgusu",
    "link": "https://www.birgun.net/makale/ayaga-kalkin-vurgusu-746507",
-   "author": "",
+   "author": "Nurcan Bilge Gökdemir",
    "date": "2026-11-15T05:00:00+03:00",
    "photo": "https://static.birgun.net/resim/profile/2023/08/18/nurcan-gokdemir.jpg",
    "source": "BirGün"
