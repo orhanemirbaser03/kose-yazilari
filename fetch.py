@@ -91,6 +91,18 @@ def match_known(stem, known):
     return ""
 
 
+def lookup_slug(slug, table):
+    """slug tam eşleşmezse, tabloda slug'ın başı olan en uzun (en az 2 kelimelik) girişi bulur:
+    'gokcer-tahincioglu-yuzlesme' -> 'gokcer-tahincioglu'."""
+    if slug in table:
+        return table[slug]
+    best = ""
+    for k in table:
+        if "-" in k and slug.startswith(k + "-") and len(k) > len(best):
+            best = k
+    return table[best] if best else ""
+
+
 def looks_like_title(stem, title):
     """Dosya adı yazı başlığıyla başlıyorsa bu yazının görselidir, yazar portresi değildir."""
     t = slugify(title)
@@ -99,13 +111,13 @@ def looks_like_title(stem, title):
 
 
 def fix_name(author, fixes):
-    """Elle düzeltme listesi: tam eşleşme ya da 'kısmi başlangıç' eşleşmesi
-    ('Sule Perincek Rxbb' -> 'Şule Perinçek'). Anahtarlar küçük harf olmalı."""
-    low = author.lower()
-    if low in fixes:
-        return fixes[low]
+    """Elle düzeltme listesi (anahtarlar slug biçiminde): harf farklarını (İ/i, ç/c...) yok sayar.
+    Tam eşleşme ya da 'kısmi başlangıç' eşleşmesi ('Sule Perincek Rxbb' -> 'Şule Perinçek')."""
+    s = slugify(author)
+    if s in fixes:
+        return fixes[s]
     for k, v in fixes.items():
-        if low.startswith(k + " "):
+        if s.startswith(k + "-"):
             return v
     return author
 
@@ -250,6 +262,35 @@ def dup_prefix(s):
     return "", s
 
 
+def load_directory(src, names):
+    """name_directory: yazarların doğru adlarını (ve fotoğraflarını) listeleyen bir sayfadan
+    slug -> ad ve slug -> fotoğraf tabloları kurar. names'i yerinde doldurur, fotoğraf tablosunu döndürür."""
+    photos = {}
+    url = src.get("name_directory")
+    if not url:
+        return photos
+    try:
+        dsoup = soup_of(url)
+        drx = re.compile(src.get("directory_regex", r"^/yazarlar?/([^/]+)/?$"))
+        for a in dsoup.find_all("a", href=True):
+            m = drx.search(urlparse(a["href"]).path)
+            if not m:
+                continue
+            slug = m.group(1)
+            img = a.find("img")
+            text = clean(a.get_text(" ", strip=True)) or (clean(img.get("alt")) if img else "")
+            low = text.lower()
+            if img and img_url(img, url) and slug not in photos:
+                photos[slug] = img_url(img, url)
+            if not text or ("tüm" in low and "yazı" in low):
+                continue
+            names.setdefault(slug, text)
+        print(f'  {src["name"]}: yazar dizininden {len(names)} ad, {len(photos)} fotoğraf okundu')
+    except Exception as e:
+        print(f'  {src["name"]}: yazar dizini okunamadı: {e}')
+    return photos
+
+
 def from_html(src):
     soup = soup_of(src["url"])
     n_links = len(soup.find_all("a"))
@@ -268,6 +309,7 @@ def from_html(src):
                 continue
             if m and text:
                 names.setdefault(m.group(1), text)
+    dir_photos = load_directory(src, names)
 
     # Aynı yazıya giden tüm linkleri grupla (sayfa sırasıyla)
     groups = {}
@@ -312,7 +354,7 @@ def from_html(src):
     for full, g in groups.items():
         texts, title = g["texts"], g["title"]
         text = texts[0] if texts else ""
-        author = names.get(g["slug"], "")
+        author = lookup_slug(g["slug"], names)
         if mode == "link_pair" and len(texts) >= 2:
             author, title = texts[0], texts[1]          # 1. link yazar, 2. link başlık
         elif mode == "strings_pair" and len(g["strings"]) >= 2:
@@ -368,8 +410,11 @@ def from_html(src):
             derived = True                              # linkten çıkarıldı: Türkçe karakter eksik olabilir
         if not title:
             continue
-        rec = {"title": title, "link": full, "author": author, "date": NOW,
-               "photo": g["photo"] if src.get("photo") else ""}
+        if src.get("photo_from_directory"):
+            photo = lookup_slug(g["slug"], dir_photos)  # yalnızca yazar dizinindeki portre
+        else:
+            photo = g["photo"] if src.get("photo") else ""
+        rec = {"title": title, "link": full, "author": author, "date": NOW, "photo": photo}
         if derived:
             rec["derived"] = True
         out.append(rec)
@@ -418,13 +463,13 @@ def main():
     except Exception:
         old = []
     try:   # isteğe bağlı: tüm kaynaklarda geçerli elle düzeltme listesi + tanınan yazarlar
-        manual = {k.lower(): v for k, v in
+        manual = {slugify(k): v for k, v in
                   json.load(open("names.json", encoding="utf-8")).items()}
     except Exception:
         manual = {}
     known = {}     # slug -> doğru yazar adı (authors_only kaynaklar için izin listesi)
     for k, v in manual.items():
-        known[slugify(k)] = v
+        known[k] = v
         known[slugify(v)] = v
     by_link = {a["link"]: a for a in old}  # eski kayıtlar (ilk görülme tarihi korunur)
 
@@ -440,7 +485,7 @@ def main():
         from_page = src.get("author_from_page")
         photo_page = src.get("photo_from_page")
         from_img = src.get("author_from_image")
-        fixes = {k.lower(): v for k, v in (src.get("name_fixes") or {}).items()}
+        fixes = {slugify(k): v for k, v in (src.get("name_fixes") or {}).items()}
         fetched = 0
         rejected = set()
         for it in items:
@@ -455,7 +500,8 @@ def main():
                 # from_img: ağ isteği gerektirmediği için her çalıştırmada yeniden hesaplanır
                 need = ((from_page and not prev.get("author"))
                         or (photo_page and not prev.get("photo"))
-                        or from_img)
+                        or from_img
+                        or (prev.get("derived") and src.get("name_directory")))
                 if not need:
                     continue
             if from_page and (not it["author"] or photo_page) and fetched < MAX_PAGE_FETCH:
