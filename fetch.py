@@ -14,8 +14,8 @@ KEEP_DAYS = 30
 MAX_PAGE_FETCH = 40  # bir çalıştırmada yazar için en fazla bu kadar sayfa açılır
 NOW = dt.datetime.now(dt.timezone.utc).isoformat(timespec="seconds")
 MRSS = "{http://search.yahoo.com/mrss/}"
-_page_errors = 0
-_page_debug = 0
+STATE = {"err": 0, "dbg": 0}   # kaynak başına sıfırlanan log sayaçları
+TR_MAP = str.maketrans("çğıöşüÇĞİÖŞÜâîû", "cgiosucgiosuaiu")
 
 
 def get(url):
@@ -35,12 +35,34 @@ def clean(s):
 
 
 def tr_title(s):
-    """BÜYÜK HARFLİ adı Türkçe kurallarıyla 'Büyük Harfli' yapar."""
+    """BÜYÜK HARFLİ ya da küçük harfli adı Türkçe kurallarıyla 'Büyük Harfli' yapar."""
     def fix(w):
         w = w.replace("I", "ı").replace("İ", "i").lower()
         first = "İ" if w[:1] == "i" else w[:1].upper()
         return first + w[1:]
     return " ".join(fix(w) for w in s.split())
+
+
+def slugify(s):
+    s = (s or "").translate(TR_MAP).lower()
+    return re.sub(r"[^a-z0-9]+", "-", s).strip("-")
+
+
+def image_stem(url):
+    """Resim dosya adından yazar adı kalıbını çıkarır:
+    .../murteza-ocakli-kose-yazari-aydinlik-rv4m.jpg -> murteza-ocakli"""
+    name = urlparse(url).path.rsplit("/", 1)[-1]
+    stem = re.sub(r"\.[A-Za-z0-9]+$", "", name)
+    stem = re.sub(r"-[a-z0-9]{4}$", "", stem)            # sondaki rastgele 4 karakter
+    stem = re.sub(r"-kose-yazari(-[a-z]+)?$", "", stem)
+    return stem
+
+
+def looks_like_title(stem, title):
+    """Dosya adı yazı başlığıyla başlıyorsa bu yazının görselidir, yazar portresi değildir."""
+    t = slugify(title)
+    n = min(len(stem), len(t), 15)
+    return n >= 6 and stem[:n] == t[:n]
 
 
 def img_url(img, base):
@@ -69,14 +91,13 @@ def page_author(url, box=None):
     Ad: <meta name/property="author" ya da "articleAuthor">.
     box (kalıp verilirse): bu kalıba uyan yazar sayfası linkinin içindeki resim;
     resmin alt metni yazar adı, kendisi yazar portresidir."""
-    global _page_errors, _page_debug
     try:
         r = get(url)
         soup = BeautifulSoup(r.content, "html.parser")
     except Exception as e:
-        if _page_errors < 2:
+        if STATE["err"] < 2:
             print(f'    sayfa okunamadı: {e}')
-            _page_errors += 1
+            STATE["err"] += 1
         return "", ""
     name = ""
     for key in ("author", "articleAuthor"):
@@ -99,8 +120,8 @@ def page_author(url, box=None):
                 name = name or alt
                 photo = img_url(img, url)
                 break
-    if (not name or (box and not photo)) and _page_debug < 2:
-        _page_debug += 1
+    if (not name or (box and not photo)) and STATE["dbg"] < 2:
+        STATE["dbg"] += 1
         metas = [clean(m.get("name") or m.get("property") or "") for m in soup.find_all("meta")]
         yaz = [a["href"] for a in soup.find_all("a", href=True) if "/yazarlar/" in a["href"]]
         print(f'    teşhis: {url} | {len(r.content)} bayt | başlık: '
@@ -113,7 +134,8 @@ def page_author(url, box=None):
 def from_rss(src):
     root = ET.fromstring(get(src["url"]).content)
     dc = {"dc": "http://purl.org/dc/elements/1.1/"}
-    use_feed_photo = src.get("photo") and not src.get("photo_from_page")
+    use_feed_photo = (src.get("photo") and not src.get("photo_from_page")
+                      and not src.get("author_from_image"))
     out = []
     for it in root.iter("item"):
         link = (it.findtext("link") or "").strip()
@@ -123,13 +145,15 @@ def from_rss(src):
             date = parsedate_to_datetime(it.findtext("pubDate")).isoformat()
         except Exception:
             date = NOW
+        img = rss_photo(it)
         out.append({
             "title": (it.findtext("title") or "").strip(),
             "link": link,
             "author": (it.findtext("dc:creator", namespaces=dc)
                        or it.findtext("author") or "").strip(),
             "date": date,
-            "photo": rss_photo(it) if use_feed_photo else "",
+            "photo": img if use_feed_photo else "",
+            "_img": img,
         })
     return out
 
@@ -267,6 +291,26 @@ def from_html(src):
 PARSERS = {"rss": from_rss, "html": from_html}
 
 
+def apply_image_author(src, it):
+    """RSS resminin dosya adından yazar ve portre çıkarır (author_from_image)."""
+    img = it.get("_img") or ""
+    stem = image_stem(img) if img else ""
+    if not stem or looks_like_title(stem, it["title"]):
+        return                                          # yazının kendi görseli: kullanma
+    slug = ""
+    if src.get("author_regex"):
+        ma = re.search(src["author_regex"], it["link"])
+        slug = ma.group(1) if ma else ""
+    if slug:                                            # link yazarı veriyor: resim ona ait mi?
+        if stem[:10] == slug[:10] and src.get("photo"):
+            it["photo"] = img
+    else:                                               # yazarı dosya adından çıkar
+        if not it["author"] and re.fullmatch(r"[a-z0-9]+(-[a-z0-9]+){0,4}", stem):
+            it["author"] = tr_title(stem.replace("-", " "))
+        if it["author"] and src.get("photo"):
+            it["photo"] = img
+
+
 def main():
     sources = json.load(open("sources.json", encoding="utf-8"))
     try:
@@ -276,6 +320,8 @@ def main():
     by_link = {a["link"]: a for a in old}  # eski kayıtlar (ilk görülme tarihi korunur)
 
     for src in sources:
+        STATE["err"] = 0
+        STATE["dbg"] = 0
         try:
             items = PARSERS[src["type"]](src)
             print(f'{src["name"]}: {len(items)} yazı')
@@ -284,6 +330,8 @@ def main():
             continue
         from_page = src.get("author_from_page")
         photo_page = src.get("photo_from_page")
+        from_img = src.get("author_from_image")
+        fixes = {k.lower(): v for k, v in (src.get("name_fixes") or {}).items()}
         fetched = 0
         for it in items:
             if not (it["link"] and it["title"]):
@@ -294,9 +342,11 @@ def main():
                 # Eski kayıtta fotoğraf yoksa akıştaki bulunanı ekle
                 if it.get("photo") and not prev.get("photo"):
                     prev["photo"] = it["photo"]
-                done = ((prev.get("author") or not from_page)
-                        and (prev.get("photo") or not photo_page))
-                if done:
+                need = ((from_page and not prev.get("author"))
+                        or (photo_page and not prev.get("photo"))
+                        or (from_img and (not prev.get("author")
+                                          or (src.get("photo") and not prev.get("photo")))))
+                if not need:
                     continue
             if from_page and (not it["author"] or photo_page) and fetched < MAX_PAGE_FETCH:
                 name, photo = page_author(it["link"], src.get("author_box"))
@@ -309,6 +359,11 @@ def main():
                 ma = re.search(src["author_regex"], it["link"])
                 if ma:
                     it["author"] = tr_title(ma.group(1).replace("-", " "))
+            if from_img:
+                apply_image_author(src, it)
+            if it["author"] and it["author"].lower() in fixes:
+                it["author"] = fixes[it["author"].lower()]
+            it.pop("_img", None)
             if prev:
                 it["date"] = prev["date"]
             by_link[it["link"]] = it
