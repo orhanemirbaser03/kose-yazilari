@@ -15,6 +15,7 @@ MAX_PAGE_FETCH = 40  # bir çalıştırmada yazar için en fazla bu kadar sayfa 
 NOW = dt.datetime.now(dt.timezone.utc).isoformat(timespec="seconds")
 MRSS = "{http://search.yahoo.com/mrss/}"
 _page_errors = 0
+_page_debug = 0
 
 
 def get(url):
@@ -68,9 +69,10 @@ def page_author(url, box=None):
     Ad: <meta name/property="author" ya da "articleAuthor">.
     box (kalıp verilirse): bu kalıba uyan yazar sayfası linkinin içindeki resim;
     resmin alt metni yazar adı, kendisi yazar portresidir."""
-    global _page_errors
+    global _page_errors, _page_debug
     try:
-        soup = soup_of(url)
+        r = get(url)
+        soup = BeautifulSoup(r.content, "html.parser")
     except Exception as e:
         if _page_errors < 2:
             print(f'    sayfa okunamadı: {e}')
@@ -97,6 +99,14 @@ def page_author(url, box=None):
                 name = name or alt
                 photo = img_url(img, url)
                 break
+    if (not name or (box and not photo)) and _page_debug < 2:
+        _page_debug += 1
+        metas = [clean(m.get("name") or m.get("property") or "") for m in soup.find_all("meta")]
+        yaz = [a["href"] for a in soup.find_all("a", href=True) if "/yazarlar/" in a["href"]]
+        print(f'    teşhis: {url} | {len(r.content)} bayt | başlık: '
+              f'{clean(soup.title.string) if soup.title and soup.title.string else None} | '
+              f'author içeren meta: {[m for m in metas if "uthor" in m]} | '
+              f'/yazarlar/ link: {len(yaz)} | ad: {name!r} | foto: {bool(photo)}')
     return name, photo
 
 
