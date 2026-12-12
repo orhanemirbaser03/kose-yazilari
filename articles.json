@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T21:43:01+00:00",
+ "updated": "2026-12-12T21:53:35+00:00",
  "articles": [
   {
    "title": "ABD’nin teknoloji balonu",
@@ -7,7 +7,8 @@
    "author": "Şule Perinçek",
    "date": "2026-12-13T00:01:00+03:00",
    "photo": "https://img.aydinlik.com.tr/rcman/Cw150h84q95gc/storage/files/images/2026/12/12/sule-perincek-rxbb-ybql.jpg",
-   "source": "Aydınlık"
+   "source": "Aydınlık",
+   "derived": true
   },
   {
    "title": "Türkiye’ye kurulan tuzaklar… Sırlar ortaya dökülüyor",
@@ -15,7 +16,8 @@
    "author": "İsmet Ozcelik",
    "date": "2026-12-13T00:01:00+03:00",
    "photo": "https://img.aydinlik.com.tr/rcman/Cw150h84q95gc/storage/files/images/2026/12/12/ismet-ozcelik-kkn8-ql3l.jpg",
-   "source": "Aydınlık"
+   "source": "Aydınlık",
+   "derived": true
   },
   {
    "title": "Kefeni ceplilere dair",
@@ -23,7 +25,8 @@
    "author": "Latif Bolat",
    "date": "2026-12-13T00:01:00+03:00",
    "photo": "https://img.aydinlik.com.tr/rcman/Cw150h84q95gc/storage/files/images/2026/12/12/latif-bolat-mtgn-otwn.jpg",
-   "source": "Aydınlık"
+   "source": "Aydınlık",
+   "derived": true
   },
   {
    "title": "Beş başlıkta Türkiye’nin dış politika bilançosu",
@@ -1026,7 +1029,8 @@
    "author": "Fırat Özdemir",
    "date": "2026-12-12T05:00:00+03:00",
    "photo": "https://img.nefes.com.tr/rcman/Cw150h84q95gc/storage/files/images/2026/11/18/firat-ozdemir-n2ob.jpg",
-   "source": "Nefes"
+   "source": "Nefes",
+   "derived": true
   },
   {
    "title": "Aradığınız Uzaylılara Şu Anda Ulaşılamıyor",
@@ -1034,15 +1038,17 @@
    "author": "Damla Turgutlu Soybaş",
    "date": "2026-12-12T05:00:00+03:00",
    "photo": "https://img.nefes.com.tr/rcman/Cw150h84q95gc/storage/files/images/2026/11/18/damla-turgutlu-soybas-ihni.jpg",
-   "source": "Nefes"
+   "source": "Nefes",
+   "derived": true
   },
   {
    "title": "Küçük eller büyük hayaller…",
    "link": "https://www.nefes.com.tr/yazarlar/memduh-bayraktaroglu/kucuk-eller-buyuk-hayaller-170457",
-   "author": "Memduh Bayraktaroglu",
+   "author": "Memduh Bayraktaroğlu",
    "date": "2026-12-12T05:00:00+03:00",
    "photo": "https://img.nefes.com.tr/rcman/Cw150h84q95gc/storage/files/images/2026/11/18/memduh-bayraktaroglu-a5bz.jpg",
-   "source": "Nefes"
+   "source": "Nefes",
+   "derived": true
   },
   {
    "title": "Hazine ile Maliye’nin mutsuz evliliği!",
@@ -1050,7 +1056,8 @@
    "author": "Mahmut Aydogmus",
    "date": "2026-12-12T05:00:00+03:00",
    "photo": "https://img.nefes.com.tr/rcman/Cw150h84q95gc/storage/files/images/2026/11/18/mahmut-aydogmus-61rz.jpg",
-   "source": "Nefes"
+   "source": "Nefes",
+   "derived": true
   },
   {
    "title": "Pervin Buldan Kılıçdaroğlu’na ne dedi? CHP-DEM ittifakı mı?",
@@ -1058,15 +1065,17 @@
    "author": "Aytunc Erkin",
    "date": "2026-12-12T05:00:00+03:00",
    "photo": "https://img.nefes.com.tr/rcman/Cw150h84q95gc/storage/files/images/2026/11/18/aytunc-erkin-icui.jpg",
-   "source": "Nefes"
+   "source": "Nefes",
+   "derived": true
   },
   {
    "title": "Bizimkilerde eksik olan birkaç yıldızdan fazlası",
    "link": "https://www.nefes.com.tr/yazarlar/utkan-aydin/bizimkilerde-eksik-olan-birkac-yildizdan-fazlasi-170474",
-   "author": "Utkan Aydin",
+   "author": "Utkan Aydın",
    "date": "2026-12-12T05:00:00+03:00",
    "photo": "https://img.nefes.com.tr/rcman/Cw150h84q95gc/storage/files/images/2026/11/18/utkan-aydin-yinh.jpg",
-   "source": "Nefes"
+   "source": "Nefes",
+   "derived": true
   },
   {
    "title": "Yemen’i anlamak, Yemenlilerin sesini duymak",
@@ -1242,7 +1251,8 @@
    "author": "Doç. Dr. Murteza Ocaklı",
    "date": "2026-12-12T00:30:00+03:00",
    "photo": "https://img.aydinlik.com.tr/rcman/Cw150h84q95gc/storage/files/images/2026/07/04/murteza-ocakli-kose-yazari-aydinlik-rv4m.jpg",
-   "source": "Aydınlık"
+   "source": "Aydınlık",
+   "derived": true
   },
   {
    "title": "Asgari ücret ne kadar olmalı?",
@@ -1250,7 +1260,8 @@
    "author": "Hakan Topkurulu",
    "date": "2026-12-12T00:01:00+03:00",
    "photo": "https://img.aydinlik.com.tr/rcman/Cw150h84q95gc/storage/files/images/2026/12/11/hakan-topkurulu-tile-ipyh-3oax.jpg",
-   "source": "Aydınlık"
+   "source": "Aydınlık",
+   "derived": true
   },
   {
    "title": "Kurtuluşu ateşleyen kadınların mirasçısı CKD",
@@ -1258,7 +1269,8 @@
    "author": "Zerrin Öztürk",
    "date": "2026-12-12T00:01:00+03:00",
    "photo": "https://img.aydinlik.com.tr/rcman/Cw150h84q95gc/storage/files/images/2026/12/11/zerrin-ozturk-9amu-bpgu.jpg",
-   "source": "Aydınlık"
+   "source": "Aydınlık",
+   "derived": true
   },
   {
    "title": "Trump ile hızlandı, onunla bitmeyecek",
@@ -1266,7 +1278,8 @@
    "author": "Fikret Akfırat",
    "date": "2026-12-12T00:01:00+03:00",
    "photo": "https://img.aydinlik.com.tr/rcman/Cw150h84q95gc/storage/files/images/2026/12/11/fikret-akfirat-wn2x-npeg.jpg",
-   "source": "Aydınlık"
+   "source": "Aydınlık",
+   "derived": true
   },
   {
    "title": "Sayın Devlet Baba",
@@ -1274,7 +1287,8 @@
    "author": "Mehmet Yuva",
    "date": "2026-12-12T00:01:00+03:00",
    "photo": "https://img.aydinlik.com.tr/rcman/Cw150h84q95gc/storage/files/images/2026/12/11/mehmet-yuva-iqn7-gnh2.jpg",
-   "source": "Aydınlık"
+   "source": "Aydınlık",
+   "derived": true
   },
   {
    "title": "193. Tablet, Mahsuni",
@@ -1282,7 +1296,8 @@
    "author": "Hüseyin Haydar",
    "date": "2026-12-12T00:01:00+03:00",
    "photo": "https://img.aydinlik.com.tr/rcman/Cw150h84q95gc/storage/files/images/2026/12/11/huseyin-haydar-son-qpik-rpqt.jpg",
-   "source": "Aydınlık"
+   "source": "Aydınlık",
+   "derived": true
   },
   {
    "title": "Olimpiyat yolunda Pekin’in reformu",
@@ -1290,7 +1305,8 @@
    "author": "Savaş Eskigülek",
    "date": "2026-12-12T00:01:00+03:00",
    "photo": "https://img.aydinlik.com.tr/rcman/Cw150h84q95gc/storage/files/images/2026/12/11/savas-eskigulek-912c-1280x720-lfnz-dyex.jpg",
-   "source": "Aydınlık"
+   "source": "Aydınlık",
+   "derived": true
   },
   {
    "title": "Sofranın son kalesi tehlikede, tavuk etinde kritik 42 gün!",
@@ -1324,10 +1340,11 @@
   {
    "title": "Ayna",
    "link": "https://www.nefes.com.tr/yazarlar/fatih-soylemezoglu/ayna-170365",
-   "author": "Fatih Soylemezoglu",
+   "author": "Fatih Soylemezoğlu",
    "date": "2026-12-11T14:01:59+03:00",
    "photo": "https://img.nefes.com.tr/rcman/Cw150h84q95gc/storage/files/images/2026/11/18/fatih-soylemezoglu-3qlm.jpg",
-   "source": "Nefes"
+   "source": "Nefes",
+   "derived": true
   },
   {
    "title": "Afrika'da Türk altını! Hedef milyarlarca dolarlık üretim",
@@ -1436,10 +1453,11 @@
   {
    "title": "Makyavel mi Meryem Uzerli mi?",
    "link": "https://www.nefes.com.tr/yazarlar/memduh-bayraktaroglu/makyavel-mi-meryem-uzerli-mi-170230",
-   "author": "Memduh Bayraktaroglu",
+   "author": "Memduh Bayraktaroğlu",
    "date": "2026-12-11T05:00:00+03:00",
    "photo": "https://img.nefes.com.tr/rcman/Cw150h84q95gc/storage/files/images/2026/11/18/memduh-bayraktaroglu-a5bz.jpg",
-   "source": "Nefes"
+   "source": "Nefes",
+   "derived": true
   },
   {
    "title": "Lütuf mu Hak mı",
@@ -1447,7 +1465,8 @@
    "author": "Soner Yalçın",
    "date": "2026-12-11T05:00:00+03:00",
    "photo": "https://img.nefes.com.tr/rcman/Cw150h84q95gc/storage/files/images/2026/11/18/soner-yalcin-i3eg.jpg",
-   "source": "Nefes"
+   "source": "Nefes",
+   "derived": true
   },
   {
    "title": "Boş ocak fobisi",
@@ -1455,15 +1474,17 @@
    "author": "Deniz Zeyrek",
    "date": "2026-12-11T05:00:00+03:00",
    "photo": "https://img.nefes.com.tr/rcman/Cw150h84q95gc/storage/files/images/2026/11/18/deniz-zeyrek-oyfs.jpg",
-   "source": "Nefes"
+   "source": "Nefes",
+   "derived": true
   },
   {
    "title": "TÜSİAD ile MÜSİAD’ı birleştiren ekonomi!",
    "link": "https://www.nefes.com.tr/yazarlar/murat-muratoglu/tusiad-ile-musiadi-birlestiren-ekonomi-170241",
-   "author": "Murat Muratoglu",
+   "author": "Murat Muratoğlu",
    "date": "2026-12-11T05:00:00+03:00",
    "photo": "https://img.nefes.com.tr/rcman/Cw150h84q95gc/storage/files/images/2026/11/18/murat-muratoglu-sghq.jpg",
-   "source": "Nefes"
+   "source": "Nefes",
+   "derived": true
   },
   {
    "title": "AKP'de 'maaş ve doğal gaz' endişesi. Beklentiyi çok yükseltmeyin...",
@@ -1471,7 +1492,8 @@
    "author": "Nuray Babacan",
    "date": "2026-12-11T05:00:00+03:00",
    "photo": "https://img.nefes.com.tr/rcman/Cw150h84q95gc/storage/files/images/2026/11/18/nuray-babacan-kvda.jpg",
-   "source": "Nefes"
+   "source": "Nefes",
+   "derived": true
   },
   {
    "title": "Yer mi Anadolu delikanlısı o numarayı?",
@@ -1619,7 +1641,8 @@
    "author": "Aydinlik Kapak",
    "date": "2026-12-11T00:01:00+03:00",
    "photo": "https://img.aydinlik.com.tr/rcman/Cw150h84q95gc/storage/files/images/2026/12/10/aydinlik-kapak-vsvc.jpg",
-   "source": "Aydınlık"
+   "source": "Aydınlık",
+   "derived": true
   },
   {
    "title": "Sanayicileri hiç bu kadar öfkeli görmemiştim",
@@ -1627,7 +1650,8 @@
    "author": "İsmet Ozcelik",
    "date": "2026-12-11T00:01:00+03:00",
    "photo": "https://img.aydinlik.com.tr/rcman/Cw150h84q95gc/storage/files/images/2026/12/10/ismet-ozcelik-kkn8-ctvy.jpg",
-   "source": "Aydınlık"
+   "source": "Aydınlık",
+   "derived": true
   },
   {
    "title": "Podovalı küçük vatanseverin öyküsü -1",
@@ -1635,7 +1659,8 @@
    "author": "Erdem İlker Mutlu 46af",
    "date": "2026-12-11T00:01:00+03:00",
    "photo": "https://img.aydinlik.com.tr/rcman/Cw150h84q95gc/storage/files/images/2026/12/10/erdem-ilker-mutlu-46af-8fsk-semd.jpg",
-   "source": "Aydınlık"
+   "source": "Aydınlık",
+   "derived": true
   },
   {
    "title": "İsrail askerleri savaş suçlarını anlatıyor",
@@ -1643,7 +1668,8 @@
    "author": "Tunca Arslan",
    "date": "2026-12-11T00:01:00+03:00",
    "photo": "https://img.aydinlik.com.tr/rcman/Cw150h84q95gc/storage/files/images/2026/12/10/tunca-arslan-uor7-x4gg.jpg",
-   "source": "Aydınlık"
+   "source": "Aydınlık",
+   "derived": true
   },
   {
    "title": "Erol Sayan’ın ardından",
@@ -1691,10 +1717,11 @@
   {
    "title": "Kaptanlık formanın tapusu değildir",
    "link": "https://www.nefes.com.tr/yazarlar/alican-ozcan/kaptanlik-formanin-tapusu-degildir-170074",
-   "author": "Alican Ozcan",
+   "author": "Alican Özcan",
    "date": "2026-12-10T11:19:00+03:00",
    "photo": "https://img.nefes.com.tr/rcman/Cw150h84q95gc/storage/files/images/2026/11/18/alican-ozcan-9tpi.jpg",
-   "source": "Nefes"
+   "source": "Nefes",
+   "derived": true
   },
   {
    "title": "Yapay zekanın yeni dili! Ne konuştuklarını anlamıyorlar",
@@ -1709,7 +1736,8 @@
    "author": "Akin Cavdarli 1wg1 1 1280x720",
    "date": "2026-12-10T10:53:25+03:00",
    "photo": "https://img.aydinlik.com.tr/rcman/Cw150h84q95gc/storage/files/images/2026/10/07/akin-cavdarli-1wg1-1-1280x720-yc21.jpg",
-   "source": "Aydınlık"
+   "source": "Aydınlık",
+   "derived": true
   },
   {
    "title": "5 hizmet tek çatı altında toplandı",
@@ -1789,10 +1817,11 @@
   {
    "title": "Diploma mı, anayasal liyakat mi?..",
    "link": "https://www.nefes.com.tr/yazarlar/memduh-bayraktaroglu/diploma-mi-anayasal-liyakat-mi-169982",
-   "author": "Memduh Bayraktaroglu",
+   "author": "Memduh Bayraktaroğlu",
    "date": "2026-12-10T05:00:00+03:00",
    "photo": "https://img.nefes.com.tr/rcman/Cw150h84q95gc/storage/files/images/2026/11/18/memduh-bayraktaroglu-a5bz.jpg",
-   "source": "Nefes"
+   "source": "Nefes",
+   "derived": true
   },
   {
    "title": "Yapay zekâ bile şaşırdı",
@@ -1800,7 +1829,8 @@
    "author": "Can Atakli",
    "date": "2026-12-10T05:00:00+03:00",
    "photo": "https://img.nefes.com.tr/rcman/Cw150h84q95gc/storage/files/images/2026/11/18/can-atakli-kz2v.jpg",
-   "source": "Nefes"
+   "source": "Nefes",
+   "derived": true
   },
   {
    "title": "AKP’nin boş övünmesi",
@@ -1808,7 +1838,8 @@
    "author": "Soner Yalçın",
    "date": "2026-12-10T05:00:00+03:00",
    "photo": "https://img.nefes.com.tr/rcman/Cw150h84q95gc/storage/files/images/2026/11/18/soner-yalcin-i3eg.jpg",
-   "source": "Nefes"
+   "source": "Nefes",
+   "derived": true
   },
   {
    "title": "Yargıtay’dan bir ilk: Kendini tekzip eden karar!",
@@ -1816,15 +1847,17 @@
    "author": "Deniz Zeyrek",
    "date": "2026-12-10T05:00:00+03:00",
    "photo": "https://img.nefes.com.tr/rcman/Cw150h84q95gc/storage/files/images/2026/11/18/deniz-zeyrek-oyfs.jpg",
-   "source": "Nefes"
+   "source": "Nefes",
+   "derived": true
   },
   {
    "title": "Fon vurgununun 3 perdesi. Hesap kapanmadı",
    "link": "https://www.nefes.com.tr/yazarlar/murat-muratoglu/fon-vurgununun-3-perdesi-hesap-kapanmadi-169990",
-   "author": "Murat Muratoglu",
+   "author": "Murat Muratoğlu",
    "date": "2026-12-10T05:00:00+03:00",
    "photo": "https://img.nefes.com.tr/rcman/Cw150h84q95gc/storage/files/images/2026/11/18/murat-muratoglu-sghq.jpg",
-   "source": "Nefes"
+   "source": "Nefes",
+   "derived": true
   },
   {
    "title": "Manisa Büyükşehir Belediye Başkanı Besim Dutlulu: ‘Suçlu benmişim gibi, ben yapmışım gibi arkadaşlarımızın etmediği laf kalmadı’",
@@ -1832,15 +1865,17 @@
    "author": "Aytunc Erkin",
    "date": "2026-12-10T05:00:00+03:00",
    "photo": "https://img.nefes.com.tr/rcman/Cw150h84q95gc/storage/files/images/2026/11/18/aytunc-erkin-icui.jpg",
-   "source": "Nefes"
+   "source": "Nefes",
+   "derived": true
   },
   {
    "title": "Efendilerin yarattığı köle ülkeler!",
    "link": "https://www.nefes.com.tr/yazarlar/umit-zileli/efendilerin-yarattigi-kole-ulkeler-169993",
-   "author": "Umit Zileli",
+   "author": "Ümit Zileli",
    "date": "2026-12-10T05:00:00+03:00",
    "photo": "https://img.nefes.com.tr/rcman/Cw150h84q95gc/storage/files/images/2026/11/18/umit-zileli-opup.jpg",
-   "source": "Nefes"
+   "source": "Nefes",
+   "derived": true
   },
   {
    "title": "Altıntaş’ta yatırımım olsa…",
@@ -2002,7 +2037,8 @@
    "author": "Gozen Esmer Qv1z",
    "date": "2026-12-10T00:10:00+03:00",
    "photo": "https://img.aydinlik.com.tr/rcman/Cw150h84q95gc/storage/files/images/2026/12/02/gozen-esmer-qv1z-xmlr-dzv6.jpg",
-   "source": "Aydınlık"
+   "source": "Aydınlık",
+   "derived": true
   },
   {
    "title": "Dost dost diye kime diyeceğiz ABD’ye mi",
@@ -2010,7 +2046,8 @@
    "author": "Şule Perinçek",
    "date": "2026-12-10T00:01:00+03:00",
    "photo": "https://img.aydinlik.com.tr/rcman/Cw150h84q95gc/storage/files/images/2026/12/09/sule-perincek-rxbb-tp2x.jpg",
-   "source": "Aydınlık"
+   "source": "Aydınlık",
+   "derived": true
   },
   {
    "title": "ABD/İsrail-İran savaşında yeni aşama",
@@ -2018,7 +2055,8 @@
    "author": "İsmet Ozcelik",
    "date": "2026-12-10T00:01:00+03:00",
    "photo": "https://img.aydinlik.com.tr/rcman/Cw150h84q95gc/storage/files/images/2026/12/09/ismet-ozcelik-kkn8-sbul.jpg",
-   "source": "Aydınlık"
+   "source": "Aydınlık",
+   "derived": true
   },
   {
    "title": "Suriye’de iki yılın bilançosu",
@@ -2026,7 +2064,8 @@
    "author": "Fikret Akfırat",
    "date": "2026-12-10T00:01:00+03:00",
    "photo": "https://img.aydinlik.com.tr/rcman/Cw150h84q95gc/storage/files/images/2026/12/09/fikret-akfirat-wn2x-6avi.jpg",
-   "source": "Aydınlık"
+   "source": "Aydınlık",
+   "derived": true
   },
   {
    "title": "Ya faşizm ya devrim",
@@ -2034,15 +2073,17 @@
    "author": "Cem Zeren",
    "date": "2026-12-10T00:01:00+03:00",
    "photo": "https://img.aydinlik.com.tr/rcman/Cw150h84q95gc/storage/files/images/2026/12/09/cem-zeren-d9mt-bod5.jpg",
-   "source": "Aydınlık"
+   "source": "Aydınlık",
+   "derived": true
   },
   {
    "title": "Caciki değil Cacık!",
    "link": "https://www.nefes.com.tr/yazarlar/fatih-soylemezoglu/caciki-degil-cacik-169857",
-   "author": "Fatih Soylemezoglu",
+   "author": "Fatih Soylemezoğlu",
    "date": "2026-12-09T11:57:57+03:00",
    "photo": "https://img.nefes.com.tr/rcman/Cw150h84q95gc/storage/files/images/2026/11/18/fatih-soylemezoglu-3qlm.jpg",
-   "source": "Nefes"
+   "source": "Nefes",
+   "derived": true
   },
   {
    "title": "AB'nin yeni Rusya planı, yaptırımların kalkması bile gündemde",
@@ -2111,15 +2152,17 @@
    "author": "Damla Turgutlu Soybaş",
    "date": "2026-12-09T05:00:00+03:00",
    "photo": "https://img.nefes.com.tr/rcman/Cw150h84q95gc/storage/files/images/2026/11/18/damla-turgutlu-soybas-ihni.jpg",
-   "source": "Nefes"
+   "source": "Nefes",
+   "derived": true
   },
   {
    "title": "Ülkeleri kolay yönetmenin üç yolu",
    "link": "https://www.nefes.com.tr/yazarlar/memduh-bayraktaroglu/ulkeleri-kolay-yonetmenin-uc-yolu-169758",
-   "author": "Memduh Bayraktaroglu",
+   "author": "Memduh Bayraktaroğlu",
    "date": "2026-12-09T05:00:00+03:00",
    "photo": "https://img.nefes.com.tr/rcman/Cw150h84q95gc/storage/files/images/2026/11/18/memduh-bayraktaroglu-a5bz.jpg",
-   "source": "Nefes"
+   "source": "Nefes",
+   "derived": true
   },
   {
    "title": "Meclis kışlaya dönmüş gibi",
@@ -2127,7 +2170,8 @@
    "author": "Can Atakli",
    "date": "2026-12-09T05:00:00+03:00",
    "photo": "https://img.nefes.com.tr/rcman/Cw150h84q95gc/storage/files/images/2026/11/18/can-atakli-kz2v.jpg",
-   "source": "Nefes"
+   "source": "Nefes",
+   "derived": true
   },
   {
    "title": "2027’de seçim var",
@@ -2135,7 +2179,8 @@
    "author": "Soner Yalçın",
    "date": "2026-12-09T05:00:00+03:00",
    "photo": "https://img.nefes.com.tr/rcman/Cw150h84q95gc/storage/files/images/2026/11/18/soner-yalcin-i3eg.jpg",
-   "source": "Nefes"
+   "source": "Nefes",
+   "derived": true
   },
   {
    "title": "AK Parti TBMM’ye dönmeli",
@@ -2143,7 +2188,8 @@
    "author": "Deniz Zeyrek",
    "date": "2026-12-09T05:00:00+03:00",
    "photo": "https://img.nefes.com.tr/rcman/Cw150h84q95gc/storage/files/images/2026/11/18/deniz-zeyrek-oyfs.jpg",
-   "source": "Nefes"
+   "source": "Nefes",
+   "derived": true
   },
   {
    "title": "Bir garip F-35 meselesi!",
@@ -2151,7 +2197,8 @@
    "author": "Mahmut Aydogmus",
    "date": "2026-12-09T05:00:00+03:00",
    "photo": "https://img.nefes.com.tr/rcman/Cw150h84q95gc/storage/files/images/2026/11/18/mahmut-aydogmus-61rz.jpg",
-   "source": "Nefes"
+   "source": "Nefes",
+   "derived": true
   },
   {
    "title": "Irak gerginliği ve kurnazlıklar… Açılımda 2027 senaryoları",
@@ -2159,15 +2206,17 @@
    "author": "Nuray Babacan",
    "date": "2026-12-09T05:00:00+03:00",
    "photo": "https://img.nefes.com.tr/rcman/Cw150h84q95gc/storage/files/images/2026/11/18/nuray-babacan-kvda.jpg",
-   "source": "Nefes"
+   "source": "Nefes",
+   "derived": true
   },
   {
    "title": "Fon vurgununun üç perdesi. Fiyat sormayan müşteri!",
    "link": "https://www.nefes.com.tr/yazarlar/murat-muratoglu/fon-vurgununun-uc-perdesi-fiyat-sormayan-musteri-169783",
-   "author": "Murat Muratoglu",
+   "author": "Murat Muratoğlu",
    "date": "2026-12-09T05:00:00+03:00",
    "photo": "https://img.nefes.com.tr/rcman/Cw150h84q95gc/storage/files/images/2026/11/18/murat-muratoglu-sghq.jpg",
-   "source": "Nefes"
+   "source": "Nefes",
+   "derived": true
   },
   {
    "title": "Sâdabâd’a gidelim",
@@ -2252,7 +2301,8 @@
    "author": "İsmet Ozcelik",
    "date": "2026-12-09T00:01:00+03:00",
    "photo": "https://img.aydinlik.com.tr/rcman/Cw150h84q95gc/storage/files/images/2026/12/08/ismet-ozcelik-kkn8-7nd6.jpg",
-   "source": "Aydınlık"
+   "source": "Aydınlık",
+   "derived": true
   },
   {
    "title": "Evrimin gerisine yolculuk",
@@ -2260,7 +2310,8 @@
    "author": "Erdem İlker Mutlu 46af",
    "date": "2026-12-09T00:01:00+03:00",
    "photo": "https://img.aydinlik.com.tr/rcman/Cw150h84q95gc/storage/files/images/2026/12/08/erdem-ilker-mutlu-46af-8fsk-qxuz.jpg",
-   "source": "Aydınlık"
+   "source": "Aydınlık",
+   "derived": true
   },
   {
    "title": "Suriye’de Esad’ı yıkan 8 Aralık Türkiye için hayır mı şer mi?",
@@ -2268,7 +2319,8 @@
    "author": "Mehmet Yuva",
    "date": "2026-12-09T00:01:00+03:00",
    "photo": "https://img.aydinlik.com.tr/rcman/Cw150h84q95gc/storage/files/images/2026/12/08/mehmet-yuva-iqn7-fjnw.jpg",
-   "source": "Aydınlık"
+   "source": "Aydınlık",
+   "derived": true
   },
   {
    "title": "Susuz Yaz’ın başına gelenler",
@@ -2276,7 +2328,8 @@
    "author": "Burcak Evren",
    "date": "2026-12-09T00:01:00+03:00",
    "photo": "https://img.aydinlik.com.tr/rcman/Cw150h84q95gc/storage/files/images/2026/12/08/burcak-evren-ig3f-lr7c.jpg",
-   "source": "Aydınlık"
+   "source": "Aydınlık",
+   "derived": true
   },
   {
    "title": "Voleybol tarihindeki Türk hâkimiyeti",
@@ -2284,7 +2337,8 @@
    "author": "Savaş Eskigülek",
    "date": "2026-12-09T00:01:00+03:00",
    "photo": "https://img.aydinlik.com.tr/rcman/Cw150h84q95gc/storage/files/images/2026/12/08/savas-eskigulek-912c-1280x720-lfnz-edcl.jpg",
-   "source": "Aydınlık"
+   "source": "Aydınlık",
+   "derived": true
   },
   {
    "title": "Avrupa'nın 72 saatlik hazırlığı! Evlerde yeni dönem",
@@ -2328,15 +2382,17 @@
    "author": "Akin Cavdarli 1wg1 1 1280x720",
    "date": "2026-12-08T10:35:46+03:00",
    "photo": "https://img.aydinlik.com.tr/rcman/Cw150h84q95gc/storage/files/images/2026/10/07/akin-cavdarli-1wg1-1-1280x720-yc21.jpg",
-   "source": "Aydınlık"
+   "source": "Aydınlık",
+   "derived": true
   },
   {
    "title": "Diploma",
    "link": "https://www.aydinlik.com.tr/koseyazisi/diploma-602635",
-   "author": "Gunes Batum Urtb",
+   "author": "Güneş Batum Urtb",
    "date": "2026-12-08T09:51:45+03:00",
    "photo": "https://img.aydinlik.com.tr/rcman/Cw150h84q95gc/storage/files/images/2026/06/06/gunes-batum-urtb-msim.jpg",
-   "source": "Aydınlık"
+   "source": "Aydınlık",
+   "derived": true
   },
   {
    "title": "Elektrikte yeni sınır! Ailelerin 250 kilovatsaat hesabı",
@@ -2355,10 +2411,11 @@
   {
    "title": "Fon vurgununun 3 perdesi. Fondan önce valiz vardı!",
    "link": "https://www.nefes.com.tr/yazarlar/murat-muratoglu/fon-vurgununun-3-perdesi-fondan-once-valiz-vardi-169572",
-   "author": "Murat Muratoglu",
+   "author": "Murat Muratoğlu",
    "date": "2026-12-08T06:40:00+03:00",
    "photo": "https://img.nefes.com.tr/rcman/Cw150h84q95gc/storage/files/images/2026/11/18/murat-muratoglu-sghq.jpg",
-   "source": "Nefes"
+   "source": "Nefes",
+   "derived": true
   },
   {
    "title": "Tersine Tarih",
@@ -2422,7 +2479,8 @@
    "author": "Nevşin Mengü",
    "date": "2026-12-08T05:00:00+03:00",
    "photo": "https://img.nefes.com.tr/rcman/Cw150h84q95gc/storage/files/images/2026/11/18/nevsin-mengu-d4s3.jpg",
-   "source": "Nefes"
+   "source": "Nefes",
+   "derived": true
   },
   {
    "title": "Tehdidi bırakın, açıklayın",
@@ -2430,7 +2488,8 @@
    "author": "Can Atakli",
    "date": "2026-12-08T05:00:00+03:00",
    "photo": "https://img.nefes.com.tr/rcman/Cw150h84q95gc/storage/files/images/2026/11/18/can-atakli-kz2v.jpg",
-   "source": "Nefes"
+   "source": "Nefes",
+   "derived": true
   },
   {
    "title": "Piyasaya düşmeyen bir devrimci",
@@ -2438,7 +2497,8 @@
    "author": "Soner Yalçın",
    "date": "2026-12-08T05:00:00+03:00",
    "photo": "https://img.nefes.com.tr/rcman/Cw150h84q95gc/storage/files/images/2026/11/18/soner-yalcin-i3eg.jpg",
-   "source": "Nefes"
+   "source": "Nefes",
+   "derived": true
   },
   {
    "title": "Bu ataletin sebebi ne?",
@@ -2446,7 +2506,8 @@
    "author": "Deniz Zeyrek",
    "date": "2026-12-08T05:00:00+03:00",
    "photo": "https://img.nefes.com.tr/rcman/Cw150h84q95gc/storage/files/images/2026/11/18/deniz-zeyrek-oyfs.jpg",
-   "source": "Nefes"
+   "source": "Nefes",
+   "derived": true
   },
   {
    "title": "Özel’in ittifakı milliyetçiler mi?",
@@ -2454,7 +2515,8 @@
    "author": "Aytunc Erkin",
    "date": "2026-12-08T05:00:00+03:00",
    "photo": "https://img.nefes.com.tr/rcman/Cw150h84q95gc/storage/files/images/2026/11/18/aytunc-erkin-icui.jpg",
-   "source": "Nefes"
+   "source": "Nefes",
+   "derived": true
   },
   {
    "title": "Bu futbolcular maç seçiyor",
@@ -2462,15 +2524,17 @@
    "author": "Argun Darici",
    "date": "2026-12-08T05:00:00+03:00",
    "photo": "https://img.nefes.com.tr/rcman/Cw150h84q95gc/storage/files/images/2026/11/18/argun-darici-ifdd.jpg",
-   "source": "Nefes"
+   "source": "Nefes",
+   "derived": true
   },
   {
    "title": "Ulus devlet ölmez!",
    "link": "https://www.nefes.com.tr/yazarlar/umit-zileli/ulus-devlet-olmez-169544",
-   "author": "Umit Zileli",
+   "author": "Ümit Zileli",
    "date": "2026-12-08T05:00:00+03:00",
    "photo": "https://img.nefes.com.tr/rcman/Cw150h84q95gc/storage/files/images/2026/11/18/umit-zileli-opup.jpg",
-   "source": "Nefes"
+   "source": "Nefes",
+   "derived": true
   },
   {
    "title": "ABD Senatosu’nda İsrail’i korkutan gelişmeler..",
@@ -2548,7 +2612,8 @@
    "author": "Hakan Topkurulu",
    "date": "2026-12-08T00:01:00+03:00",
    "photo": "https://img.aydinlik.com.tr/rcman/Cw150h84q95gc/storage/files/images/2026/12/07/hakan-topkurulu-tile-ipyh-nude.jpg",
-   "source": "Aydınlık"
+   "source": "Aydınlık",
+   "derived": true
   },
   {
    "title": "Turunçgillerde su ve azot fazlalığı",
@@ -2556,7 +2621,8 @@
    "author": "Anilardaki Nato",
    "date": "2026-12-08T00:01:00+03:00",
    "photo": "https://img.aydinlik.com.tr/rcman/Cw150h84q95gc/storage/files/images/2026/12/07/anilardaki-nato-rw8z-1uye.jpg",
-   "source": "Aydınlık"
+   "source": "Aydınlık",
+   "derived": true
   },
   {
    "title": "Hacıbektaş’a yas yakışmaz!",
@@ -2564,15 +2630,17 @@
    "author": "Erdem Comert 28ez",
    "date": "2026-12-08T00:01:00+03:00",
    "photo": "https://img.aydinlik.com.tr/rcman/Cw150h84q95gc/storage/files/images/2026/12/07/erdem-comert-28ez-wrp0-xeil.jpg",
-   "source": "Aydınlık"
+   "source": "Aydınlık",
+   "derived": true
   },
   {
    "title": "Geceler gündüz mü olacak?",
    "link": "https://www.aydinlik.com.tr/koseyazisi/geceler-gunduz-mu-olacak-602586",
-   "author": "Ugur Guven",
+   "author": "Uğur Guven",
    "date": "2026-12-08T00:01:00+03:00",
    "photo": "https://img.aydinlik.com.tr/rcman/Cw150h84q95gc/storage/files/images/2026/12/07/ugur-guven-ugn6-twc2.jpg",
-   "source": "Aydınlık"
+   "source": "Aydınlık",
+   "derived": true
   },
   {
    "title": "Çin futbolunun anahtarı: Gençler",
@@ -2580,7 +2648,8 @@
    "author": "Aydinlik Kapak",
    "date": "2026-12-08T00:01:00+03:00",
    "photo": "https://img.aydinlik.com.tr/rcman/Cw150h84q95gc/storage/files/images/2026/12/07/aydinlik-kapak-pbog.jpg",
-   "source": "Aydınlık"
+   "source": "Aydınlık",
+   "derived": true
   },
   {
    "title": "Cengiz Han'ın sırları topraktan çıktı! Ağaç kabuğundaki büyük gizem",
@@ -2616,7 +2685,8 @@
    "author": "Akin Cavdarli 1wg1 1 1280x720",
    "date": "2026-12-07T11:51:45+03:00",
    "photo": "https://img.aydinlik.com.tr/rcman/Cw150h84q95gc/storage/files/images/2026/10/07/akin-cavdarli-1wg1-1-1280x720-yc21.jpg",
-   "source": "Aydınlık"
+   "source": "Aydınlık",
+   "derived": true
   },
   {
    "title": "KKTC'nin varlık sınavı, egemenlik elden gider mi?",
@@ -2685,15 +2755,17 @@
    "author": "Damla Turgutlu Soybaş",
    "date": "2026-12-07T05:00:00+03:00",
    "photo": "https://img.nefes.com.tr/rcman/Cw150h84q95gc/storage/files/images/2026/11/18/damla-turgutlu-soybas-ihni.jpg",
-   "source": "Nefes"
+   "source": "Nefes",
+   "derived": true
   },
   {
    "title": "Hayatın iki görünmez ortağı: Risk ve şans",
    "link": "https://www.nefes.com.tr/yazarlar/memduh-bayraktaroglu/hayatin-iki-gorunmez-ortagi-risk-ve-sans-169310",
-   "author": "Memduh Bayraktaroglu",
+   "author": "Memduh Bayraktaroğlu",
    "date": "2026-12-07T05:00:00+03:00",
    "photo": "https://img.nefes.com.tr/rcman/Cw150h84q95gc/storage/files/images/2026/11/18/memduh-bayraktaroglu-a5bz.jpg",
-   "source": "Nefes"
+   "source": "Nefes",
+   "derived": true
   },
   {
    "title": "Kim o canavarlar?",
@@ -2701,7 +2773,8 @@
    "author": "Deniz Zeyrek",
    "date": "2026-12-07T05:00:00+03:00",
    "photo": "https://img.nefes.com.tr/rcman/Cw150h84q95gc/storage/files/images/2026/11/18/deniz-zeyrek-oyfs.jpg",
-   "source": "Nefes"
+   "source": "Nefes",
+   "derived": true
   },
   {
    "title": "Haftanın karması! Diploma, fon ve güven hasarı",
@@ -2709,15 +2782,17 @@
    "author": "Nuray Babacan",
    "date": "2026-12-07T05:00:00+03:00",
    "photo": "https://img.nefes.com.tr/rcman/Cw150h84q95gc/storage/files/images/2026/11/18/nuray-babacan-kvda.jpg",
-   "source": "Nefes"
+   "source": "Nefes",
+   "derived": true
   },
   {
    "title": "Avrupa nasıl uluslaştı?",
    "link": "https://www.nefes.com.tr/yazarlar/umit-zileli/avrupa-nasil-uluslasti-169317",
-   "author": "Umit Zileli",
+   "author": "Ümit Zileli",
    "date": "2026-12-07T05:00:00+03:00",
    "photo": "https://img.nefes.com.tr/rcman/Cw150h84q95gc/storage/files/images/2026/11/18/umit-zileli-opup.jpg",
-   "source": "Nefes"
+   "source": "Nefes",
+   "derived": true
   },
   {
    "title": "Kolak tedirgin Aydın yetersiz",
@@ -2725,15 +2800,17 @@
    "author": "Argun Darici",
    "date": "2026-12-07T05:00:00+03:00",
    "photo": "https://img.nefes.com.tr/rcman/Cw150h84q95gc/storage/files/images/2026/11/18/argun-darici-ifdd.jpg",
-   "source": "Nefes"
+   "source": "Nefes",
+   "derived": true
   },
   {
    "title": "Gol çok!",
    "link": "https://www.nefes.com.tr/yazarlar/fatih-soylemezoglu/gol-cok-169322",
-   "author": "Fatih Soylemezoglu",
+   "author": "Fatih Soylemezoğlu",
    "date": "2026-12-07T05:00:00+03:00",
    "photo": "https://img.nefes.com.tr/rcman/Cw150h84q95gc/storage/files/images/2026/11/18/fatih-soylemezoglu-3qlm.jpg",
-   "source": "Nefes"
+   "source": "Nefes",
+   "derived": true
   },
   {
    "title": "Düşüncenin İslam’la ilişkisinden ne anlamalıyız? (9)",
@@ -2811,15 +2888,17 @@
    "author": "Hakan Topkurulu",
    "date": "2026-12-07T00:01:00+03:00",
    "photo": "https://img.aydinlik.com.tr/rcman/Cw150h84q95gc/storage/files/images/2026/12/06/hakan-topkurulu-tile-ipyh-77ao.jpg",
-   "source": "Aydınlık"
+   "source": "Aydınlık",
+   "derived": true
   },
   {
    "title": "Suriye’de yeni tezgâh",
    "link": "https://www.aydinlik.com.tr/koseyazisi/suriyede-yeni-tezgah-602422",
-   "author": "Dogan Akdeniz",
+   "author": "Doğan Akdeniz",
    "date": "2026-12-07T00:01:00+03:00",
    "photo": "https://img.aydinlik.com.tr/rcman/Cw150h84q95gc/storage/files/images/2026/12/06/dogan-akdeniz-f1rt-v3ii.jpg",
-   "source": "Aydınlık"
+   "source": "Aydınlık",
+   "derived": true
   },
   {
    "title": "SEDEFED 18. Rekabet Kongresi",
@@ -2827,7 +2906,8 @@
    "author": "Melih Bas İodf",
    "date": "2026-12-07T00:01:00+03:00",
    "photo": "https://img.aydinlik.com.tr/rcman/Cw150h84q95gc/storage/files/images/2026/12/06/melih-bas-iodf-kwpm.jpg",
-   "source": "Aydınlık"
+   "source": "Aydınlık",
+   "derived": true
   },
   {
    "title": "Türk kahvesi eşliğinde 5 Aralık",
@@ -2835,7 +2915,8 @@
    "author": "Asli Mutlu",
    "date": "2026-12-07T00:01:00+03:00",
    "photo": "https://img.aydinlik.com.tr/rcman/Cw150h84q95gc/storage/files/images/2026/12/06/asli-mutlu-wnfh-xohf.jpg",
-   "source": "Aydınlık"
+   "source": "Aydınlık",
+   "derived": true
   },
   {
    "title": "Türkiye’nin gündemi İmamoğlu’nun diploması mı?",
@@ -2843,15 +2924,17 @@
    "author": "İsmet Ozcelik",
    "date": "2026-12-07T00:01:00+03:00",
    "photo": "https://img.aydinlik.com.tr/rcman/Cw150h84q95gc/storage/files/images/2026/12/06/ismet-ozcelik-kkn8-kxzt.jpg",
-   "source": "Aydınlık"
+   "source": "Aydınlık",
+   "derived": true
   },
   {
    "title": "Dersine çalışan Türkiye",
    "link": "https://www.aydinlik.com.tr/koseyazisi/dersine-calisan-turkiye-602434",
-   "author": "Serdar Alicavusoglu Pl3w Flci",
+   "author": "Serdar Alicavusoğlu Pl3w Flci",
    "date": "2026-12-07T00:01:00+03:00",
    "photo": "https://img.aydinlik.com.tr/rcman/Cw150h84q95gc/storage/files/images/2026/12/06/serdar-alicavusoglu-pl3w-flci-gbyo.jpg",
-   "source": "Aydınlık"
+   "source": "Aydınlık",
+   "derived": true
   },
   {
    "title": "NATO ve AB’de Ukrayna çatlağı büyüyor",
@@ -2859,7 +2942,8 @@
    "author": "Ali Riza Tasdelen",
    "date": "2026-12-07T00:01:00+03:00",
    "photo": "https://img.aydinlik.com.tr/rcman/Cw150h84q95gc/storage/files/images/2026/12/06/ali-riza-tasdelen-b2dy-o2rz.jpg",
-   "source": "Aydınlık"
+   "source": "Aydınlık",
+   "derived": true
   },
   {
    "title": "134. Tablet, Şuara",
@@ -2867,7 +2951,8 @@
    "author": "Hüseyin Haydar",
    "date": "2026-12-07T00:01:00+03:00",
    "photo": "https://img.aydinlik.com.tr/rcman/Cw150h84q95gc/storage/files/images/2026/12/06/huseyin-haydar-son-qpik-daix.jpg",
-   "source": "Aydınlık"
+   "source": "Aydınlık",
+   "derived": true
   },
   {
    "title": "Değişim bitti sıra dokunuşta",
@@ -2882,14 +2967,17 @@
    "author": "Deniz Zeyrek",
    "date": "2026-12-06T14:08:00+03:00",
    "photo": "https://img.nefes.com.tr/rcman/Cw150h84q95gc/storage/files/images/2026/11/18/deniz-zeyrek-oyfs.jpg",
-   "source": "Nefes"
+   "source": "Nefes",
+   "derived": true
   },
   {
    "title": "Soykırımın başka bir yöntemi - 3: Kısırlaştırma ile soykırım yapan batılı ülkeler",
    "link": "https://www.aydinlik.com.tr/",
-   "author": "",
+   "author": "Berna Gronlandli Kadinlarin Protes",
    "date": "2026-12-06T14:00:00+03:00",
-   "source": "Aydınlık"
+   "photo": "https://img.aydinlik.com.tr/rcman/Cw150h84q95gc/storage/files/images/2026/12/06/berna-gronlandli-kadinlarin-protes-cyri.jpg",
+   "source": "Aydınlık",
+   "derived": true
   },
   {
    "title": "Piyanoda Anadolu'nun İzleri",
@@ -2897,7 +2985,8 @@
    "author": "Kadim 2",
    "date": "2026-12-06T14:00:00+03:00",
    "photo": "https://img.aydinlik.com.tr/rcman/Cw150h84q95gc/storage/files/images/2026/12/06/kadim-2-u7qa.jpg",
-   "source": "Aydınlık"
+   "source": "Aydınlık",
+   "derived": true
   },
   {
    "title": "Kış mevsiminde sağlığı korumak",
@@ -2905,7 +2994,8 @@
    "author": "Ramazan İnci",
    "date": "2026-12-06T14:00:00+03:00",
    "photo": "https://img.aydinlik.com.tr/rcman/Cw150h84q95gc/storage/files/images/2026/12/06/ramazan-inci-gwy3.jpg",
-   "source": "Aydınlık"
+   "source": "Aydınlık",
+   "derived": true
   },
   {
    "title": "‘Siyasi tecrit duvarı’ yıkıldı: BSW, AfD ile iş birliğinin yolunu açtı",
@@ -2927,7 +3017,8 @@
    "author": "Manset Massimiliano Ay",
    "date": "2026-12-06T14:00:00+03:00",
    "photo": "https://img.aydinlik.com.tr/rcman/Cw150h84q95gc/storage/files/images/2026/12/06/manset-massimiliano-ay-y4cf.jpg",
-   "source": "Aydınlık"
+   "source": "Aydınlık",
+   "derived": true
   },
   {
    "title": "Kırım Köprüsü saldırısı Hollanda'yı karıştırdı: Destinus'a savcılık incelemesi",
@@ -2935,15 +3026,17 @@
    "author": "İkinci Haber",
    "date": "2026-12-06T14:00:00+03:00",
    "photo": "https://img.aydinlik.com.tr/rcman/Cw150h84q95gc/storage/files/images/2026/12/06/ikinci-haber-r9j7.jpg",
-   "source": "Aydınlık"
+   "source": "Aydınlık",
+   "derived": true
   },
   {
    "title": "Aziz Yıldırım'ı üzen asıl gerçek",
    "link": "https://www.nefes.com.tr/yazarlar/alican-ozcan/aziz-yildirimi-uzen-asil-gercek-169152",
-   "author": "Alican Ozcan",
+   "author": "Alican Özcan",
    "date": "2026-12-06T10:07:00+03:00",
    "photo": "https://img.nefes.com.tr/rcman/Cw150h84q95gc/storage/files/images/2026/11/18/alican-ozcan-9tpi.jpg",
-   "source": "Nefes"
+   "source": "Nefes",
+   "derived": true
   },
   {
    "title": "Lorca",
@@ -3007,7 +3100,8 @@
    "author": "Argun Darici",
    "date": "2026-12-06T05:00:00+03:00",
    "photo": "https://img.nefes.com.tr/rcman/Cw150h84q95gc/storage/files/images/2026/11/18/argun-darici-ifdd.jpg",
-   "source": "Nefes"
+   "source": "Nefes",
+   "derived": true
   },
   {
    "title": "Meclis’i savunmak",
@@ -3015,15 +3109,17 @@
    "author": "Nevşin Mengü",
    "date": "2026-12-06T05:00:00+03:00",
    "photo": "https://img.nefes.com.tr/rcman/Cw150h84q95gc/storage/files/images/2026/11/18/nevsin-mengu-d4s3.jpg",
-   "source": "Nefes"
+   "source": "Nefes",
+   "derived": true
   },
   {
    "title": "Bas gaza Vali Bey bas gaza!",
    "link": "https://www.nefes.com.tr/yazarlar/murat-muratoglu/bas-gaza-vali-bey-bas-gaza-169110",
-   "author": "Murat Muratoglu",
+   "author": "Murat Muratoğlu",
    "date": "2026-12-06T05:00:00+03:00",
    "photo": "https://img.nefes.com.tr/rcman/Cw150h84q95gc/storage/files/images/2026/11/18/murat-muratoglu-sghq.jpg",
-   "source": "Nefes"
+   "source": "Nefes",
+   "derived": true
   },
   {
    "title": "Kim korundu kim tasfiye edildi? Bir aile bir fonla karşılaştı ve...",
@@ -3031,7 +3127,8 @@
    "author": "Aytunc Erkin",
    "date": "2026-12-06T05:00:00+03:00",
    "photo": "https://img.nefes.com.tr/rcman/Cw150h84q95gc/storage/files/images/2026/11/18/aytunc-erkin-icui.jpg",
-   "source": "Nefes"
+   "source": "Nefes",
+   "derived": true
   },
   {
    "title": "Nazi-Siyonistler kiliseleri de yakıyorlar...",
@@ -3053,7 +3150,8 @@
    "author": "Hakan Topkurulu",
    "date": "2026-12-06T00:01:00+03:00",
    "photo": "https://img.aydinlik.com.tr/rcman/Cw150h84q95gc/storage/files/images/2026/12/05/hakan-topkurulu-tile-ipyh-uc9h.jpg",
-   "source": "Aydınlık"
+   "source": "Aydınlık",
+   "derived": true
   },
   {
    "title": "İran’ın F-35’i yoktu ama ABD/İsrail’i yendi",
@@ -3061,7 +3159,8 @@
    "author": "İsmet Ozcelik",
    "date": "2026-12-06T00:01:00+03:00",
    "photo": "https://img.aydinlik.com.tr/rcman/Cw150h84q95gc/storage/files/images/2026/12/05/ismet-ozcelik-kkn8-fufx.jpg",
-   "source": "Aydınlık"
+   "source": "Aydınlık",
+   "derived": true
   },
   {
    "title": "Dünyanın damarları-7: Avrasya’nın üretim hattı",
