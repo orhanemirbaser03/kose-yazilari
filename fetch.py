@@ -291,6 +291,41 @@ def load_directory(src, names):
     return photos
 
 
+TR_MONTHS = {"ocak": 1, "şubat": 2, "mart": 3, "nisan": 4, "mayıs": 5, "haziran": 6,
+             "temmuz": 7, "ağustos": 8, "eylül": 9, "ekim": 10, "kasım": 11, "aralık": 12}
+DATE_RX = re.compile(r"(\d{1,2})\s+(Ocak|Şubat|Mart|Nisan|Mayıs|Haziran|Temmuz|Ağustos|"
+                     r"Eylül|Ekim|Kasım|Aralık)\s+(\d{4})", re.I)
+
+
+def parse_tr_date(text):
+    """'11 Aralık 2026' -> ISO tarih (Türkiye saati). Bulunamazsa None."""
+    m = DATE_RX.search(text or "")
+    if not m:
+        return None
+    try:
+        d = dt.datetime(int(m.group(3)), TR_MONTHS[m.group(2).lower()], int(m.group(1)), 12, 0,
+                        tzinfo=dt.timezone(dt.timedelta(hours=3)))
+    except Exception:
+        return None
+    return d.isoformat(timespec="seconds")
+
+
+def date_near(el, levels=3):
+    """Linkin birkaç üst kutusunda 'GG Ay YYYY' biçiminde tarih arar."""
+    node = el
+    for _ in range(levels):
+        node = node.parent
+        if node is None:
+            break
+        txt = node.get_text(" ", strip=True)
+        if len(DATE_RX.findall(txt)) > 1:   # birden çok yazının kutusu: yanlış tarih alma
+            return None
+        d = parse_tr_date(txt)
+        if d:
+            return d
+    return None
+
+
 def from_html(src):
     soup = soup_of(src["url"])
     n_links = len(soup.find_all("a"))
@@ -314,8 +349,10 @@ def from_html(src):
     # Aynı yazıya giden tüm linkleri grupla (sayfa sırasıyla)
     groups = {}
     current = None
+    last_img = None
     for el in soup.find_all(["a", "img"]):
         if el.name == "img":
+            last_img = el
             # Star: yazı linkinden hemen sonra gelen görselin alt metni yazar adıdır
             if (mode == "next_img_alt" and current and el.get("alt")
                     and not groups[current]["alt"]):
@@ -332,7 +369,13 @@ def from_html(src):
         current = full
         g = groups.setdefault(
             full, {"slug": m.group(1), "texts": [], "title": "", "alt": "",
-                   "bold": "", "strings": [], "photo": ""})
+                   "bold": "", "strings": [], "photo": "", "date": None})
+        if mode == "prev_img_alt" and last_img is not None and not g["alt"]:
+            # Oksijen: yazı linkinden hemen önce gelen görselin alt metni yazar adıdır
+            g["alt"] = clean(last_img.get("alt"))
+            g["photo"] = img_url(last_img, src["url"])
+        if src.get("dates_from_parent") and not g["date"]:
+            g["date"] = date_near(el)
         text = clean(el.get_text(" ", strip=True))
         if text:
             g["texts"].append(text)
@@ -369,6 +412,8 @@ def from_html(src):
             title = g["bold"]
             if title in text:
                 author = text[: text.find(title)].strip() or author
+        elif mode == "prev_img_alt":
+            author = g["alt"] or author
         elif mode in ("img_alt", "next_img_alt"):
             author = g["alt"] or author                 # yazar adı görselin alt metninde
             if mode == "img_alt":
@@ -414,7 +459,8 @@ def from_html(src):
             photo = lookup_slug(g["slug"], dir_photos)  # yalnızca yazar dizinindeki portre
         else:
             photo = g["photo"] if src.get("photo") else ""
-        rec = {"title": title, "link": full, "author": author, "date": NOW, "photo": photo}
+        rec = {"title": title, "link": full, "author": author, "date": g["date"] or NOW,
+               "photo": photo}
         if derived:
             rec["derived"] = True
         out.append(rec)

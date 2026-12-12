@@ -107,5 +107,29 @@
     "author_from_image": true,
     "authors_only": true,
     "photo": true
+  },
+  {
+    "name": "Oksijen",
+    "type": "html",
+    "url": "https://gazeteoksijen.com/yazarlar",
+    "link_regex": "^/(?:yazarlar/[^/]+|gastronomi-ozel|o2|turkiye|dunya|seyahat-ozel|2026-dunya-kupasi)/[^/]+-(\\d+)/?$",
+    "author_from": "prev_img_alt",
+    "dates_from_parent": true,
+    "photo": true
+  },
+  {
+    "name": "Ensonhaber",
+    "type": "html",
+    "url": "https://www.ensonhaber.com/yazarlar",
+    "link_regex": "/yazarlar/([^/]+)/[^/]+/?$",
+    "author_from": "img_alt",
+    "photo": true
+  },
+  {
+    "name": "Veryansın TV",
+    "type": "html",
+    "url": "https://www.veryansintv.com/kose-yazilari",
+    "link_regex": "/kose-yazisi/([^/]+)/[^/]+/?$",
+    "author_index_regex": "^/yazar/([^/]+)/?$"
   }
 ]
