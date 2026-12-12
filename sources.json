@@ -122,5 +122,12 @@
     "url": "https://www.veryansintv.com/kose-yazilari",
     "link_regex": "/kose-yazisi/([^/]+)/[^/]+/?$",
     "author_index_regex": "^/yazar/([^/]+)/?$"
+  },
+  {
+    "name": "Oksijen",
+    "type": "rss",
+    "url": "https://gazeteoksijen.com/export/rss/yazarlar",
+    "link_filter": "/yazarlar/",
+    "author_regex": "/yazarlar/([^/]+)/"
   }
 ]
