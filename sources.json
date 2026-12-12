@@ -81,7 +81,10 @@
     "type": "html",
     "url": "https://t24.com.tr/son-yazilar",
     "link_regex": "/yazarlar/([^/]+)/[^/]+,\\d+/?$",
-    "author_from": "strings_pair"
+    "author_from": "strings_pair",
+    "name_directory": "https://t24.com.tr/yazar/t-24-yazari",
+    "directory_regex": "^/yazarlar?/([^/]+)/?$",
+    "photo_from_directory": true
   },
   {
     "name": "Nefes",
