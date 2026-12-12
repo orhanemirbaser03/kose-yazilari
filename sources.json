@@ -89,7 +89,9 @@
     "url": "https://www.nefes.com.tr/export/rss/yazarlar",
     "author_from_page": true,
     "author_regex": "/yazarlar/([^/]+)/",
-    "photo": true
+    "author_box": "/yazarlar/[^/]+/?$",
+    "photo": true,
+    "photo_from_page": true
   },
   {
     "name": "T24",
@@ -104,6 +106,8 @@
     "type": "rss",
     "url": "https://www.aydinlik.com.tr/export/rss/yazarlar",
     "author_from_page": true,
-    "photo": true
+    "author_box": "/yazarlar/[^/]+/?$",
+    "photo": true,
+    "photo_from_page": true
   }
 ]
