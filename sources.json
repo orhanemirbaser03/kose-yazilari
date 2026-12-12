@@ -69,19 +69,19 @@
     "photo": true
   },
   {
-    "name": "Haber Global",
-    "type": "rss",
-    "url": "https://haberglobal.com/rss/yazarlar",
-    "link_filter": "/yazarlar/",
-    "author_from_page": true
-  },
-  {
     "name": "Fatih Altaylı",
     "type": "html",
     "url": "https://fatihaltayli.com.tr/",
     "link_regex": "/yazarlar/([^/]+)/\\d{4}-\\d{2}-\\d{2}/[^/]+/?$",
     "title_regex": "^Köşe Yazıları (?P<t>.+?) Fatih Altaylı",
     "author": "Fatih Altaylı"
+  },
+  {
+    "name": "T24",
+    "type": "html",
+    "url": "https://t24.com.tr/son-yazilar",
+    "link_regex": "/yazarlar/([^/]+)/[^/]+,\\d+/?$",
+    "author_from": "strings_pair"
   },
   {
     "name": "Nefes",
@@ -92,14 +92,6 @@
     "author_box": "/yazarlar/[^/]+/?$",
     "photo": true,
     "photo_from_page": true
-  },
-  {
-    "name": "T24",
-    "type": "html",
-    "url": "https://t24.com.tr/son-yazilar",
-    "link_regex": "/yazarlar/([^/]+)/[^/]+,\\d+/?$",
-    "author_from": "strings_pair",
-    "photo": true
   },
   {
     "name": "Aydınlık",
