@@ -32,6 +32,16 @@ def main():
             print("akış okunamadı:", e)
             continue
         print(f"{url}: {len(items)} yazı")
+        # Akıştan düşmüş ama sayfada hâlâ adsız duran yazıları da ekle
+        have = {i["link"] for i in items}
+        host = url.split("/")[2]
+        try:
+            old = json.load(open("articles.json", encoding="utf-8"))["articles"]
+        except Exception:
+            old = []
+        for a in old:
+            if host in a["link"] and not a.get("author") and a["link"] not in have:
+                items.append({"link": a["link"]})
         for it in items:
             link = it["link"]
             if link in extra and extra[link].get("author"):
