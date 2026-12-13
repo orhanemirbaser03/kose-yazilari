@@ -181,6 +181,21 @@ def rss_photo(it):
     return m.group(1).strip() if m else ""
 
 
+def title_author(url):
+    """Yazı sayfasının <title> etiketinden yazar adını okur:
+    'Yazı başlığı | Yazar Adı | Gazete' -> 'Yazar Adı' (author_from_title)."""
+    try:
+        soup = BeautifulSoup(get(url).content, "html.parser")
+    except Exception as e:
+        if STATE["err"] < 2:
+            print(f'    sayfa okunamadı: {e}')
+            STATE["err"] += 1
+        return ""
+    t = clean(soup.title.get_text()) if soup.title else ""
+    parts = [x.strip() for x in t.split(" | ")]
+    return parts[-2] if len(parts) >= 3 else ""
+
+
 def page_author(url, box=None):
     """Yazı sayfasından (yazar adı, yazar fotoğrafı) okur.
     Ad: <meta name/property="author" ya da "articleAuthor">.
@@ -533,6 +548,7 @@ def main():
         from_img = src.get("author_from_image")
         fixes = {slugify(k): v for k, v in (src.get("name_fixes") or {}).items()}
         fetched = 0
+        title_fetched = 0
         rejected = set()
         for it in items:
             if not (it["link"] and it["title"]):
@@ -566,6 +582,10 @@ def main():
                 rej = apply_image_author(src, it, known)
                 if rej:
                     rejected.add(rej)
+            if (not it["author"] and src.get("author_from_title")
+                    and title_fetched < MAX_PAGE_FETCH):
+                it["author"] = title_author(it["link"])
+                title_fetched += 1
             if it["author"]:
                 it["author"] = fix_name(it["author"], fixes)
             it.pop("_img", None)

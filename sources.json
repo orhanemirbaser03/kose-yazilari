@@ -106,7 +106,8 @@
     "url": "https://www.aydinlik.com.tr/export/rss/yazarlar",
     "author_from_image": true,
     "authors_only": true,
-    "photo": true
+    "photo": true,
+    "author_from_title": true
   },
   {
     "name": "Ensonhaber",
