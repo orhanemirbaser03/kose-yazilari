@@ -596,6 +596,20 @@ def main():
             print(f'  {src["name"]}: tanınmayan resim adları (yazarsa names.json\'a ekle): '
                   + "; ".join(sorted(rejected)[:60]))
 
+    # extra.json: başka bir cihazın (tablet.py) topladığı yazar adı/portre; link -> {author, photo}
+    try:
+        extra = json.load(open("extra.json", encoding="utf-8"))
+    except Exception:
+        extra = {}
+    for a in by_link.values():
+        e = extra.get(a["link"])
+        if not e:
+            continue
+        if e.get("author") and not a.get("author"):
+            a["author"] = fix_name(e["author"], {})
+            a.pop("derived", None)
+        if e.get("photo"):
+            a["photo"] = e["photo"]
     # authors_only kaynaklarda eski, tahmini adları temizle
     strict = {s["name"] for s in sources if s.get("authors_only")}
     for a in by_link.values():
