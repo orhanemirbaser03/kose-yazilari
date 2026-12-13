@@ -130,5 +130,20 @@
     "url": "https://gazeteoksijen.com/export/rss/yazarlar",
     "link_filter": "/yazarlar/",
     "author_regex": "/yazarlar/([^/]+)/"
+  },
+  {
+    "name": "Dünya",
+    "type": "html",
+    "url": "https://www.dunya.com/yazarlar/tum-yazarlar",
+    "link_regex": "/kose-yazisi/([^/]+)/\\d+/?$",
+    "via": "tablet",
+    "author_from_meta": true
+  },
+  {
+    "name": "Gazete Duvar",
+    "type": "rss",
+    "url": "https://www.gazeteduvar.com.tr/rss/kose-yazilari",
+    "via": "tablet",
+    "author_from_meta": true
   }
 ]

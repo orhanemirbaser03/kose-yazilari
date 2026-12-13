@@ -537,6 +537,8 @@ def main():
     for src in sources:
         STATE["err"] = 0
         STATE["dbg"] = 0
+        if src.get("via") == "tablet":      # bu kaynağı GitHub değil, telefon (tablet.py) toplar
+            continue
         try:
             items = PARSERS[src["type"]](src)
             print(f'{src["name"]}: {len(items)} yazı')
@@ -601,6 +603,12 @@ def main():
         extra = json.load(open("extra.json", encoding="utf-8"))
     except Exception:
         extra = {}
+    tablet_src = {x["name"] for x in sources if x.get("via") == "tablet"}
+    for link, e in extra.items():           # telefonun topladığı kaynakların kayıtlarını ekle
+        if e.get("source") in tablet_src and e.get("title") and link not in by_link:
+            by_link[link] = {"title": e["title"], "link": link, "source": e["source"],
+                             "author": e.get("author", ""), "date": e.get("date") or NOW,
+                             "photo": e.get("photo", ""), **({"derived": True} if e.get("derived") else {})}
     for a in by_link.values():
         e = extra.get(a["link"])
         if not e:

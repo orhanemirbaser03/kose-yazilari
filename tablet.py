@@ -11,6 +11,71 @@ FEEDS = [
 MAX_PER_RUN = 60
 
 
+def meta(soup, key):
+    tag = soup.find("meta", attrs={"property": key}) or soup.find("meta", attrs={"name": key})
+    return fetch.clean(tag["content"]) if tag and tag.get("content") else ""
+
+
+def stem_name(url):
+    """Resim adından yazar adı: seyfettin-gursel-zksh.jpg / fidan-ataselim-yazdi-3-epze_cover.jpg."""
+    import re
+    f = url.split("?")[0].rsplit("/", 1)[-1].rsplit(".", 1)[0]
+    f = re.sub(r"[-_]cover$", "", f)
+    f = re.sub(r"-yazdi.*$", "", f)
+    f = re.sub(r"-(?=[a-z0-9]*\d)[a-z0-9]{4}$", "", f)   # sondaki rastgele 4 harflik kod (rakamlı)
+    f = re.sub(r"-[a-z0-9]{4}$", "", f) if len(f.split("-")) > 2 else f
+    return fetch.tr_title(f.replace("-", " ")) if f else ""
+
+
+def meta_author(link):
+    """Yazı sayfasından yazar adı: önce 'Ad Soyad yazdı' açıklaması, olmazsa og:image dosya adı."""
+    import re
+    from bs4 import BeautifulSoup
+    try:
+        soup = BeautifulSoup(fetch.get(link).content, "html.parser")
+    except Exception as e:
+        print("  sayfa okunamadı:", e)
+        return "", False
+    m = re.match(r"\s*(.{3,40}?)\s+yazdı", meta(soup, "og:description") or meta(soup, "description"))
+    if m:
+        return fetch.tr_title(m.group(1)), False
+    img = meta(soup, "og:image")
+    return (stem_name(img), True) if img else ("", False)
+
+
+def run_sources(extra):
+    """sources.json içinde "via": "tablet" olan kaynakları buradan topla."""
+    done = 0
+    for src in json.load(open("sources.json", encoding="utf-8")):
+        if src.get("via") != "tablet":
+            continue
+        try:
+            items = fetch.PARSERS[src["type"]](src)
+        except Exception as e:
+            print(f'{src["name"]}: HATA {e}')
+            continue
+        print(f'{src["name"]}: {len(items)} yazı')
+        for it in items:
+            link = it["link"]
+            old = extra.get(link, {})
+            if old.get("title") and old.get("author"):
+                continue
+            if done >= MAX_PER_RUN:
+                break
+            author, derived = it.get("author", ""), False
+            if src.get("author_from_meta"):
+                author, derived = meta_author(link)
+                time.sleep(1)
+                done += 1
+            if not author and src.get("author") :
+                author = src["author"]
+            extra[link] = {"title": it["title"], "source": src["name"], "date": it["date"],
+                           "author": author, "photo": it.get("photo", ""),
+                           **({"derived": True} if derived else {})}
+            if author:
+                print("  +", src["name"], "|", author)
+
+
 def load():
     try:
         return json.load(open("extra.json", encoding="utf-8"))
@@ -55,6 +120,7 @@ def main():
                 print("  +", name)
             done += 1
             time.sleep(1)
+    run_sources(extra)
     # eski kayıtları şişirmemek için son 600 kayıt
     keys = list(extra)[-600:]
     extra = {k: extra[k] for k in keys}
