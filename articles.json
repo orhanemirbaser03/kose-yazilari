@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13T23:21:06+00:00",
+ "updated": "2026-12-13T23:43:29+00:00",
  "articles": [
   {
    "title": "G-20 Miami zirvesinde masada neler var?",
@@ -63,6 +63,164 @@
    "date": "2026-12-14T00:01:00+03:00",
    "photo": "https://img.aydinlik.com.tr/rcman/Cw100h100q95gc/storage/files/images/2022/02/09/huseyin-haydar-CTyu.jpg",
    "source": "Aydınlık"
+  },
+  {
+   "title": "Çaresizliğe karşı aile",
+   "link": "https://www.haberturk.com/ozel-icerikler/mehmet-acar/3934673-caresizlige-karsi-aile",
+   "author": "Mehmet Acar",
+   "date": "2026-12-13T23:43:29+00:00",
+   "derived": true,
+   "source": "Habertürk"
+  },
+  {
+   "title": "Fenerbahçe umutlandı",
+   "link": "https://www.haberturk.com/ozel-icerikler/ibrahim-yildiz/3934694-fenerbahce-umutlandi",
+   "author": "İbrahim Yıldız",
+   "date": "2026-12-13T23:43:29+00:00",
+   "derived": true,
+   "source": "Habertürk"
+  },
+  {
+   "title": "Ekonomik büyümede gidişatı kestirmek kolay değil",
+   "link": "https://www.dunya.com/kose-yazisi/ekonomik-buyumede-gidisati-kestirmek-kolay-degil/850084",
+   "source": "Dünya",
+   "author": "Seyfettin Gürsel",
+   "date": "2026-12-13T23:40:08+00:00"
+  },
+  {
+   "title": "Beklentiler asansörle çıkıyor, merdivenle iniyor",
+   "link": "https://www.dunya.com/kose-yazisi/beklentiler-asansorle-cikiyor-merdivenle-iniyor/845502",
+   "source": "Dünya",
+   "author": "Selva Demiralp 1",
+   "date": "2026-12-13T23:40:08+00:00",
+   "derived": true
+  },
+  {
+   "title": "İsrail’de değişim rüzgarı mı?",
+   "link": "https://www.dunya.com/kose-yazisi/israilde-degisim-ruzgari-mi/850848",
+   "source": "Dünya",
+   "author": "Prof. Dr. Deniz Ülke Kaynak",
+   "date": "2026-12-13T23:40:08+00:00"
+  },
+  {
+   "title": "Avrupalı gençlerin istedikleri ne?",
+   "link": "https://www.dunya.com/kose-yazisi/avrupali-genclerin-istedikleri-ne/846601",
+   "source": "Dünya",
+   "author": "Öner Günçavdı",
+   "date": "2026-12-13T23:40:08+00:00"
+  },
+  {
+   "title": "Erken sanayisizleşme üzerine…",
+   "link": "https://www.dunya.com/kose-yazisi/erken-sanayisizlesme-uzerine/843161",
+   "source": "Dünya",
+   "author": "Prof. Dr. İbrahim Ünalmış",
+   "date": "2026-12-13T23:40:08+00:00"
+  },
+  {
+   "title": "Türkiye ekonomisine iki koldan tehdit",
+   "link": "https://www.dunya.com/kose-yazisi/turkiye-ekonomisine-iki-koldan-tehdit/850852",
+   "source": "Dünya",
+   "author": "Naki Bakır",
+   "date": "2026-12-13T23:40:08+00:00"
+  },
+  {
+   "title": "Emekliye ilave zamda beklentiler ve bütçe gerçekleri",
+   "link": "https://www.dunya.com/kose-yazisi/emekliye-ilave-zamda-beklentiler-ve-butce-gercekleri/850845",
+   "source": "Dünya",
+   "author": "Özgür Erdursun",
+   "date": "2026-12-13T23:40:08+00:00"
+  },
+  {
+   "title": "Yatırımcıların umudu petrol fiyatındaki düşüş",
+   "link": "https://www.dunya.com/kose-yazisi/yatirimcilarin-umudu-petrol-fiyatindaki-dusus/850859",
+   "source": "Dünya",
+   "author": "Ufuk Korcan",
+   "date": "2026-12-13T23:40:08+00:00"
+  },
+  {
+   "title": "Şirketin vergi borcundan YK üyeleri mi sorumlu?",
+   "link": "https://www.dunya.com/kose-yazisi/sirketin-vergi-borcundan-yk-uyeleri-mi-sorumlu/850854",
+   "source": "Dünya",
+   "author": "Zeki Gündüz",
+   "date": "2026-12-13T23:40:08+00:00"
+  },
+  {
+   "title": "Vergi borçlarına çözüm: Devreden KDV",
+   "link": "https://www.dunya.com/kose-yazisi/vergi-borclarina-cozum-devreden-kdv/850452",
+   "source": "Dünya",
+   "author": "Mahmut Bülent Yıldırım",
+   "date": "2026-12-13T23:40:08+00:00"
+  },
+  {
+   "title": "Zarar eden şirketlerin görünmeyen değeri",
+   "link": "https://www.dunya.com/kose-yazisi/zarar-eden-sirketlerin-gorunmeyen-degeri/850172",
+   "source": "Dünya",
+   "author": "Prof. Dr. Funda Başaran Yavaşlar",
+   "date": "2026-12-13T23:40:08+00:00"
+  },
+  {
+   "title": "Nereden buldun yasası gelmeli-mi?",
+   "link": "https://www.dunya.com/kose-yazisi/nereden-buldun-yasasi-gelmeli-mi/850319",
+   "source": "Dünya",
+   "author": "Talha Apak",
+   "date": "2026-12-13T23:40:08+00:00"
+  },
+  {
+   "title": "Yapay zekânızı nasıl alırsınız?",
+   "link": "https://www.dunya.com/kose-yazisi/yapay-zekanizi-nasil-alirsiniz/842376",
+   "source": "Dünya",
+   "author": "Umit İzmen",
+   "date": "2026-12-13T23:40:08+00:00",
+   "derived": true
+  },
+  {
+   "title": "Karşılıklı ekonomik bağımlılığın gerçek yüzü",
+   "link": "https://www.dunya.com/kose-yazisi/karsilikli-ekonomik-bagimliligin-gercek-yuzu/849685",
+   "source": "Dünya",
+   "author": "Prof. Dr. Ragıp Kutay Karaca",
+   "date": "2026-12-13T23:40:08+00:00"
+  },
+  {
+   "title": "2.5 kg kahve tüketimi, yıllık mı, günlük mü?",
+   "link": "https://www.dunya.com/kose-yazisi/25-kg-kahve-tuketimi-yillik-mi-gunluk-mu/850847",
+   "source": "Dünya",
+   "author": "Ferit Barış Parlak",
+   "date": "2026-12-13T23:40:08+00:00"
+  },
+  {
+   "title": "KOBİ’ler yeşil finansmana neden ulaşamıyor?",
+   "link": "https://www.dunya.com/kose-yazisi/bankalarin-gozu-kobilerin-donusum-projelerinde/848351",
+   "source": "Dünya",
+   "author": "Jülide Yiğittürk Gürdamar",
+   "date": "2026-12-13T23:40:08+00:00"
+  },
+  {
+   "title": "Seçim sonrası – Varan 3",
+   "link": "https://www.dunya.com/kose-yazisi/secim-sonrasi-varan-3/850186",
+   "source": "Dünya",
+   "author": "Prof. Dr. Burak Küntay",
+   "date": "2026-12-13T23:40:08+00:00"
+  },
+  {
+   "title": "Asgari ücret, asgari mutluluk",
+   "link": "https://www.dunya.com/kose-yazisi/asgari-ucret-asgari-mutluluk/850578",
+   "source": "Dünya",
+   "author": "Dr. Hakan Çınar",
+   "date": "2026-12-13T23:40:08+00:00"
+  },
+  {
+   "title": "Yapay zekâ çağında bilmenin sorumluluğu",
+   "link": "https://www.dunya.com/kose-yazisi/yapay-zeka-caginda-bilmenin-sorumlulugu/850701",
+   "source": "Dünya",
+   "author": "Prof. Dr. Çisil Sohodol",
+   "date": "2026-12-13T23:40:08+00:00"
+  },
+  {
+   "title": "Ekonomi toparlanıyor mu?",
+   "link": "https://www.dunya.com/kose-yazisi/2027ye-girerken-ekonomi-toparlaniyor-mu-sorunlar-mi-birikiyor/850698",
+   "source": "Dünya",
+   "author": "Şevket Sayılgan / Ekonomist",
+   "date": "2026-12-13T23:40:08+00:00"
   },
   {
    "title": "Netanyahu ve Eisenkot",
@@ -2441,70 +2599,70 @@
   {
    "title": "Her ikinci el vintage değildir",
    "link": "https://www.hurriyet.com.tr/yazarlar/ceren-can/her-ikinci-el-vintage-degildir-43409587",
-   "author": "",
+   "author": "Ceren Can",
    "date": "2026-12-11T03:28:28+00:00",
    "source": "Hürriyet"
   },
   {
    "title": "Gerçekten de dünya beşten daha büyük",
    "link": "https://www.hurriyet.com.tr/yazarlar/deniz-sipahi/gercekten-de-dunya-besten-daha-buyuk-43409844",
-   "author": "",
+   "author": "Deniz SİPAHİ",
    "date": "2026-12-11T03:28:28+00:00",
    "source": "Hürriyet"
   },
   {
    "title": "Ustalar ve genç yıldızlar aynı sahnede",
    "link": "https://www.hurriyet.com.tr/yazarlar/ihsan-yilmaz/ustalar-ve-genc-yildizlar-ayni-sahnede-43409856",
-   "author": "",
+   "author": "İhsan Yılmaz",
    "date": "2026-12-11T03:28:28+00:00",
    "source": "Hürriyet"
   },
   {
    "title": "Madem durum bu kadar vahim",
    "link": "https://www.hurriyet.com.tr/yazarlar/nilgun-tekfidan-gumus/madem-durum-bu-kadar-vahim-43409875",
-   "author": "",
+   "author": "Nilgün Tekfidan GÜMÜŞ",
    "date": "2026-12-11T03:28:28+00:00",
    "source": "Hürriyet"
   },
   {
    "title": "Kar topu neşesi haktır, engellenemez!",
    "link": "https://www.hurriyet.com.tr/yazarlar/savas-ozbey/kar-topu-nesesi-haktir-engellenemez-43409608",
-   "author": "",
+   "author": "Savaş ÖZBEY",
    "date": "2026-12-11T03:28:28+00:00",
    "source": "Hürriyet"
   },
   {
    "title": "Oyun da yeterli skor da...",
    "link": "https://www.hurriyet.com.tr/sporarena/yazarlar/mehmet-ayan/oyun-da-yeterli-skor-da-43409857",
-   "author": "",
+   "author": "Mehmet Ayan",
    "date": "2026-12-11T03:28:28+00:00",
    "source": "Hürriyet"
   },
   {
    "title": "Bu oyunla, bu 11'le kaybetmek kaçınılmazdı...",
    "link": "https://www.hurriyet.com.tr/sporarena/yazarlar/guntekin-onay/bu-oyunla-bu-11ler-kaybetmek-kacinilmazdi-43409911",
-   "author": "",
+   "author": "GÜNTEKİN ONAY",
    "date": "2026-12-11T03:28:00+00:00",
    "source": "Hürriyet"
   },
   {
    "title": "Bir güzel ‘abi’ye veda… Unutulmaz filmlerin arkasındaki isim: Necati Akpınar",
    "link": "https://www.hurriyet.com.tr/yazarlar/fulya-soybas/bir-guzel-abiye-veda-unutulmaz-filmlerin-arkasindaki-isim-necati-akpinar-43409884",
-   "author": "",
+   "author": "Fulya Soybaş",
    "date": "2026-12-11T03:05:54+00:00",
    "source": "Hürriyet"
   },
   {
    "title": "Manisa’da ‘FETÖ parlatması’ olarak başladı… İmamoğlu ile yolsuzluk ve rüşvete bulaştı",
    "link": "https://www.hurriyet.com.tr/yazarlar/nedim-sener/manisada-feto-parlatmasi-olarak-basladi-imamoglu-ile-yolsuzluk-ve-rusvete-bulasti-43409864",
-   "author": "",
+   "author": "Nedim ŞENER",
    "date": "2026-12-11T03:04:52+00:00",
    "source": "Hürriyet"
   },
   {
    "title": "İmamoğlu, Brüksel diploması ile cumhurbaşkanı adayı olabilecek mi",
    "link": "https://www.hurriyet.com.tr/yazarlar/abdulkadir-selvi/imamoglu-bruksel-diplomasi-ile-cumhurbaskani-adayi-olabilecek-mi-43409898",
-   "author": "",
+   "author": "Abdulkadir SELVİ",
    "date": "2026-12-11T03:03:40+00:00",
    "source": "Hürriyet"
   },
@@ -2646,7 +2804,7 @@
   {
    "title": "Efendilerin yarattığı köle ülkeler!",
    "link": "https://www.nefes.com.tr/yazarlar/umit-zileli/efendilerin-yarattigi-kole-ulkeler-169993",
-   "author": "Umit Zileli",
+   "author": "Ümit Zileli",
    "date": "2026-12-10T05:00:00+03:00",
    "photo": "https://img.nefes.com.tr/rcman/Cw150h84q95gc/storage/files/images/2026/11/18/umit-zileli-opup.jpg",
    "source": "Nefes",
@@ -3125,7 +3283,7 @@
   {
    "title": "Ulus devlet ölmez!",
    "link": "https://www.nefes.com.tr/yazarlar/umit-zileli/ulus-devlet-olmez-169544",
-   "author": "Umit Zileli",
+   "author": "Ümit Zileli",
    "date": "2026-12-08T05:00:00+03:00",
    "photo": "https://img.nefes.com.tr/rcman/Cw150h84q95gc/storage/files/images/2026/11/18/umit-zileli-opup.jpg",
    "source": "Nefes",
@@ -3252,7 +3410,7 @@
   {
    "title": "Krizin faturasını patronlar ödesin!",
    "link": "https://www.birgun.net/makale/krizin-faturasini-patronlar-odesin-750470",
-   "author": "",
+   "author": "Osman Öztürk",
    "date": "2026-12-07T05:00:00+03:00",
    "photo": "https://static.birgun.net/resim/profile/2023/07/31/osman-ozturk.jpeg",
    "source": "BirGün"
@@ -3260,7 +3418,7 @@
   {
    "title": "Çetin Uygur olgusu",
    "link": "https://www.birgun.net/makale/cetin-uygur-olgusu-750469",
-   "author": "",
+   "author": "Metin Özuğurlu",
    "date": "2026-12-07T05:00:00+03:00",
    "photo": "https://static.birgun.net/resim/profile/2026/11/16/metin-ozugurlu.jpeg",
    "source": "BirGün"
@@ -3268,7 +3426,7 @@
   {
    "title": "Al gözüm, seyret dünyayı!",
    "link": "https://www.birgun.net/makale/al-gozum-seyret-dunyayi-750474",
-   "author": "",
+   "author": "Uğur Kutay",
    "date": "2026-12-07T05:00:00+03:00",
    "photo": "https://static.birgun.net/resim/yazar-profil/2019/08/04/ugur-kutay-395-4.jpg",
    "source": "BirGün"
@@ -3276,7 +3434,7 @@
   {
    "title": "Muhalif medyanın parayla sınavı",
    "link": "https://www.birgun.net/makale/muhalif-medyanin-parayla-sinavi-750490",
-   "author": "",
+   "author": "Faruk Bildirici",
    "date": "2026-12-07T05:00:00+03:00",
    "photo": "https://static.birgun.net/resim/yazar-profil/2022/01/31/medya-ombudsmani-faruk-bildirici-967-4.jpg",
    "source": "BirGün"
@@ -3284,7 +3442,7 @@
   {
    "title": "Für ewig",
    "link": "https://www.birgun.net/makale/fur-ewig-750471",
-   "author": "",
+   "author": "Selçuk Candansayar",
    "date": "2026-12-07T05:00:00+03:00",
    "photo": "https://static.birgun.net/resim/profile/2024/02/20/selcuk-candansayar.jpg",
    "source": "BirGün"
@@ -3328,7 +3486,7 @@
   {
    "title": "Avrupa nasıl uluslaştı?",
    "link": "https://www.nefes.com.tr/yazarlar/umit-zileli/avrupa-nasil-uluslasti-169317",
-   "author": "Umit Zileli",
+   "author": "Ümit Zileli",
    "date": "2026-12-07T05:00:00+03:00",
    "photo": "https://img.nefes.com.tr/rcman/Cw150h84q95gc/storage/files/images/2026/11/18/umit-zileli-opup.jpg",
    "source": "Nefes",
@@ -3393,7 +3551,7 @@
   {
    "title": "Bir arada yaşam için birlikte mücadele",
    "link": "https://www.birgun.net/makale/bir-arada-yasam-icin-birlikte-mucadele-750372",
-   "author": "",
+   "author": "Bayazıt İlhan",
    "date": "2026-12-06T05:00:00+03:00",
    "photo": "https://static.birgun.net/resim/yazar-profil/2020/06/26/bayazit-ilhan-911-4.jpg",
    "source": "BirGün"
@@ -3401,7 +3559,7 @@
   {
    "title": "Su ayısı Mars’a gitse bin yıl yaşar mı?",
    "link": "https://www.birgun.net/makale/su-ayisi-marsa-gitse-bin-yil-yasar-mi-750356",
-   "author": "",
+   "author": "H. Tuğça Şener",
    "date": "2026-12-06T05:00:00+03:00",
    "photo": "https://static.birgun.net/resim/profile/2025/05/19/h-tugca-sener.jpg",
    "source": "BirGün"
@@ -3409,7 +3567,7 @@
   {
    "title": "Diplomatik kelime savaşları",
    "link": "https://www.birgun.net/makale/diplomatik-kelime-savaslari-749852",
-   "author": "",
+   "author": "Ümit Kartoğlu",
    "date": "2026-12-03T05:00:00+03:00",
    "photo": "https://static.birgun.net/resim/profile/2025/10/30/umit-kartoglu.jpg",
    "source": "BirGün"
@@ -3417,7 +3575,7 @@
   {
    "title": "Shenzen Zirvesi, Avrupa ve tehlikeli askerileşme",
    "link": "https://www.birgun.net/makale/shenzen-zirvesi-avrupa-ve-tehlikeli-askerilesme-749832",
-   "author": "",
+   "author": "İlhan Uzgel",
    "date": "2026-12-03T05:00:00+03:00",
    "photo": "https://static.birgun.net/resim/yazar-profil/2021/11/15/ilhan-uzgel-957-4.jpg",
    "source": "BirGün"
@@ -3425,7 +3583,7 @@
   {
    "title": "Siber güvenlik: Bir dijital Leviathan öyküsü",
    "link": "https://www.birgun.net/makale/siber-guvenlik-bir-dijital-leviathan-oykusu-749563",
-   "author": "",
+   "author": "Can Ertuna",
    "date": "2026-12-02T05:00:00+03:00",
    "photo": "https://static.birgun.net/resim/profile/2025/10/28/can-ertuna.jpg",
    "source": "BirGün"
@@ -3433,7 +3591,7 @@
   {
    "title": "Bir mitingin dersleri: DİSK’in ruhu Kartal’daydı!",
    "link": "https://www.birgun.net/makale/bir-mitingin-dersleri-diskin-ruhu-kartaldaydi-749146",
-   "author": "",
+   "author": "Aziz Çelik",
    "date": "2026-11-30T05:00:00+03:00",
    "photo": "https://static.birgun.net/resim/yazar-profil/2019/08/04/aziz-celik-311-4.jpg",
    "source": "BirGün"
@@ -3441,7 +3599,7 @@
   {
    "title": "Meydanlarda yeni bir muhalefet doğuyor",
    "link": "https://www.birgun.net/makale/meydanlarda-yeni-bir-muhalefet-doguyor-749040",
-   "author": "",
+   "author": "Önder İşleyen",
    "date": "2026-11-29T05:58:00+03:00",
    "photo": "https://static.birgun.net/resim/yazar-profil/2019/08/04/onder-isleyen-393-4.jpg",
    "source": "BirGün"
@@ -3449,7 +3607,7 @@
   {
    "title": "Bilim ve demokrasi",
    "link": "https://www.birgun.net/makale/bilim-ve-demokrasi-749032",
-   "author": "",
+   "author": "Esin Davutoğlu Şenol",
    "date": "2026-11-29T05:00:00+03:00",
    "photo": "https://static.birgun.net/resim/profile/2025/05/19/esin-davutoglu-senol.jpg",
    "source": "BirGün"
@@ -3457,7 +3615,7 @@
   {
    "title": "‘‘Ayağa kalkın’’ vurgusu",
    "link": "https://www.birgun.net/makale/ayaga-kalkin-vurgusu-746507",
-   "author": "",
+   "author": "Nurcan Bilge Gökdemir",
    "date": "2026-11-15T05:00:00+03:00",
    "photo": "https://static.birgun.net/resim/profile/2023/08/18/nurcan-gokdemir.jpg",
    "source": "BirGün"
