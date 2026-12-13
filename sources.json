@@ -138,12 +138,5 @@
     "link_regex": "/kose-yazisi/([^/]+)/\\d+/?$",
     "via": "tablet",
     "author_from_meta": true
-  },
-  {
-    "name": "Gazete Duvar",
-    "type": "rss",
-    "url": "https://www.gazeteduvar.com.tr/rss/kose-yazilari",
-    "via": "tablet",
-    "author_from_meta": true
   }
 ]
