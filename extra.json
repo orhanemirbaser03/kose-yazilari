@@ -226,5 +226,453 @@
  "https://www.aydinlik.com.tr/koseyazisi/mapushaneye-kimler-girer-kimler-cikar-602235": {
   "author": "Akın Çavdarlı",
   "photo": "https://img.aydinlik.com.tr/rcman/Cw100h100q95gc/storage/files/images/2025/07/03/akin-cavdarli-c78y.jpg"
+ },
+ "https://www.dunya.com/kose-yazisi/ekonomik-buyumede-gidisati-kestirmek-kolay-degil/850084": {
+  "title": "Ekonomik büyümede gidişatı kestirmek kolay değil",
+  "source": "Dünya",
+  "date": "2026-12-13T23:40:08+00:00",
+  "author": "Seyfettin Gürsel",
+  "photo": ""
+ },
+ "https://www.dunya.com/kose-yazisi/beklentiler-asansorle-cikiyor-merdivenle-iniyor/845502": {
+  "title": "Beklentiler asansörle çıkıyor, merdivenle iniyor",
+  "source": "Dünya",
+  "date": "2026-12-13T23:40:08+00:00",
+  "author": "Selva Demiralp 1",
+  "photo": "",
+  "derived": true
+ },
+ "https://www.dunya.com/kose-yazisi/israilde-degisim-ruzgari-mi/850848": {
+  "title": "İsrail’de değişim rüzgarı mı?",
+  "source": "Dünya",
+  "date": "2026-12-13T23:40:08+00:00",
+  "author": "Prof. Dr. Deniz Ülke Kaynak",
+  "photo": ""
+ },
+ "https://www.dunya.com/kose-yazisi/avrupali-genclerin-istedikleri-ne/846601": {
+  "title": "Avrupalı gençlerin istedikleri ne?",
+  "source": "Dünya",
+  "date": "2026-12-13T23:40:08+00:00",
+  "author": "Öner Günçavdı",
+  "photo": ""
+ },
+ "https://www.dunya.com/kose-yazisi/erken-sanayisizlesme-uzerine/843161": {
+  "title": "Erken sanayisizleşme üzerine…",
+  "source": "Dünya",
+  "date": "2026-12-13T23:40:08+00:00",
+  "author": "Prof. Dr. İbrahim Ünalmış",
+  "photo": ""
+ },
+ "https://www.dunya.com/kose-yazisi/turkiye-ekonomisine-iki-koldan-tehdit/850852": {
+  "title": "Türkiye ekonomisine iki koldan tehdit",
+  "source": "Dünya",
+  "date": "2026-12-13T23:40:08+00:00",
+  "author": "Naki Bakır",
+  "photo": ""
+ },
+ "https://www.dunya.com/kose-yazisi/emekliye-ilave-zamda-beklentiler-ve-butce-gercekleri/850845": {
+  "title": "Emekliye ilave zamda beklentiler ve bütçe gerçekleri",
+  "source": "Dünya",
+  "date": "2026-12-13T23:40:08+00:00",
+  "author": "Özgür Erdursun",
+  "photo": ""
+ },
+ "https://www.dunya.com/kose-yazisi/yatirimcilarin-umudu-petrol-fiyatindaki-dusus/850859": {
+  "title": "Yatırımcıların umudu petrol fiyatındaki düşüş",
+  "source": "Dünya",
+  "date": "2026-12-13T23:40:08+00:00",
+  "author": "Ufuk Korcan",
+  "photo": ""
+ },
+ "https://www.dunya.com/kose-yazisi/sirketin-vergi-borcundan-yk-uyeleri-mi-sorumlu/850854": {
+  "title": "Şirketin vergi borcundan YK üyeleri mi sorumlu?",
+  "source": "Dünya",
+  "date": "2026-12-13T23:40:08+00:00",
+  "author": "Zeki Gündüz",
+  "photo": ""
+ },
+ "https://www.dunya.com/kose-yazisi/vergi-borclarina-cozum-devreden-kdv/850452": {
+  "title": "Vergi borçlarına çözüm: Devreden KDV",
+  "source": "Dünya",
+  "date": "2026-12-13T23:40:08+00:00",
+  "author": "Mahmut Bülent Yıldırım",
+  "photo": ""
+ },
+ "https://www.dunya.com/kose-yazisi/zarar-eden-sirketlerin-gorunmeyen-degeri/850172": {
+  "title": "Zarar eden şirketlerin görünmeyen değeri",
+  "source": "Dünya",
+  "date": "2026-12-13T23:40:08+00:00",
+  "author": "Prof. Dr. Funda Başaran Yavaşlar",
+  "photo": ""
+ },
+ "https://www.dunya.com/kose-yazisi/nereden-buldun-yasasi-gelmeli-mi/850319": {
+  "title": "Nereden buldun yasası gelmeli-mi?",
+  "source": "Dünya",
+  "date": "2026-12-13T23:40:08+00:00",
+  "author": "Talha Apak",
+  "photo": ""
+ },
+ "https://www.dunya.com/kose-yazisi/yapay-zekanizi-nasil-alirsiniz/842376": {
+  "title": "Yapay zekânızı nasıl alırsınız?",
+  "source": "Dünya",
+  "date": "2026-12-13T23:40:08+00:00",
+  "author": "Umit İzmen",
+  "photo": "",
+  "derived": true
+ },
+ "https://www.dunya.com/kose-yazisi/karsilikli-ekonomik-bagimliligin-gercek-yuzu/849685": {
+  "title": "Karşılıklı ekonomik bağımlılığın gerçek yüzü",
+  "source": "Dünya",
+  "date": "2026-12-13T23:40:08+00:00",
+  "author": "Prof. Dr. Ragıp Kutay Karaca",
+  "photo": ""
+ },
+ "https://www.dunya.com/kose-yazisi/25-kg-kahve-tuketimi-yillik-mi-gunluk-mu/850847": {
+  "title": "2.5 kg kahve tüketimi, yıllık mı, günlük mü?",
+  "source": "Dünya",
+  "date": "2026-12-13T23:40:08+00:00",
+  "author": "Ferit Barış Parlak",
+  "photo": ""
+ },
+ "https://www.dunya.com/kose-yazisi/bankalarin-gozu-kobilerin-donusum-projelerinde/848351": {
+  "title": "KOBİ’ler yeşil finansmana neden ulaşamıyor?",
+  "source": "Dünya",
+  "date": "2026-12-13T23:40:08+00:00",
+  "author": "Jülide Yiğittürk Gürdamar",
+  "photo": ""
+ },
+ "https://www.dunya.com/kose-yazisi/secim-sonrasi-varan-3/850186": {
+  "title": "Seçim sonrası – Varan 3",
+  "source": "Dünya",
+  "date": "2026-12-13T23:40:08+00:00",
+  "author": "Prof. Dr. Burak Küntay",
+  "photo": ""
+ },
+ "https://www.dunya.com/kose-yazisi/asgari-ucret-asgari-mutluluk/850578": {
+  "title": "Asgari ücret, asgari mutluluk",
+  "source": "Dünya",
+  "date": "2026-12-13T23:40:08+00:00",
+  "author": "Dr. Hakan Çınar",
+  "photo": ""
+ },
+ "https://www.dunya.com/kose-yazisi/yapay-zeka-caginda-bilmenin-sorumlulugu/850701": {
+  "title": "Yapay zekâ çağında bilmenin sorumluluğu",
+  "source": "Dünya",
+  "date": "2026-12-13T23:40:08+00:00",
+  "author": "Prof. Dr. Çisil Sohodol",
+  "photo": ""
+ },
+ "https://www.dunya.com/kose-yazisi/2027ye-girerken-ekonomi-toparlaniyor-mu-sorunlar-mi-birikiyor/850698": {
+  "title": "Ekonomi toparlanıyor mu?",
+  "source": "Dünya",
+  "date": "2026-12-13T23:40:08+00:00",
+  "author": "Şevket Sayılgan / Ekonomist",
+  "photo": ""
+ },
+ "https://www.gazeteduvar.com.tr/bir-duvar-asilacak-makale-1763456": {
+  "title": "Bir 'Duvar' aşılacak",
+  "source": "Gazete Duvar",
+  "date": "2025-03-15T13:47:00+03:00",
+  "author": "Fidan Ataselim",
+  "photo": "",
+  "derived": true
+ },
+ "https://www.gazeteduvar.com.tr/veda-duvari-makale-1763454": {
+  "title": "Veda Duvar’ı",
+  "source": "Gazete Duvar",
+  "date": "2025-03-14T14:18:00+03:00",
+  "author": "Basliksiz",
+  "photo": "",
+  "derived": true
+ },
+ "https://www.gazeteduvar.com.tr/aferin-bize-makale-1763453": {
+  "title": "Aferin bize!",
+  "source": "Gazete Duvar",
+  "date": "2025-03-13T22:05:00+03:00",
+  "author": "Goksel Aymaz",
+  "photo": "",
+  "derived": true
+ },
+ "https://www.gazeteduvar.com.tr/tam-dusecekken-tutundugumuz-tugla-makale-1763451": {
+  "title": "Tam düşecekken tutunduğumuz tuğla",
+  "source": "Gazete Duvar",
+  "date": "2025-03-13T14:06:00+03:00",
+  "author": "Duvar",
+  "photo": "",
+  "derived": true
+ },
+ "https://www.gazeteduvar.com.tr/sis-cani-makale-1763449": {
+  "title": "Sis çanı",
+  "source": "Gazete Duvar",
+  "date": "2025-03-13T13:05:00+03:00",
+  "author": "Zafer Beyh",
+  "photo": "",
+  "derived": true
+ },
+ "https://www.gazeteduvar.com.tr/hosca-kalin-makale-1763447": {
+  "title": "Hoşça kalın",
+  "source": "Gazete Duvar",
+  "date": "2025-03-13T10:04:00+03:00",
+  "author": "Vecdi Erbay 2",
+  "photo": "",
+  "derived": true
+ },
+ "https://www.gazeteduvar.com.tr/veda-yazisi-yazmak-da-varmis-makale-1763446": {
+  "title": "Veda yazısı yazmak da varmış...",
+  "source": "Gazete Duvar",
+  "date": "2025-03-13T09:54:00+03:00",
+  "author": "Aylin Dagsalguler",
+  "photo": "",
+  "derived": true
+ },
+ "https://www.gazeteduvar.com.tr/hoscakalin-makale-1763445": {
+  "title": "Hoşçakalın",
+  "source": "Gazete Duvar",
+  "date": "2025-03-13T09:42:00+03:00",
+  "author": "Umit Kivanc 1",
+  "photo": "",
+  "derived": true
+ },
+ "https://www.gazeteduvar.com.tr/dokuz-yillik-seruven-gazete-duvara-veda-makale-1763444": {
+  "title": "Dokuz yıllık serüven: Gazete Duvar'a veda...",
+  "source": "Gazete Duvar",
+  "date": "2025-03-12T18:24:00+03:00",
+  "author": "Duvar",
+  "photo": "",
+  "derived": true
+ },
+ "https://www.gazeteduvar.com.tr/veda-niyetine-son-tugla-makale-1763437": {
+  "title": "Veda niyetine son tuğla",
+  "source": "Gazete Duvar",
+  "date": "2025-03-12T17:18:00+03:00",
+  "author": "Fehim Kugm",
+  "photo": "",
+  "derived": true
+ },
+ "https://www.gazeteduvar.com.tr/goge-bakalim-bir-yildiz-kayiyor-duvar-veda-ediyor-makale-1763433": {
+  "title": "Göğe bakalım: Bir yıldız kayıyor, Duvar veda ediyor",
+  "source": "Gazete Duvar",
+  "date": "2025-03-12T16:54:00+03:00",
+  "author": "Muhdan Hdwg",
+  "photo": "",
+  "derived": true
+ },
+ "https://www.gazeteduvar.com.tr/gazete-duvari-kim-oldurdu-makale-1763428": {
+  "title": "Gazete Duvar’ı kim öldürdü?",
+  "source": "Gazete Duvar",
+  "date": "2025-03-12T15:18:00+03:00",
+  "author": "Yenal Fjnb",
+  "photo": "",
+  "derived": true
+ },
+ "https://www.gazeteduvar.com.tr/kadin-haklari-pizza-degildir-makale-1763426": {
+  "title": "Kadın hakları pizza değildir",
+  "source": "Gazete Duvar",
+  "date": "2025-03-12T15:13:00+03:00",
+  "author": "Menekse",
+  "photo": "",
+  "derived": true
+ },
+ "https://www.gazeteduvar.com.tr/veda-makale-1763427": {
+  "title": "Veda",
+  "source": "Gazete Duvar",
+  "date": "2025-03-12T14:56:00+03:00",
+  "author": "Mete",
+  "photo": "",
+  "derived": true
+ },
+ "https://www.gazeteduvar.com.tr/gazete-duvara-veda-makale-1763424": {
+  "title": "Gazete Duvar'a veda",
+  "source": "Gazete Duvar",
+  "date": "2025-03-12T13:37:00+03:00",
+  "author": "Duvar Xoce",
+  "photo": "",
+  "derived": true
+ },
+ "https://www.gazeteduvar.com.tr/gazete-duvar-icin-veda-vakti-makale-1763423": {
+  "title": "Gazete Duvar için veda vakti...",
+  "source": "Gazete Duvar",
+  "date": "2025-03-12T13:26:00+03:00",
+  "author": "Duvar",
+  "photo": "",
+  "derived": true
+ },
+ "https://www.gazeteduvar.com.tr/psg-anfielddaki-epik-gecede-tarih-yazdi-makale-1763415": {
+  "title": "PSG, Anfield’daki epik gecede tarih yazdı",
+  "source": "Gazete Duvar",
+  "date": "2025-03-12T10:53:00+03:00",
+  "author": "Onur Dsfa",
+  "photo": "",
+  "derived": true
+ },
+ "https://www.gazeteduvar.com.tr/1920de-vatandas-hiristiyan-isbirlikcidir-fetvasi-makale-1763315": {
+  "title": "1920’de ‘vatandaş Hıristiyan işbirlikçidir’ fetvası",
+  "source": "Gazete Duvar",
+  "date": "2025-03-12T00:01:00+03:00",
+  "author": "Kapak",
+  "photo": "",
+  "derived": true
+ },
+ "https://www.gazeteduvar.com.tr/mertens-sorunu-okan-burukun-yeni-planlari-makale-1763094": {
+  "title": "Mertens sorunu: Okan Buruk'un yeni planları",
+  "source": "Gazete Duvar",
+  "date": "2025-03-11T01:01:00+03:00",
+  "author": "Mertens Yazi",
+  "photo": "",
+  "derived": true
+ },
+ "https://www.gazeteduvar.com.tr/kaosta-hegemonya-arayisi-makale-1763093": {
+  "title": "Kaosta 'hegemonya' arayışı",
+  "source": "Gazete Duvar",
+  "date": "2025-03-11T00:01:00+03:00",
+  "author": "Chess 1215079 1280",
+  "photo": "",
+  "derived": true
+ },
+ "https://www.gazeteduvar.com.tr/m-akif-ersoy-izleyicilerine-borclu-makale-1762767": {
+  "title": "M. Akif Ersoy, izleyicilerine borçlu",
+  "source": "Gazete Duvar",
+  "date": "2025-03-10T00:00:00+03:00",
+  "author": "Faruk Bildirici 2",
+  "photo": "",
+  "derived": true
+ },
+ "https://www.gazeteduvar.com.tr/sart-da-degil-gereklilik-de-buz-gibi-zorunluluk-makale-1762779": {
+  "title": "Şart da değil gereklilik de: Buz gibi zorunluluk",
+  "source": "Gazete Duvar",
+  "date": "2025-03-10T00:00:00+03:00",
+  "author": "Mete Kaan Kaynar 2",
+  "photo": "",
+  "derived": true
+ },
+ "https://www.gazeteduvar.com.tr/vahset-sahili-makale-1762892": {
+  "title": "Vahşet sahili",
+  "source": "Gazete Duvar",
+  "date": "2025-03-09T23:46:00+03:00",
+  "author": "Suriy",
+  "photo": "",
+  "derived": true
+ },
+ "https://www.gazeteduvar.com.tr/hayattan-gelip-sokaga-karisan-siir-makale-1762854": {
+  "title": "Hayattan gelip sokağa karışan şiir",
+  "source": "Gazete Duvar",
+  "date": "2025-03-09T16:47:00+03:00",
+  "author": "",
+  "photo": ""
+ },
+ "https://www.gazeteduvar.com.tr/iki-kadin-bir-sergi-ve-hep-tasarim-makale-1762675": {
+  "title": "İki kadın, bir sergi ve hep tasarım",
+  "source": "Gazete Duvar",
+  "date": "2025-03-09T00:01:00+03:00",
+  "author": "",
+  "photo": ""
+ },
+ "https://www.gazeteduvar.com.tr/cocuklar-acken-kalkinma-hikayesi-yazilamaz-makale-1762357": {
+  "title": "Çocuklar açken, kalkınma hikâyesi yazılamaz",
+  "source": "Gazete Duvar",
+  "date": "2025-03-09T00:00:00+03:00",
+  "author": "",
+  "photo": ""
+ },
+ "https://www.gazeteduvar.com.tr/dikkat-ve-varolus-muzesine-hosgeldiniz-makale-1762427": {
+  "title": "Dikkat ve Varoluş Müzesi'ne hoşgeldiniz",
+  "source": "Gazete Duvar",
+  "date": "2025-03-09T00:00:00+03:00",
+  "author": "Yenal",
+  "photo": "",
+  "derived": true
+ },
+ "https://www.gazeteduvar.com.tr/edip-akbayrama-veda-hep-boyle-kaldin-tesekkurler-edip-abi-makale-1762650": {
+  "title": "Edip Akbayram’a veda: Hep böyle kaldın, teşekkürler Edip abi",
+  "source": "Gazete Duvar",
+  "date": "2025-03-09T00:00:00+03:00",
+  "author": "",
+  "photo": ""
+ },
+ "https://www.gazeteduvar.com.tr/kadinlarin-mitingi-sevinc-umut-cosku-makale-1762682": {
+  "title": "Kadınların mitingi: Sevinç, umut, coşku",
+  "source": "Gazete Duvar",
+  "date": "2025-03-08T18:53:00+03:00",
+  "author": "",
+  "photo": ""
+ },
+ "https://www.gazeteduvar.com.tr/oscar-odulleri-kardinallerin-eli-bos-kaldi-makale-1762429": {
+  "title": "Oscar ödülleri: Kardinallerin eli boş kaldı",
+  "source": "Gazete Duvar",
+  "date": "2025-03-08T00:01:00+03:00",
+  "author": "",
+  "photo": ""
+ },
+ "https://www.gazeteduvar.com.tr/kore-savasinda-saf-degistiren-abdli-askerlere-ne-oldu-makale-1762285": {
+  "title": "Kore Savaşı'nda saf değiştiren ABD'li askerlere ne oldu?",
+  "source": "Gazete Duvar",
+  "date": "2025-03-08T00:00:00+03:00",
+  "author": "",
+  "photo": ""
+ },
+ "https://www.gazeteduvar.com.tr/50-yilinda-bm-kadin-konferanslarina-bir-bakis-makale-1762397": {
+  "title": "50. yılında BM Kadın Konferanslarına bir bakış",
+  "source": "Gazete Duvar",
+  "date": "2025-03-08T00:00:00+03:00",
+  "author": "Aslihan",
+  "photo": "",
+  "derived": true
+ },
+ "https://www.gazeteduvar.com.tr/tas-seulde-agir-guney-koreliler-hollywood-yolunda-makale-1762448": {
+  "title": "Taş Seul’de ağır: Güney Koreliler Hollywood yolunda",
+  "source": "Gazete Duvar",
+  "date": "2025-03-08T00:00:00+03:00",
+  "author": "",
+  "photo": ""
+ },
+ "https://www.gazeteduvar.com.tr/rayka-kumru-cinsellik-hakkinda-konusmanin-tek-bir-dogru-yeri-ve-zamani-yoktur-makale-1762438": {
+  "title": "Rayka Kumru: Cinsellik hakkında konuşmanın tek bir doğru yeri ve zamanı yoktur",
+  "source": "Gazete Duvar",
+  "date": "2025-03-08T00:00:00+03:00",
+  "author": "",
+  "photo": ""
+ },
+ "https://www.gazeteduvar.com.tr/somineli-kahvenin-fazileti-makale-1762409": {
+  "title": "Şömineli kahvenin fazileti",
+  "source": "Gazete Duvar",
+  "date": "2025-03-08T00:00:00+03:00",
+  "author": "",
+  "photo": ""
+ },
+ "https://www.gazeteduvar.com.tr/riskin-bedeli-agir-oldu-makale-1762344": {
+  "title": "Riskin bedeli ağır oldu",
+  "source": "Gazete Duvar",
+  "date": "2025-03-07T13:53:00+03:00",
+  "author": "",
+  "photo": ""
+ },
+ "https://www.gazeteduvar.com.tr/tersine-kissinger-stratejisi-rusya-cinden-kopar-mi-makale-1761860": {
+  "title": "Tersine Kissinger stratejisi: Rusya, Çin'den kopar mı?",
+  "source": "Gazete Duvar",
+  "date": "2025-03-07T00:00:00+03:00",
+  "author": "Muhdan",
+  "photo": "",
+  "derived": true
+ },
+ "https://www.gazeteduvar.com.tr/kiymetlimss-metaller-savasi-makale-1761897": {
+  "title": "Kıymetlimss Metaller Savaşı",
+  "source": "Gazete Duvar",
+  "date": "2025-03-07T00:00:00+03:00",
+  "author": "",
+  "photo": ""
+ },
+ "https://www.gazeteduvar.com.tr/dr-selim-olcer-68in-devrimcisi-makale-1761811": {
+  "title": "Dr. Selim Ölçer: '68'in devrimcisi",
+  "source": "Gazete Duvar",
+  "date": "2025-03-06T00:00:00+03:00",
+  "author": "",
+  "photo": ""
+ },
+ "https://www.gazeteduvar.com.tr/sanayisizlesme-mesruiyet-krizi-ve-trump-ticaret-savaslarinin-ekonomik-ve-siyasi-kodlari-makale-1761847": {
+  "title": "Sanayisizleşme, meşruiyet krizi ve Trump: Ticaret savaşlarının ekonomik ve siyasi kodları",
+  "source": "Gazete Duvar",
+  "date": "2025-03-06T00:00:00+03:00",
+  "author": "",
+  "photo": ""
  }
 }
