@@ -1,6 +1,46 @@
 {
- "updated": "2026-12-14T19:18:47+00:00",
+ "updated": "2026-12-14T21:57:15+00:00",
  "articles": [
+  {
+   "title": "Fazlası zarar",
+   "link": "https://www.aydinlik.com.tr/koseyazisi/fazlasi-zarar-603607",
+   "author": "Cengiz Çakır",
+   "date": "2026-12-15T00:01:00+03:00",
+   "photo": "https://img.aydinlik.com.tr/rcman/Cw100h100q95gc/storage/files/images/2022/02/09/cengiz-cakir-QXrl.jpg",
+   "source": "Aydınlık"
+  },
+  {
+   "title": "Vahdettin hain değilse, İngiliz zırhlısına binip kaçan kimdi?",
+   "link": "https://www.aydinlik.com.tr/koseyazisi/vahdettin-hain-degilse-ingiliz-zirhlisina-binip-kacan-kimdi-603614",
+   "author": "Doğu Perinçek",
+   "date": "2026-12-15T00:01:00+03:00",
+   "photo": "https://img.aydinlik.com.tr/rcman/Cw100h100q95gc/storage/files/images/2023/01/03/dogu-perincek-kTGY.jpg",
+   "source": "Aydınlık"
+  },
+  {
+   "title": "Yesevi’nin öküzü",
+   "link": "https://www.aydinlik.com.tr/koseyazisi/yesevinin-okuzu-603620",
+   "author": "Erdem Çömert",
+   "date": "2026-12-15T00:01:00+03:00",
+   "photo": "https://img.aydinlik.com.tr/rcman/Cw100h100q95gc/storage/files/images/2025/10/26/erdem-comert-z52y.jpg",
+   "source": "Aydınlık"
+  },
+  {
+   "title": "Geçmişin yok oluşları ve bekleyen kıyamet",
+   "link": "https://www.aydinlik.com.tr/koseyazisi/gecmisin-yok-oluslari-ve-bekleyen-kiyamet-603624",
+   "author": "Uğur Güven",
+   "date": "2026-12-15T00:01:00+03:00",
+   "photo": "https://img.aydinlik.com.tr/rcman/Cw100h100q95gc/storage/files/images/2023/09/12/ugur-guven-wu0g.jpg",
+   "source": "Aydınlık"
+  },
+  {
+   "title": "Yetişmek mümkün mü?",
+   "link": "https://www.aydinlik.com.tr/koseyazisi/yetismek-mumkun-mu-603626",
+   "author": "Michael Roberts",
+   "date": "2026-12-15T00:01:00+03:00",
+   "photo": "https://img.aydinlik.com.tr/rcman/Cw100h100q95gc/file/aydinlik-bucket/2021/6/28/2cfcbdd9-92be-484f-ba6c-ecc7ca9d3c3f.jpg",
+   "source": "Aydınlık"
+  },
   {
    "title": "Kulübeden gelen 3 puan",
    "link": "https://www.yenisafak.com/yazarlar/ergin-aslan/kulubeden-gelen-3-puan-4882931",
@@ -8,6 +48,148 @@
    "date": "2026-12-14T22:00:00+03:00",
    "photo": "https://img.piri.net/resim/imagecrop/2021/11/22/05/53/554x554resized_3ea45-33f30caaerginaslan.png",
    "source": "Yeni Şafak"
+  },
+  {
+   "title": "Kaosun eşiğinden umudun kıyısına",
+   "link": "https://www.sozcu.com.tr/kaosun-esiginden-umudun-kiyisina-p389646",
+   "author": "Hüseyin Şuekinci",
+   "date": "2026-12-14T21:57:15+00:00",
+   "photo": "https://sozcu01.sozcucdn.com/sozcu/production/uploads/images/2025/1/huseyinsuekencifotopng-_jBs-_3AZUWc8dAUqBGQXA.png",
+   "source": "Sözcü"
+  },
+  {
+   "title": "Günde kaç kez nefes alıp verdiğinizi biliyor musunuz?",
+   "link": "https://www.haberturk.com/ozel-icerikler/kadir-kaymakci/3934910-gunde-kac-kez-nefes-alip-verdiginizi-biliyor-musunuz",
+   "author": "Kadir Kaymakci",
+   "date": "2026-12-14T21:57:15+00:00",
+   "photo": "https://im.haberturk.com/cdn/ozel-icerik-banner/kadir-kaymakci.png",
+   "derived": true,
+   "source": "Habertürk"
+  },
+  {
+   "title": "Dediğini yap, yaptığını yapma!",
+   "link": "https://t24.com.tr/yazarlar/mehmet-y-yilmaz/dedigini-yap-yaptigini-yapma,60342",
+   "author": "Mehmet Y. Yılmaz",
+   "date": "2026-12-14T21:57:15+00:00",
+   "photo": "https://media-cdn.t24.com.tr/media/2019/01/1548178912838-df.jpg",
+   "source": "T24"
+  },
+  {
+   "title": "Şeytan aldı götürdü!",
+   "link": "https://t24.com.tr/yazarlar/umur-talu/seytan-aldi-goturdu,60339",
+   "author": "Umur Talu",
+   "date": "2026-12-14T21:57:15+00:00",
+   "photo": "https://media-cdn.t24.com.tr/media/library/2023/03/1678448130508-umur-talu.jpeg",
+   "source": "T24"
+  },
+  {
+   "title": "Özel’in Ahmet Türk ziyareti Yeni Parti’nin barış arayışlarından kopmadığının bir göstergesi",
+   "link": "https://t24.com.tr/yazarlar/murat-sabuncu/ozelin-ahmet-turk-ziyareti-yeni-partinin-baris-arayislarindan-kopmadiginin-bir-gostergesi,60349",
+   "author": "Murat Sabuncu",
+   "date": "2026-12-14T21:57:15+00:00",
+   "photo": "https://media-cdn.t24.com.tr/media/library/2023/10/1698325399775-sabuncu.jpg",
+   "source": "T24"
+  },
+  {
+   "title": "FETÖ’yle böyle mücadele ediliyor: İçişleri Bakanlığı’nın raporunda ihalelerin FETÖ’yle bağlantıları anlatıldı",
+   "link": "https://t24.com.tr/yazarlar/tolga-sardan-buyutec/fetoyle-boyle-mucadele-ediliyor-icisleri-bakanliginin-raporunda-ihalelerin-fetoyle-baglantilari-anlatildi,60341",
+   "author": "Tolga Şardan | Büyüteç",
+   "date": "2026-12-14T21:57:15+00:00",
+   "photo": "https://media-cdn.t24.com.tr/media/library/2019/04/1555594614420-tsardan.jpg",
+   "source": "T24"
+  },
+  {
+   "title": "Görevden uzaklaştırılan Van Büyükşehir Belediye Başkanı Zeydan: Yeni Parti süreç karşıtlığı yapıyor; hedefe ulaşılırsa Öcalan, Bahçeli ve Erdoğan'a Türkiye halkları minnetle yaklaşacak",
+   "link": "https://t24.com.tr/yazarlar/tugce-tatari/gorevden-uzaklastirilan-van-buyuksehir-belediye-baskani-zeydan-yeni-parti-surec-karsitligi-yapiyor-hedefe-ulasilirsa-ocalan-bahceli-ve-erdogana-turkiye-halklari-minnetle-yaklasacak,60338",
+   "author": "Tuğçe Tatari",
+   "date": "2026-12-14T21:57:15+00:00",
+   "photo": "https://media-cdn.t24.com.tr/media/authors/page/tugce-tatari.jpg",
+   "source": "T24"
+  },
+  {
+   "title": "Parmesan peynircisinin “hırpani” bluescu oğlunu dinlemeye smokinle gider misiniz?",
+   "link": "https://t24.com.tr/yazarlar/ertugrul-ozkok/parmesan-peynircisinin-hirpani-bluescu-oglunu-dinlemeye-smokinle-gider-misiniz,60350",
+   "author": "Ertugrul Ozkok",
+   "date": "2026-12-14T21:57:15+00:00",
+   "derived": true,
+   "source": "T24"
+  },
+  {
+   "title": "On dokuz",
+   "link": "https://t24.com.tr/yazarlar/turkay-demir/on-dokuz,60343",
+   "author": "Türkay Demir",
+   "date": "2026-12-14T21:57:15+00:00",
+   "photo": "https://media-cdn.t24.com.tr/media/library/2024/07/1720680186077-turkay-demir.jpg",
+   "source": "T24"
+  },
+  {
+   "title": "Bir kahramanın hikâyesinin parçası olmak ve ortak bir hikâyeyi birlikte yazabilmek...",
+   "link": "https://t24.com.tr/yazarlar/bekir-agirdir/bir-kahramanin-hikyesinin-parcasi-olmak-ve-ortak-bir-hikyeyi-birlikte-yazabilmek,60348",
+   "author": "Bekir Ağırdır",
+   "date": "2026-12-14T21:57:15+00:00",
+   "photo": "https://media-cdn.t24.com.tr/media/authors/page/bekir-agirdir.png",
+   "source": "T24"
+  },
+  {
+   "title": "Dolaylı vergilerde OECD ve AB ülkelerinin hâlâ çok önündeyiz…",
+   "link": "https://t24.com.tr/yazarlar/murat-bati/dolayli-vergilerde-oecd-ve-ab-ulkelerinin-hl-cok-onundeyiz,60347",
+   "author": "Murat Batı",
+   "date": "2026-12-14T21:57:15+00:00",
+   "photo": "https://media-cdn.t24.com.tr/media/library/2021/12/1640950622139-bat.jpg",
+   "source": "T24"
+  },
+  {
+   "title": "Uluslararası kitap fuarında başımıza gelenler",
+   "link": "https://t24.com.tr/yazarlar/atilla-dorsay/uluslararasi-kitap-fuarinda-basimiza-gelenler,60344",
+   "author": "Atilla Dorsay",
+   "date": "2026-12-14T21:57:15+00:00",
+   "photo": "https://media-cdn.t24.com.tr/media/authors/page/atilla-dorsay.jpg",
+   "source": "T24"
+  },
+  {
+   "title": "‘Kanun-ı Esasi 150 yaşında’, demek...",
+   "link": "https://t24.com.tr/yazarlar/hasan-bulent-kahraman/kanun-i-esasi-150-yasinda-demek,60345",
+   "author": "Hasan Bülent Kahraman",
+   "date": "2026-12-14T21:57:15+00:00",
+   "photo": "https://media-cdn.t24.com.tr/media/library/2020/03/1583053200356-hasan-bulent-kahraan.jpg",
+   "source": "T24"
+  },
+  {
+   "title": "Türkiye nerede?",
+   "link": "https://t24.com.tr/yazarlar/haluk-sahin/turkiye-nerede,60340",
+   "author": "Haluk Şahin",
+   "date": "2026-12-14T21:57:15+00:00",
+   "photo": "https://media-cdn.t24.com.tr/media/library/2022/01/1642363600711-5.jpg",
+   "source": "T24"
+  },
+  {
+   "title": "Fırsatçılık!",
+   "link": "https://t24.com.tr/yazarlar/asena-ozkan/firsatcilik,60351",
+   "author": "Asena Özkan",
+   "date": "2026-12-14T21:57:15+00:00",
+   "photo": "https://media-cdn.t24.com.tr/media/authors/page/asena-ozkan_861165931.jpg",
+   "source": "T24"
+  },
+  {
+   "title": "Milli gelir artışı çalışan ve emekliyi teğet geçti",
+   "link": "https://www.dunya.com/kose-yazisi/milli-gelir-artisi-calisan-ve-emekliyi-teget-gecti/850974",
+   "source": "Dünya",
+   "author": "Naki Bakır",
+   "date": "2026-12-14T21:55:04+00:00"
+  },
+  {
+   "title": "Avrupa’da iş yapan şirketleri bekleyen vergisel değişiklikler",
+   "link": "https://www.dunya.com/kose-yazisi/avrupada-is-yapan-sirketleri-bekleyen-vergisel-degisiklikler/850965",
+   "source": "Dünya",
+   "author": "Prof. Dr. Funda Başaran Yavaşlar",
+   "date": "2026-12-14T21:55:04+00:00"
+  },
+  {
+   "title": "Mısır/ayçiçeği ekmeyip, ithalatında 3 milyar dolara koşacaksak…",
+   "link": "https://www.dunya.com/kose-yazisi/misiraycicegi-ekmeyip-ithalatinda-3-milyar-dolara-kosacaksak/850969",
+   "source": "Dünya",
+   "author": "Ferit Barış Parlak",
+   "date": "2026-12-14T21:55:04+00:00"
   },
   {
    "title": "Gaziantep'te kötü futbol, iyi sonuç",
