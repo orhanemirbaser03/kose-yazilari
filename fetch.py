@@ -689,6 +689,31 @@ def main():
             a.pop("derived", None)
         if e.get("photo"):
             a["photo"] = e["photo"]
+    # author_list_page: yazar listesi sayfasından doğru portreler (yazar yolu -> resim)
+    for src in sources:
+        lp = src.get("author_list_page")
+        if not lp:
+            continue
+        try:
+            soup = BeautifulSoup(get(lp).content, "html.parser")
+        except Exception as e:
+            print(f'  {src["name"]}: yazar listesi okunamadı: {e}')
+            continue
+        pmap = {}
+        for a in soup.select("a[href$='/arsiv/getall']"):
+            im = a.find("img")
+            m = re.search(r"/yazarlar/(.+?)/arsiv/getall", a.get("href", ""))
+            if im and m and img_url(im, lp):
+                pmap[m.group(1)] = img_url(im, lp)
+        n = 0
+        for a in by_link.values():
+            if a.get("source") != src["name"]:
+                continue
+            mk = re.search(src.get("author_list_key", r"/yazarlar/(.+?)/\d{4}/\d{2}/\d{2}/"), a["link"])
+            if mk and mk.group(1) in pmap:
+                a["photo"] = pmap[mk.group(1)]
+                n += 1
+        print(f'  {src["name"]}: yazar listesinden {len(pmap)} portre, {n} yazıya uygulandı')
     # photo_unique: aynı fotoğraf birden fazla yazarda çıkıyorsa genel/yanlış resimdir, kaldır
     for sname in {s["name"] for s in sources if s.get("photo_unique")}:
         users = {}
