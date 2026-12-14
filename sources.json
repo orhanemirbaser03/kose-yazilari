@@ -71,7 +71,10 @@
   {
     "name": "Yeni Şafak",
     "type": "rss",
-    "url": "https://www.yenisafak.com/rss?authortype=newspaper&contenttype=column"
+    "url": "https://www.yenisafak.com/rss?authortype=newspaper&contenttype=column",
+    "author_page": "{link}",
+    "author_page_img": "img.detail-head-author-image",
+    "author_page_slug_regex": "/yazarlar/([^/]+)/"
   },
   {
     "name": "Star",
