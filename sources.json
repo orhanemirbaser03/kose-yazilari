@@ -12,7 +12,6 @@
     "type": "rss",
     "url": "https://www.hurriyet.com.tr/rss/yazarlar",
     "author_from_page": true,
-    "photo": true,
     "author_page": "https://www.hurriyet.com.tr/yazarlar/{slug}/",
     "author_page_img": "img.photo"
   },
@@ -35,7 +34,9 @@
     "type": "html",
     "url": "https://www.milliyet.com.tr/yazarlar/",
     "link_regex": "/(?:yazarlar|skorer)/([^/]+)/[^/]+-\\d+/?$",
-    "author_from": "before_title"
+    "author_from": "before_title",
+    "author_page": "{link}",
+    "author_page_img": "img.profile-picture"
   },
   {
     "name": "Akşam",

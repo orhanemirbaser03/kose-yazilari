@@ -618,21 +618,22 @@ def main():
                 if photo and src.get("photo"):
                     it["photo"] = photo
             # author_page: yazar sayfasından portre (yazar başına bir kez)
-            if src.get("author_page") and not it.get("photo") and src.get("photo"):
+            if src.get("author_page") and not it.get("photo"):
                 mp = re.search(r"/yazarlar/([^/]+)/", it["link"])
                 if mp:
                     pk = mp.group(1)
                     if pk not in ap_cache:
                         if ap_fetched < MAX_PAGE_FETCH:
                             ap_cache[pk] = author_page_photo(
-                                src["author_page"].format(slug=pk),
+                                src["author_page"].format(slug=pk, link=it["link"]),
                                 src.get("author_page_img", "img.photo"))
                             ap_fetched += 1
                         else:
                             ap_cache[pk] = ("", "")
                     it["photo"] = ap_cache[pk][1]
-                    if not it["author"] and ap_cache[pk][0]:
+                    if ap_cache[pk][0] and (not it["author"] or it.get("derived")):
                         it["author"] = ap_cache[pk][0]
+                        it.pop("derived", None)
             # Yazar hâlâ yoksa linkten çıkar (author_regex: ilk grup yazar adı slug'ıdır)
             if not it["author"] and src.get("author_regex"):
                 ma = re.search(src["author_regex"], it["link"])
