@@ -83,6 +83,7 @@ function avatar(name, size) {
     const img = new Image();
     img.referrerPolicy = "no-referrer";
     img.alt = "";
+    if (p.includes("ozel-icerik-banner")) img.style.objectPosition = "right center"; // Habertürk: portre bannerın sağında
     img.onload = () => { d.textContent = ""; d.append(img); };
     img.src = p;
   }

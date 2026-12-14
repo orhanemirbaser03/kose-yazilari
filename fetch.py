@@ -593,6 +593,7 @@ def main():
                 need = ((from_page and not prev.get("author"))
                         or (photo_page and not prev.get("photo"))
                         or (src.get("author_page") and not prev.get("photo"))
+                        or (src.get("photo_template") and not prev.get("photo"))
                         or from_img
                         or (prev.get("derived") and src.get("name_directory")))
                 if not need:
@@ -634,6 +635,11 @@ def main():
                     if ap_cache[pk][0] and (not it["author"] or it.get("derived")):
                         it["author"] = ap_cache[pk][0]
                         it.pop("derived", None)
+            # photo_template: yazar adresindeki slug'tan tahmin edilen portre adresi
+            if src.get("photo_template") and not it.get("photo"):
+                mt = re.search(src.get("photo_slug_regex", r"/yazarlar/([^/]+)/"), it["link"])
+                if mt:
+                    it["photo"] = src["photo_template"].format(slug=re.sub(r"-\d+$", "", mt.group(1)))
             # Yazar hâlâ yoksa linkten çıkar (author_regex: ilk grup yazar adı slug'ıdır)
             if not it["author"] and src.get("author_regex"):
                 ma = re.search(src["author_regex"], it["link"])

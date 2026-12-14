@@ -20,7 +20,9 @@
     "type": "html",
     "url": "https://www.haberturk.com/htyazarlar",
     "link_regex": "/ozel-icerikler/([^/]+)/\\d+-[^/]+$",
-    "author_from": "text"
+    "author_from": "text",
+    "photo_template": "https://im.haberturk.com/cdn/ozel-icerik-banner/{slug}.png",
+    "photo_slug_regex": "/ozel-icerikler/([^/]+)/"
   },
   {
     "name": "Sabah",
