@@ -585,6 +585,11 @@ def main():
                 continue
             it["source"] = src["name"]
             prev = by_link.get(it["link"])
+            if src.get("photo_sub"):
+                pat, rep = src["photo_sub"]
+                for rec in (it, prev):
+                    if rec and rec.get("photo"):
+                        rec["photo"] = re.sub(pat, rep, rec["photo"])
             if prev:
                 # Eski kayıtta fotoğraf yoksa akıştaki bulunanı ekle
                 if it.get("photo") and not prev.get("photo"):
