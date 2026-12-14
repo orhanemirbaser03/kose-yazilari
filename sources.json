@@ -117,7 +117,8 @@
     },
     "author_page": "{link}",
     "author_page_img": "img[width=\"122\"][height=\"122\"]",
-    "author_page_slug_regex": "/yazarlar/([^/]+)/"
+    "author_page_slug_regex": "/yazarlar/([^/]+)/",
+    "photo_via_tablet": true
   },
   {
     "name": "Aydınlık",

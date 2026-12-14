@@ -76,6 +76,42 @@ def run_sources(extra):
                 print("  +", src["name"], "|", author)
 
 
+def run_photo_pages(extra):
+    """sources.json'da "photo_via_tablet": true olan kaynaklarda yazı sayfasından portre al (yazar başına bir kez)."""
+    import re
+    for src in json.load(open("sources.json", encoding="utf-8")):
+        if not src.get("photo_via_tablet"):
+            continue
+        try:
+            items = fetch.PARSERS[src["type"]](src)
+        except Exception as e:
+            print(f'{src["name"]}: HATA {e}')
+            continue
+        links = [i["link"] for i in items]
+        try:
+            old = json.load(open("articles.json", encoding="utf-8"))["articles"]
+            links += [a["link"] for a in old if a.get("source") == src["name"]]
+        except Exception:
+            pass
+        rx = src.get("author_page_slug_regex", r"/yazarlar/([^/]+)/")
+        cache, fetched = {}, 0
+        for link in dict.fromkeys(links):
+            m = re.search(rx, link)
+            if not m:
+                continue
+            slug = m.group(1)
+            if slug not in cache:
+                if fetched >= 40:
+                    continue
+                cache[slug] = fetch.author_page_photo(link, src.get("author_page_img", "img.photo"))[1]
+                fetched += 1
+                time.sleep(1)
+                if cache[slug]:
+                    print("  foto +", src["name"], slug)
+            if cache.get(slug) and extra.get(link, {}).get("photo") != cache[slug]:
+                extra.setdefault(link, {})["photo"] = cache[slug]
+
+
 def load():
     try:
         return json.load(open("extra.json", encoding="utf-8"))
@@ -121,6 +157,7 @@ def main():
             done += 1
             time.sleep(1)
     run_sources(extra)
+    run_photo_pages(extra)
     # eski kayıtları şişirmemek için son 600 kayıt
     keys = list(extra)[-600:]
     extra = {k: extra[k] for k in keys}
