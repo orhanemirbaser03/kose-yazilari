@@ -46,7 +46,8 @@
     "type": "html",
     "url": "https://www.cumhuriyet.com.tr/gunun-kose-yazilari",
     "link_regex": "/yazarlar/([^/]+)/[^/]+-\\d+/?$",
-    "author_from": "link_pair"
+    "author_from": "link_pair",
+    "photo": true
   },
   {
     "name": "BirGün",
