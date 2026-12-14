@@ -196,7 +196,7 @@ def title_author(url):
     return parts[-2] if len(parts) >= 3 else ""
 
 
-def page_author(url, box=None):
+def page_author(url, box=None, img_rx=None):
     """Yazı sayfasından (yazar adı, yazar fotoğrafı) okur.
     Ad: <meta name/property="author" ya da "articleAuthor">.
     box (kalıp verilirse): bu kalıba uyan yazar sayfası linkinin içindeki resim;
@@ -230,7 +230,17 @@ def page_author(url, box=None):
                 name = name or alt
                 photo = img_url(img, url)
                 break
-    if (not name or (box and not photo)) and STATE["dbg"] < 2:
+    if img_rx:
+        # img_rx: src'si bu kalıba uyan ve alt metni (yazar adı) dolu ilk resim
+        rx = re.compile(img_rx)
+        for img in soup.find_all("img"):
+            src_ = img.get("src") or img.get("data-src") or ""
+            alt = clean(img.get("alt"))
+            if src_ and alt and rx.search(src_):
+                name = alt
+                photo = img_url(img, url)
+                break
+    if (not name or ((box or img_rx) and not photo)) and STATE["dbg"] < 2:
         STATE["dbg"] += 1
         metas = [clean(m.get("name") or m.get("property") or "") for m in soup.find_all("meta")]
         yaz = [a["href"] for a in soup.find_all("a", href=True) if "/yazarlar/" in a["href"]]
@@ -550,6 +560,7 @@ def main():
         from_img = src.get("author_from_image")
         fixes = {slugify(k): v for k, v in (src.get("name_fixes") or {}).items()}
         fetched = 0
+        page_cache = {}
         title_fetched = 0
         rejected = set()
         for it in items:
@@ -569,11 +580,25 @@ def main():
                 if not need:
                     continue
             if from_page and (not it["author"] or photo_page) and fetched < MAX_PAGE_FETCH:
-                name, photo = page_author(it["link"], src.get("author_box"))
-                it["author"] = it["author"] or name
+                ckey = None
+                if src.get("photo_img_regex"):
+                    mk = re.search(src["link_regex"], it["link"]) if src.get("link_regex") else None
+                    ckey = mk.group(1) if mk else None
+                if ckey and ckey in page_cache:
+                    name, photo = page_cache[ckey]
+                else:
+                    name, photo = page_author(it["link"], src.get("author_box"),
+                                              src.get("photo_img_regex"))
+                    fetched += 1
+                    if ckey:
+                        page_cache[ckey] = (name, photo)
+                if src.get("photo_img_regex") and name:
+                    it["author"] = name
+                    it.pop("derived", None)
+                else:
+                    it["author"] = it["author"] or name
                 if photo and src.get("photo"):
                     it["photo"] = photo
-                fetched += 1
             # Yazar hâlâ yoksa linkten çıkar (author_regex: ilk grup yazar adı slug'ıdır)
             if not it["author"] and src.get("author_regex"):
                 ma = re.search(src["author_regex"], it["link"])

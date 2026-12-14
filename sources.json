@@ -39,7 +39,11 @@
     "type": "html",
     "url": "https://www.aksam.com.tr/yazarlar/",
     "link_regex": "/yazarlar/([^/]+)/[^/]+/haber-\\d+/?$",
-    "author_index_regex": "^/yazarlar/([^/]+)/?$"
+    "author_index_regex": "^/yazarlar/([^/]+)/?$",
+    "author_from_page": true,
+    "photo": true,
+    "photo_from_page": true,
+    "photo_img_regex": "/fotogaleri/yazar/"
   },
   {
     "name": "Cumhuriyet",
