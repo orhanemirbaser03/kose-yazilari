@@ -31,7 +31,8 @@
     "link_regex": "/yazarlar/(?:[^/]+/)?([^/]+)/\\d{4}/\\d{2}/\\d{2}/[^/]+/?$",
     "author_from": "bold_title",
     "author_page": "{link}",
-    "author_page_img": "figure.multiple .col-left img"
+    "author_page_img": "figure.multiple .col-left img",
+    "photo_unique": true
   },
   {
     "name": "Milliyet",

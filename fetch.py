@@ -689,6 +689,18 @@ def main():
             a.pop("derived", None)
         if e.get("photo"):
             a["photo"] = e["photo"]
+    # photo_unique: aynı fotoğraf birden fazla yazarda çıkıyorsa genel/yanlış resimdir, kaldır
+    for sname in {s["name"] for s in sources if s.get("photo_unique")}:
+        users = {}
+        for a in by_link.values():
+            if a.get("source") == sname and a.get("photo"):
+                users.setdefault(a["photo"], set()).add(slugify(a.get("author", "")))
+        bad = {p for p, u in users.items() if len(u) > 1}
+        for a in by_link.values():
+            if a.get("source") == sname and a.get("photo") in bad:
+                a.pop("photo", None)
+        if bad:
+            print(f"  {sname}: {len(bad)} ortak (genel) fotoğraf kaldırıldı")
     # authors_only kaynaklarda eski, tahmini adları temizle
     strict = {s["name"] for s in sources if s.get("authors_only")}
     for a in by_link.values():
