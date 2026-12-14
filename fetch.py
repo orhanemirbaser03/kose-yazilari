@@ -251,11 +251,26 @@ def page_author(url, box=None, img_rx=None):
     return name, photo
 
 
+def author_page_photo(url, selector):
+    """Yazar sayfasından (yazar adı, portre) okur. selector: portre <img> için CSS seçici."""
+    try:
+        soup = BeautifulSoup(get(url).content, "html.parser")
+    except Exception as e:
+        if STATE["err"] < 2:
+            print(f'    yazar sayfası okunamadı: {e}')
+            STATE["err"] += 1
+        return "", ""
+    img = soup.select_one(selector)
+    if not img:
+        return "", ""
+    return clean(img.get("alt")), img_url(img, url)
+
+
 def from_rss(src):
     root = ET.fromstring(get(src["url"]).content)
     dc = {"dc": "http://purl.org/dc/elements/1.1/"}
     use_feed_photo = (src.get("photo") and not src.get("photo_from_page")
-                      and not src.get("author_from_image"))
+                      and not src.get("author_from_image") and not src.get("author_page"))
     out = []
     for it in root.iter("item"):
         link = (it.findtext("link") or "").strip()
@@ -561,6 +576,8 @@ def main():
         fixes = {slugify(k): v for k, v in (src.get("name_fixes") or {}).items()}
         fetched = 0
         page_cache = {}
+        ap_cache = {}
+        ap_fetched = 0
         title_fetched = 0
         rejected = set()
         for it in items:
@@ -575,6 +592,7 @@ def main():
                 # from_img: ağ isteği gerektirmediği için her çalıştırmada yeniden hesaplanır
                 need = ((from_page and not prev.get("author"))
                         or (photo_page and not prev.get("photo"))
+                        or (src.get("author_page") and not prev.get("photo"))
                         or from_img
                         or (prev.get("derived") and src.get("name_directory")))
                 if not need:
@@ -599,6 +617,22 @@ def main():
                     it["author"] = it["author"] or name
                 if photo and src.get("photo"):
                     it["photo"] = photo
+            # author_page: yazar sayfasından portre (yazar başına bir kez)
+            if src.get("author_page") and not it.get("photo") and src.get("photo"):
+                mp = re.search(r"/yazarlar/([^/]+)/", it["link"])
+                if mp:
+                    pk = mp.group(1)
+                    if pk not in ap_cache:
+                        if ap_fetched < MAX_PAGE_FETCH:
+                            ap_cache[pk] = author_page_photo(
+                                src["author_page"].format(slug=pk),
+                                src.get("author_page_img", "img.photo"))
+                            ap_fetched += 1
+                        else:
+                            ap_cache[pk] = ("", "")
+                    it["photo"] = ap_cache[pk][1]
+                    if not it["author"] and ap_cache[pk][0]:
+                        it["author"] = ap_cache[pk][0]
             # Yazar hâlâ yoksa linkten çıkar (author_regex: ilk grup yazar adı slug'ıdır)
             if not it["author"] and src.get("author_regex"):
                 ma = re.search(src["author_regex"], it["link"])

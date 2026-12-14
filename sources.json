@@ -11,7 +11,10 @@
     "name": "Hürriyet",
     "type": "rss",
     "url": "https://www.hurriyet.com.tr/rss/yazarlar",
-    "author_from_page": true
+    "author_from_page": true,
+    "photo": true,
+    "author_page": "https://www.hurriyet.com.tr/yazarlar/{slug}/",
+    "author_page_img": "img.photo"
   },
   {
     "name": "Habertürk",
