@@ -139,7 +139,10 @@
     "type": "html",
     "url": "https://www.veryansintv.com/kose-yazilari",
     "link_regex": "/kose-yazisi/([^/]+)/[^/]+/?$",
-    "author_index_regex": "^/yazar/([^/]+)/?$"
+    "author_index_regex": "^/yazar/([^/]+)/?$",
+    "author_page": "{link}",
+    "author_page_img": "img.wp-user-avatar",
+    "author_page_slug_regex": "/kose-yazisi/([^/]+)/"
   },
   {
     "name": "Oksijen",

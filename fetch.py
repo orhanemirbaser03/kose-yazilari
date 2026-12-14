@@ -625,7 +625,7 @@ def main():
                     it["photo"] = photo
             # author_page: yazar sayfasından portre (yazar başına bir kez)
             if src.get("author_page") and not it.get("photo"):
-                mp = re.search(r"/yazarlar/([^/]+)/", it["link"])
+                mp = re.search(src.get("author_page_slug_regex", r"/yazarlar/([^/]+)/"), it["link"])
                 if mp:
                     pk = mp.group(1)
                     if pk not in ap_cache:
