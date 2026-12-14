@@ -115,10 +115,9 @@
       "Firat Ozdemir": "Fırat Özdemir",
       "Damla Turgutlu Soybas": "Damla Turgutlu Soybaş"
     },
-    "photo_sub": [
-      "/Cw\\d+h\\d+q95gc/",
-      "/Cw160h160q95gc/"
-    ]
+    "author_page": "{link}",
+    "author_page_img": "img[width=\"122\"][height=\"122\"]",
+    "author_page_slug_regex": "/yazarlar/([^/]+)/"
   },
   {
     "name": "Aydınlık",
