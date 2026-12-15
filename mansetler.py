@@ -70,9 +70,10 @@ def from_templates(cfg):
     return out
 
 
-def main():
+def main(tablet=False):
+    out_file = "mansetler_tablet.json" if tablet else "mansetler.json"
     try:
-        old = {i["name"]: i for i in json.load(open("mansetler.json", encoding="utf-8"))["items"]}
+        old = {i["name"]: i for i in json.load(open(out_file, encoding="utf-8"))["items"]}
     except Exception:
         old = {}
     new = []
@@ -80,11 +81,12 @@ def main():
         new += from_gazeteoku()
     except Exception as e:
         print("gazeteoku okunamadı:", e)
-    try:
-        cfg = json.load(open("mansetler_kaynak.json", encoding="utf-8"))
-        new += from_templates(cfg)
-    except Exception as e:
-        print("şablon kaynakları okunamadı:", e)
+    if not tablet:
+        try:
+            cfg = json.load(open("mansetler_kaynak.json", encoding="utf-8"))
+            new += from_templates(cfg)
+        except Exception as e:
+            print("şablon kaynakları okunamadı:", e)
     items = {i["name"]: i for i in new}
     for n, i in old.items():            # bu turda alınamayanın eskisini koru
         items.setdefault(n, i)
@@ -93,9 +95,9 @@ def main():
         return
     res = sorted(items.values(), key=lambda i: i["name"].lower())
     json.dump({"updated": datetime.now(TR).isoformat(timespec="minutes"), "items": res},
-              open("mansetler.json", "w", encoding="utf-8"), ensure_ascii=False, indent=1)
-    print(f"mansetler.json: {len(res)} manşet")
+              open(out_file, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
+    print(f"{out_file}: {len(res)} manşet")
 
 
 if __name__ == "__main__":
-    main()
+    main(tablet=len(sys.argv) > 1 and sys.argv[1] == "tablet")

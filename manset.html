@@ -43,15 +43,22 @@ h1{font-size:1.4rem;margin:8px 0}
 const $ = id => document.getElementById(id);
 const esc = s => String(s||"").replace(/[&<>"]/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
 function fmt(d){ if(!d) return ""; const [y,m,dd]=d.split("-"); return dd+"."+m+"."+y; }
-fetch("mansetler.json?"+Date.now()).then(r=>r.json()).then(d=>{
-  const items = d.items||[];
+const get = f => fetch(f+"?"+Date.now()).then(r=>r.ok?r.json():{items:[]}).catch(()=>({items:[]}));
+function bad(img){ const p=img.parentNode;
+  if(!img.dataset.retry){ img.dataset.retry="1"; img.removeAttribute("referrerpolicy"); const s=img.src; img.src=""; img.src=s; return; }
+  p.textContent="Görsel açılmadı"; }
+Promise.all([get("mansetler.json"), get("mansetler_tablet.json")]).then(([a,b])=>{
+  const m = {};
+  [...(a.items||[]), ...(b.items||[])].forEach(i=>{ if(!m[i.name] || (i.date||"") > (m[i.name].date||"")) m[i.name]=i; });
+  const items = Object.values(m).sort((x,y)=>x.name.localeCompare(y.name,"tr"));
   $("grid").innerHTML = items.map((i,k)=>
-    '<div class="card" data-k="'+k+'"><div class="im"><img loading="lazy" referrerpolicy="no-referrer" src="'+esc(i.image)+'" alt="'+esc(i.name)+'" onerror="this.parentNode.textContent=\'Görsel açılmadı\'"></div>'
+    '<div class="card" data-k="'+k+'"><div class="im"><img referrerpolicy="no-referrer" src="'+esc(i.image)+'" alt="'+esc(i.name)+'" onerror="bad(this)" onload="if(!this.naturalWidth)bad(this)"></div>'
     +'<div class="t"><b>'+esc(i.name)+'</b><span>'+esc(fmt(i.date))+'</span></div></div>').join("");
   $("grid").onclick = e => { const c = e.target.closest(".card"); if(!c) return;
     const i = items[c.dataset.k]; $("bigimg").src = i.image; $("orig").href = i.page; $("big").style.display="block"; };
-  $("upd").textContent = items.length ? "Son güncelleme: "+(d.updated||"").replace("T"," ").slice(0,16) : "Henüz manşet yok.";
-}).catch(()=>{ $("upd").textContent = "Manşetler okunamadı."; });
+  const u = [a.updated,b.updated].filter(Boolean).sort().pop()||"";
+  $("upd").textContent = items.length ? "Son güncelleme: "+u.replace("T"," ").slice(0,16) : "Henüz manşet yok.";
+});
 $("close").onclick = e => { e.preventDefault(); $("big").style.display="none"; };
 </script>
 </body>

@@ -190,11 +190,16 @@ def main():
             time.sleep(1)
     run_sources(extra)
     run_photo_pages(extra)
+    try:
+        import mansetler
+        mansetler.main(tablet=True)
+    except Exception as e:
+        print("manşetler alınamadı:", e)
     # eski kayıtları şişirmemek için son 600 kayıt
     keys = list(extra)[-600:]
     extra = {k: extra[k] for k in keys}
     json.dump(extra, open("extra.json", "w", encoding="utf-8"), ensure_ascii=False, indent=1)
-    run("git", "add", "extra.json")
+    run("git", "add", "extra.json", "mansetler_tablet.json")
     if run("git", "diff", "--cached", "--quiet").returncode == 0:
         print("değişiklik yok")
         return
