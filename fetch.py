@@ -425,6 +425,12 @@ def from_html(src):
             g["alt"] = clean(img["alt"])
         if not g["photo"]:
             g["photo"] = img_url(img, src["url"])
+        if src.get("title_selector") and not g.get("sel_title"):
+            st = el.select_one(src["title_selector"])
+            g["sel_title"] = clean(st.get_text(" ", strip=True)) if st else ""
+        if src.get("author_selector") and not g.get("sel_author"):
+            sa = el.select_one(src["author_selector"])
+            g["sel_author"] = clean(sa.get_text(" ", strip=True)) if sa else ""
         bold = el.find(["strong", "b"])
         if bold and not g["bold"]:
             g["bold"] = clean(bold.get_text(" ", strip=True))
@@ -469,6 +475,11 @@ def from_html(src):
                 t, a2 = dup_prefix(text)                # "Başlık Yazar Başlık"
                 if t:
                     title, author = t, a2
+
+        if g.get("sel_title"):                          # Karar: başlık/yazar kendi öğelerinde
+            title = g["sel_title"]
+        if g.get("sel_author"):
+            author = g["sel_author"]
 
         # title_regex: link metninden başlığı kalıpla ayıkla ((?P<t>...) grubu başlıktır).
         # Kalıba uymayan linkler atlanır.

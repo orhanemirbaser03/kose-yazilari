@@ -171,5 +171,14 @@
     "link_regex": "/kose-yazisi/([^/]+)/\\d+/?$",
     "via": "tablet",
     "author_from_meta": true
+  },
+  {
+    "name": "Karar",
+    "type": "html",
+    "url": "https://www.karar.com/yazarlar",
+    "link_regex": "^/yazarlar/([^/]+)/[^/]+-\\d+/?$",
+    "title_selector": ".title",
+    "author_selector": ".author-name",
+    "photo": true
   }
 ]
