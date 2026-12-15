@@ -110,6 +110,17 @@ def run_photo_pages(extra):
                 amap.setdefault(a["link"], k)
                 if a.get("photo"):
                     has.add(k)
+        if by_author:  # adı hiç okunamayan yazılar: ad ve fotoğrafı yazı sayfasından al
+            n = 0
+            for a in pool:
+                if a.get("author") or n >= 15 or extra.get(a["link"], {}).get("author"):
+                    continue
+                nm, ph = fetch.author_page_photo(a["link"], src.get("author_page_img", "img.photo"))
+                n += 1
+                time.sleep(1)
+                if nm:
+                    extra.setdefault(a["link"], {}).update({"author": nm, **({"photo": ph} if ph else {})})
+                    print("  ad +", src["name"], nm)
         cache, fetched = {}, 0
         for link in dict.fromkeys(links):
             if by_author:
