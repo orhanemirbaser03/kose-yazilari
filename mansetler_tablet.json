@@ -1,1 +1,33 @@
-{"updated": "", "items": []}
+{
+ "updated": "2026-12-16T01:07+03:00",
+ "items": [
+  {
+   "name": "Aydınlık Gazetesi",
+   "page": "https://www.gazeteoku.com/gazeteler/aydinlik-gazetesi-gazetesi-manseti",
+   "image": "https://i.gazeteoku.com/storage/files/images/2026/12/16/aydinlik-gazetesi-2026-12-16-eczb.jpg",
+   "date": "2026-12-16",
+   "src": "gazeteoku"
+  },
+  {
+   "name": "BirGün",
+   "page": "https://www.gazeteoku.com/gazeteler/birgun-gazetesi-manseti",
+   "image": "https://i.gazeteoku.com/storage/files/images/2026/12/16/birgun-2026-12-16-o2tt.jpg",
+   "date": "2026-12-16",
+   "src": "gazeteoku"
+  },
+  {
+   "name": "Karar",
+   "page": "https://www.gazeteoku.com/gazeteler/karar-gazetesi-manseti",
+   "image": "https://i.gazeteoku.com/storage/files/images/2026/12/16/karar-2026-12-16-b8vl.jpg",
+   "date": "2026-12-16",
+   "src": "gazeteoku"
+  },
+  {
+   "name": "Milli Gazete",
+   "page": "https://www.gazeteoku.com/gazeteler/milli-gazete-gazetesi-manseti",
+   "image": "https://i.gazeteoku.com/storage/files/images/2026/12/16/milli-gazete-2026-12-16-iyrf.jpg",
+   "date": "2026-12-16",
+   "src": "gazeteoku"
+  }
+ ]
+}
