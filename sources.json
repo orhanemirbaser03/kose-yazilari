@@ -104,7 +104,10 @@
     "author_from": "strings_pair",
     "name_directory": "https://t24.com.tr/yazar/t-24-yazari",
     "directory_regex": "^/yazarlar?/([^/]+)/?$",
-    "photo_from_directory": true
+    "photo_from_directory": true,
+    "author_page": "{link}",
+    "author_page_img": ".mobil-yazar-yazi-yazar-card img",
+    "author_page_slug_regex": "/yazarlar/([^/]+)/"
   },
   {
     "name": "Nefes",
