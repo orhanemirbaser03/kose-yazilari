@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T01:07+03:00",
+ "updated": "2026-12-16T01:17+03:00",
  "items": [
   {
    "name": "Aydınlık Gazetesi",
@@ -12,6 +12,13 @@
    "name": "BirGün",
    "page": "https://www.gazeteoku.com/gazeteler/birgun-gazetesi-manseti",
    "image": "https://i.gazeteoku.com/storage/files/images/2026/12/16/birgun-2026-12-16-o2tt.jpg",
+   "date": "2026-12-16",
+   "src": "gazeteoku"
+  },
+  {
+   "name": "Diriliş Postası",
+   "page": "https://www.gazeteoku.com/gazeteler/dirilis-postasi-gazetesi-manseti",
+   "image": "https://i.gazeteoku.com/storage/files/images/2026/12/16/dirilis-postasi-2026-12-16-fjll.jpg",
    "date": "2026-12-16",
    "src": "gazeteoku"
   },
