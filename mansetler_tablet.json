@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T01:23+03:00",
+ "updated": "2026-12-16T01:26+03:00",
  "items": [
   {
    "name": "Aydınlık Gazetesi",
@@ -54,6 +54,13 @@
    "name": "Yeni Asya",
    "page": "https://www.gazeteoku.com/gazeteler/yeni-asya-gazetesi-manseti",
    "image": "https://i.gazeteoku.com/storage/files/images/2026/12/16/yeni-asya-2026-12-16-nhxd.jpg",
+   "date": "2026-12-16",
+   "src": "gazeteoku"
+  },
+  {
+   "name": "Yeniçağ",
+   "page": "https://www.gazeteoku.com/gazeteler/yenicag-gazetesi-manseti",
+   "image": "https://i.gazeteoku.com/storage/files/images/2026/12/16/yenicag-2026-12-16-gmtx.jpg",
    "date": "2026-12-16",
    "src": "gazeteoku"
   }
