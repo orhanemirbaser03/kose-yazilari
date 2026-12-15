@@ -131,7 +131,10 @@
     "author_from_image": true,
     "authors_only": true,
     "photo": true,
-    "author_from_title": true
+    "author_from_title": true,
+    "author_page_img": ".author-card .author-image img",
+    "photo_via_tablet": true,
+    "photo_key_author": true
   },
   {
     "name": "Ensonhaber",

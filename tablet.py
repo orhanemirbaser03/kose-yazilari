@@ -88,18 +88,39 @@ def run_photo_pages(extra):
             print(f'{src["name"]}: HATA {e}')
             continue
         links = [i["link"] for i in items]
+        old = []
         try:
             old = json.load(open("articles.json", encoding="utf-8"))["articles"]
             links += [a["link"] for a in old if a.get("source") == src["name"]]
         except Exception:
             pass
         rx = src.get("author_page_slug_regex", r"/yazarlar/([^/]+)/")
+        by_author = src.get("photo_key_author")
+        amap, has = {}, set()
+        if by_author:  # linkte yazar adı yoksa (Aydınlık): yazar adına göre, sadece fotoğrafı eksik olanlara
+            pool = list(items)
+            try:
+                pool += [a for a in old if a.get("source") == src["name"]]
+            except Exception:
+                pass
+            for a in pool:
+                k = fetch.slugify(a.get("author", ""))
+                if not k:
+                    continue
+                amap.setdefault(a["link"], k)
+                if a.get("photo"):
+                    has.add(k)
         cache, fetched = {}, 0
         for link in dict.fromkeys(links):
-            m = re.search(rx, link)
-            if not m:
-                continue
-            slug = m.group(1)
+            if by_author:
+                slug = amap.get(link)
+                if not slug or (slug in has and slug not in cache):
+                    continue
+            else:
+                m = re.search(rx, link)
+                if not m:
+                    continue
+                slug = m.group(1)
             if slug not in cache:
                 if fetched >= 40:
                     continue
