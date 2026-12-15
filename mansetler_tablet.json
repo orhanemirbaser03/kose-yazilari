@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T01:17+03:00",
+ "updated": "2026-12-16T01:23+03:00",
  "items": [
   {
    "name": "Aydınlık Gazetesi",
@@ -23,6 +23,13 @@
    "src": "gazeteoku"
   },
   {
+   "name": "Dünya",
+   "page": "https://www.gazeteoku.com/gazeteler/dunya-gazetesi-manseti",
+   "image": "https://i.gazeteoku.com/storage/files/images/2026/12/16/dunya-2026-12-16-flmm.jpg",
+   "date": "2026-12-16",
+   "src": "gazeteoku"
+  },
+  {
    "name": "Karar",
    "page": "https://www.gazeteoku.com/gazeteler/karar-gazetesi-manseti",
    "image": "https://i.gazeteoku.com/storage/files/images/2026/12/16/karar-2026-12-16-b8vl.jpg",
@@ -30,9 +37,23 @@
    "src": "gazeteoku"
   },
   {
+   "name": "Milat",
+   "page": "https://www.gazeteoku.com/gazeteler/milat-gazetesi-manseti",
+   "image": "https://i.gazeteoku.com/storage/files/images/2026/12/16/milat-2026-12-16-vu5v.jpg",
+   "date": "2026-12-16",
+   "src": "gazeteoku"
+  },
+  {
    "name": "Milli Gazete",
    "page": "https://www.gazeteoku.com/gazeteler/milli-gazete-gazetesi-manseti",
    "image": "https://i.gazeteoku.com/storage/files/images/2026/12/16/milli-gazete-2026-12-16-iyrf.jpg",
+   "date": "2026-12-16",
+   "src": "gazeteoku"
+  },
+  {
+   "name": "Yeni Asya",
+   "page": "https://www.gazeteoku.com/gazeteler/yeni-asya-gazetesi-manseti",
+   "image": "https://i.gazeteoku.com/storage/files/images/2026/12/16/yeni-asya-2026-12-16-nhxd.jpg",
    "date": "2026-12-16",
    "src": "gazeteoku"
   }
