@@ -22,7 +22,9 @@ def date_of(url):
     return f"{m.group(1)}-{m.group(2)}-{m.group(3)}" if m else ""
 
 
-def from_gazeteoku():
+def from_gazeteoku(old=None):
+    old = old or {}
+    today = datetime.now(TR).strftime("%Y-%m-%d")
     out = []
     soup = BeautifulSoup(get(LIST).content, "html.parser")
     seen = {}
@@ -34,8 +36,12 @@ def from_gazeteoku():
             seen[m.group(1)] = (name.title() if name.isupper() else name, urljoin(LIST, a["href"]))
     print(f"gazeteoku: {len(seen)} gazete bulundu")
     for slug, (name, page) in seen.items():
+        o = old.get(name)
+        if o and o.get("date") == today and o.get("src") == "gazeteoku":
+            out.append(o)          # bugünün kapağı zaten var, siteyi yorma
+            continue
         img, err = "", ""
-        for k in range(3):
+        for k in range(4):
             try:
                 ps = BeautifulSoup(get(page).content, "html.parser")
                 og = ps.find("meta", property="og:image")
@@ -44,12 +50,12 @@ def from_gazeteoku():
                 break
             except Exception as e:
                 err = str(e)[:120]
-                time.sleep(2)
+                time.sleep(20 if "429" in err else 3)
         if img:
             out.append({"name": name, "page": page, "image": img, "date": date_of(img), "src": "gazeteoku"})
         else:
             print(f"  {slug}: okunamadı -> {err}")
-        time.sleep(1)
+        time.sleep(4)
     return out
 
 
@@ -84,7 +90,7 @@ def main(tablet=False):
         old = {}
     new = []
     try:
-        new += from_gazeteoku()
+        new += from_gazeteoku(old)
     except Exception as e:
         print("gazeteoku okunamadı:", e)
     if not tablet:
