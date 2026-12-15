@@ -1,6 +1,22 @@
 {
- "updated": "2026-12-15T04:32:21+00:00",
+ "updated": "2026-12-15T07:45:39+00:00",
  "articles": [
+  {
+   "title": "Miami, F35, siyasi irade",
+   "link": "https://m.star.com.tr/yazar/miami-f35-siyasi-irade-yazi-2059979/",
+   "author": "Fadime ÖZKAN",
+   "date": "2026-12-15T07:45:39+00:00",
+   "photo": "https://www.star.com.tr/_imgs/yazarlar2/37.png?v=1907.99",
+   "source": "Star"
+  },
+  {
+   "title": "Yapay zekayla Kâbe'ye büyük saygısızlık",
+   "link": "https://www.ensonhaber.com/yazarlar/sevda-turkusev/yapay-zekayla-kabeye-buyuk-saygisizlik",
+   "author": "Sevda Türküsev",
+   "date": "2026-12-15T07:45:39+00:00",
+   "photo": "https://s2.ensonhaber.com/assets/img/authors/43.png",
+   "source": "Ensonhaber"
+  },
   {
    "title": "Teşekkür",
    "link": "https://www.birgun.net/makale/tesekkur-752046",
@@ -110,6 +126,30 @@
    "photo": "https://img.nefes.com.tr/rcman/Cw122h122q95gc/storage/files/images/2024/12/05/aytunc-erkin-9buj.png",
    "source": "Nefes",
    "derived": true
+  },
+  {
+   "title": "Dert değil ‘iyi ki’ varlar",
+   "link": "https://www.hurriyet.com.tr/yazarlar/orkun-un/dert-degil-iyi-ki-varlar-43414446",
+   "author": "Orkun Ün",
+   "date": "2026-12-15T04:47:00+00:00",
+   "photo": "https://image.hurimg.com/i/hurriyet/90/140x140/63328fae4e3fe019b4db225d.jpg",
+   "source": "Hürriyet"
+  },
+  {
+   "title": "Maymun Punch’tan öğrendiklerimiz",
+   "link": "https://www.hurriyet.com.tr/yazarlar/savas-ozbey/maymun-punchtan-ogrendiklerimiz-43414444",
+   "author": "Savaş ÖZBEY",
+   "date": "2026-12-15T04:41:00+00:00",
+   "photo": "https://image.hurimg.com/i/hurriyet/90/140x140/5a86c78418c7731c281986fd.jpg",
+   "source": "Hürriyet"
+  },
+  {
+   "title": "Sinema konserleşti",
+   "link": "https://www.hurriyet.com.tr/yazarlar/omur-gedik/sinema-konserlesti-43414439",
+   "author": "Ömür GEDİK",
+   "date": "2026-12-15T04:33:18+00:00",
+   "photo": "https://image.hurimg.com/i/hurriyet/90/140x140/55ea09f4f018fbaf44942219.jpg",
+   "source": "Hürriyet"
   },
   {
    "title": "Bilinen dünyanın sonu...",
@@ -5493,14 +5533,6 @@
    "author": "Esin Davutoğlu Şenol",
    "date": "2026-11-29T05:00:00+03:00",
    "photo": "https://static.birgun.net/resim/profile/2025/05/19/esin-davutoglu-senol.jpg",
-   "source": "BirGün"
-  },
-  {
-   "title": "‘‘Ayağa kalkın’’ vurgusu",
-   "link": "https://www.birgun.net/makale/ayaga-kalkin-vurgusu-746507",
-   "author": "Nurcan Bilge Gökdemir",
-   "date": "2026-11-15T05:00:00+03:00",
-   "photo": "https://static.birgun.net/resim/profile/2023/08/18/nurcan-gokdemir.jpg",
    "source": "BirGün"
   }
  ]
