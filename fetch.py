@@ -689,31 +689,43 @@ def main():
             a.pop("derived", None)
         if e.get("photo"):
             a["photo"] = e["photo"]
-    # author_list_page: yazar listesi sayfasından doğru portreler (yazar yolu -> resim)
+    # author_list_page: yazar listesi sayfalarından doğru portreler (yazar yolu / ad -> resim)
     for src in sources:
-        lp = src.get("author_list_page")
-        if not lp:
+        lps = src.get("author_list_page")
+        if not lps:
             continue
-        try:
-            soup = BeautifulSoup(get(lp).content, "html.parser")
-        except Exception as e:
-            print(f'  {src["name"]}: yazar listesi okunamadı: {e}')
-            continue
-        pmap = {}
-        for a in soup.select("a[href$='/arsiv/getall']"):
-            im = a.find("img")
-            m = re.search(r"/yazarlar/(.+?)/arsiv/getall", a.get("href", ""))
-            if im and m and img_url(im, lp):
-                pmap[m.group(1)] = img_url(im, lp)
+        if isinstance(lps, str):
+            lps = [lps]
+        pmap, nmap, info = {}, {}, []
+        for lp in lps:
+            try:
+                resp = get(lp)
+                soup = BeautifulSoup(resp.content, "html.parser")
+            except Exception as e:
+                info.append(f"{lp}: okunamadı ({e})")
+                continue
+            k0 = len(pmap)
+            for a in soup.select("a[href$='/arsiv/getall']"):
+                im = a.find("img")
+                m = re.search(r"/yazarlar/(.+?)/arsiv/getall", a.get("href", ""))
+                u = img_url(im, lp) if im else ""
+                if m and u:
+                    pmap.setdefault(m.group(1), u)
+                    pmap.setdefault(m.group(1).split("/")[-1], u)
+                    if im.get("alt") and im["alt"].isupper():
+                        nmap.setdefault(slugify(im["alt"]), u)
+            info.append(f"{lp}: {len(pmap) - k0} yeni portre, sayfa {len(resp.content)} bayt")
         n = 0
         for a in by_link.values():
             if a.get("source") != src["name"]:
                 continue
             mk = re.search(src.get("author_list_key", r"/yazarlar/(.+?)/\d{4}/\d{2}/\d{2}/"), a["link"])
-            if mk and mk.group(1) in pmap:
-                a["photo"] = pmap[mk.group(1)]
+            key = mk.group(1) if mk else ""
+            u = pmap.get(key) or pmap.get(key.split("/")[-1]) or nmap.get(slugify(a.get("author", "")))
+            if u:
+                a["photo"] = u
                 n += 1
-        print(f'  {src["name"]}: yazar listesinden {len(pmap)} portre, {n} yazıya uygulandı')
+        print(f'  {src["name"]}: yazar listesi -> {len(pmap)} portre anahtarı, {n} yazıya uygulandı | ' + " ; ".join(info))
     # photo_unique: aynı fotoğraf birden fazla yazarda çıkıyorsa genel/yanlış resimdir, kaldır
     for sname in {s["name"] for s in sources if s.get("photo_unique")}:
         users = {}

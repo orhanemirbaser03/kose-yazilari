@@ -31,7 +31,11 @@
     "link_regex": "/yazarlar/(?:[^/]+/)?([^/]+)/\\d{4}/\\d{2}/\\d{2}/[^/]+/?$",
     "author_from": "bold_title",
     "photo_unique": true,
-    "author_list_page": "https://www.sabah.com.tr/yazarlar/arsiv"
+    "author_list_page": [
+      "https://www.sabah.com.tr/yazarlar/arsiv",
+      "https://www.sabah.com.tr/yazarlar",
+      "https://m.sabah.com.tr/yazarlar/arsiv"
+    ]
   },
   {
     "name": "Milliyet",
