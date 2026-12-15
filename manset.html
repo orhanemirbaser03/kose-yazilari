@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<title>Manşetler</title>
+<style>
+:root{--bg:#faf8f4;--fg:#1d1b18;--mut:#7a746b;--line:#e4dfd5;--acc:#b3261e;--chip:#ece6da}
+@media (prefers-color-scheme:dark){:root{--bg:#161513;--fg:#ece8e1;--mut:#9a948a;--line:#2d2a26;--acc:#ff8a80;--chip:#2a2723}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--fg);font:16px/1.4 Georgia,serif}
+main{max-width:1100px;margin:0 auto;padding:16px}
+h1{font-size:1.4rem;margin:8px 0}
+.tabs{display:flex;gap:16px;margin-bottom:12px;border-bottom:1px solid var(--line);font:15px system-ui,sans-serif}
+.tabs a{padding:8px 2px;color:var(--mut);text-decoration:none;border-bottom:2px solid transparent;margin-bottom:-1px}
+.tabs a.on{color:var(--fg);border-bottom-color:var(--acc);font-weight:600}
+#grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:12px}
+.card{background:var(--chip);border-radius:8px;overflow:hidden;cursor:pointer;display:flex;flex-direction:column}
+.card .im{aspect-ratio:3/4;background:var(--line);display:flex;align-items:center;justify-content:center;color:var(--mut);font:13px system-ui,sans-serif;text-align:center;padding:6px}
+.card img{width:100%;height:100%;object-fit:cover;object-position:top;display:block}
+.card .t{padding:6px 8px;font:13px system-ui,sans-serif}
+.card .t b{display:block}.card .t span{color:var(--mut);font-size:12px}
+#big{position:fixed;inset:0;background:rgba(0,0,0,.88);display:none;overflow:auto;z-index:9;padding:12px;text-align:center}
+#big img{max-width:100%;height:auto}
+#big a{display:inline-block;margin:8px;color:#fff;font:15px system-ui,sans-serif}
+#upd{color:var(--mut);font:12px system-ui,sans-serif}
+</style>
+</head>
+<body>
+<main>
+<h1>Köşe Yazılarım</h1>
+<nav class="tabs">
+  <a href="index.html">Tüm yazılar</a>
+  <a href="index.html#takip">★ Takip ettiklerim</a>
+  <a class="on" href="manset.html">📰 Manşetler</a>
+</nav>
+<div id="grid"></div>
+<p id="upd"></p>
+</main>
+<div id="big"><a id="close" href="#">✕ Kapat</a><a id="orig" target="_blank" rel="noopener noreferrer" href="#">Gazete sayfasında aç ↗</a><br><img id="bigimg" referrerpolicy="no-referrer" alt=""></div>
+<script>
+const $ = id => document.getElementById(id);
+const esc = s => String(s||"").replace(/[&<>"]/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+function fmt(d){ if(!d) return ""; const [y,m,dd]=d.split("-"); return dd+"."+m+"."+y; }
+fetch("mansetler.json?"+Date.now()).then(r=>r.json()).then(d=>{
+  const items = d.items||[];
+  $("grid").innerHTML = items.map((i,k)=>
+    '<div class="card" data-k="'+k+'"><div class="im"><img loading="lazy" referrerpolicy="no-referrer" src="'+esc(i.image)+'" alt="'+esc(i.name)+'" onerror="this.parentNode.textContent=\'Görsel açılmadı\'"></div>'
+    +'<div class="t"><b>'+esc(i.name)+'</b><span>'+esc(fmt(i.date))+'</span></div></div>').join("");
+  $("grid").onclick = e => { const c = e.target.closest(".card"); if(!c) return;
+    const i = items[c.dataset.k]; $("bigimg").src = i.image; $("orig").href = i.page; $("big").style.display="block"; };
+  $("upd").textContent = items.length ? "Son güncelleme: "+(d.updated||"").replace("T"," ").slice(0,16) : "Henüz manşet yok.";
+}).catch(()=>{ $("upd").textContent = "Manşetler okunamadı."; });
+$("close").onclick = e => { e.preventDefault(); $("big").style.display="none"; };
+</script>
+</body>
+</html>

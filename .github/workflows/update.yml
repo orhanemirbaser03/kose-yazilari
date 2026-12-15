@@ -15,9 +15,11 @@ jobs:
           python-version: "3.12"
       - run: pip install requests beautifulsoup4
       - run: python fetch.py
+      - run: python mansetler.py
+        continue-on-error: true
       - name: Değişiklik varsa kaydet
         run: |
           git config user.name "bot"
           git config user.email "bot@users.noreply.github.com"
-          git add articles.json
+          git add articles.json mansetler.json
           git diff --staged --quiet || (git commit -m "güncelle" && git push)
