@@ -1,6 +1,6 @@
 """Gazete manşet görselleri: yalnızca BAĞLANTILARI toplar (görsel kopyalanmaz), mansetler.json yazar.
 Kaynaklar: gazeteoku.com (her gazetenin sayfasındaki og:image) ve elle tanımlı tarihli adresler."""
-import json, re, sys
+import json, re, sys, time
 from datetime import datetime, timedelta, timezone
 from urllib.parse import urljoin
 import requests
@@ -34,16 +34,22 @@ def from_gazeteoku():
             seen[m.group(1)] = (name.title() if name.isupper() else name, urljoin(LIST, a["href"]))
     print(f"gazeteoku: {len(seen)} gazete bulundu")
     for slug, (name, page) in seen.items():
-        try:
-            ps = BeautifulSoup(get(page).content, "html.parser")
-            og = ps.find("meta", property="og:image")
-            img = og["content"] if og and og.get("content") else ""
-            if not img:
-                print("  görsel yok:", slug)
-                continue
+        img, err = "", ""
+        for k in range(3):
+            try:
+                ps = BeautifulSoup(get(page).content, "html.parser")
+                og = ps.find("meta", property="og:image")
+                img = og["content"] if og and og.get("content") else ""
+                err = "" if img else "sayfada görsel adresi yok"
+                break
+            except Exception as e:
+                err = str(e)[:120]
+                time.sleep(2)
+        if img:
             out.append({"name": name, "page": page, "image": img, "date": date_of(img), "src": "gazeteoku"})
-        except Exception as e:
-            print(f"  {slug}: okunamadı ({e})")
+        else:
+            print(f"  {slug}: okunamadı -> {err}")
+        time.sleep(1)
     return out
 
 
