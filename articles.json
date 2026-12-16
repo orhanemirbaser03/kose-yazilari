@@ -1,6 +1,142 @@
 {
- "updated": "2026-12-16T01:01:23+00:00",
+ "updated": "2026-12-16T03:37:51+00:00",
  "articles": [
+  {
+   "title": "Munzur Cem’i anarken...",
+   "link": "https://www.birgun.net/makale/munzur-cemi-anarken-752275",
+   "author": "Şükrü Aslan",
+   "date": "2026-12-16T05:00:00+03:00",
+   "photo": "https://static.birgun.net/resim/yazar-profil/2020/06/24/sukru-aslan-907-4.jpg",
+   "source": "BirGün"
+  },
+  {
+   "title": "Zam Ocak'ta geliyor, vergi yıl içinde geri alıyor",
+   "link": "https://www.birgun.net/makale/zam-ocak-ta-geliyor-vergi-yil-icinde-geri-aliyor-752269",
+   "author": "Hüseyin İrfan Fırat",
+   "date": "2026-12-16T05:00:00+03:00",
+   "photo": "https://static.birgun.net/resim/profile/2024/10/21/huseyin-irfan-firat.jpg",
+   "source": "BirGün"
+  },
+  {
+   "title": "Erdoğan kimi ikna edecek?",
+   "link": "https://www.birgun.net/makale/erdogan-kimi-ikna-edecek-752224",
+   "author": "Berkant Gültekin",
+   "date": "2026-12-16T05:00:00+03:00",
+   "photo": "https://static.birgun.net/resim/yazar-profil/2022/11/11/berkant-gultekin-979-4.jpg",
+   "source": "BirGün"
+  },
+  {
+   "title": "Hukuksuzluğun faturası fabrikalara çıkıyor",
+   "link": "https://www.birgun.net/makale/hukuksuzlugun-faturasi-fabrikalara-cikiyor-752271",
+   "author": "Güldem Atabay",
+   "date": "2026-12-16T05:00:00+03:00",
+   "photo": "https://static.birgun.net/resim/profile/2025/05/27/guldem-atabay.jpg",
+   "source": "BirGün"
+  },
+  {
+   "title": "Bininci yol",
+   "link": "https://www.birgun.net/makale/bininci-yol-752277",
+   "author": "Bülent Usta",
+   "date": "2026-12-16T05:00:00+03:00",
+   "photo": "https://static.birgun.net/resim/yazar-profil/2019/08/04/bulent-usta-327-4.jpg",
+   "source": "BirGün"
+  },
+  {
+   "title": "Başka Türlü | FON. FİL. FON.",
+   "link": "https://www.birgun.net/makale/baska-turlu-fon-fil-fon-752266",
+   "author": "Yankı Yazgan",
+   "date": "2026-12-16T05:00:00+03:00",
+   "photo": "https://static.birgun.net/resim/yazar-profil/2019/08/04/yanki-yazgan-443-4.jpg",
+   "source": "BirGün"
+  },
+  {
+   "title": "Makineler okur, insanlar seyrederken",
+   "link": "https://www.birgun.net/makale/makineler-okur-insanlar-seyrederken-752279",
+   "author": "Can Ertuna",
+   "date": "2026-12-16T05:00:00+03:00",
+   "photo": "https://static.birgun.net/resim/profile/2025/10/28/can-ertuna.jpg",
+   "source": "BirGün"
+  },
+  {
+   "title": "İfade özgürlüğü bilimsel özgürlüğe karşı",
+   "link": "https://www.birgun.net/makale/ifade-ozgurlugu-bilimsel-ozgurluge-karsi-752276",
+   "author": "Ümit Kartoğlu",
+   "date": "2026-12-16T05:00:00+03:00",
+   "photo": "https://static.birgun.net/resim/profile/2025/10/30/umit-kartoglu.jpg",
+   "source": "BirGün"
+  },
+  {
+   "title": "Salça ve Baharat da Lüks Oldu! Aynı Çarşı, Aynı Tezgâh… Bir Yılda %75’e Varan Zam",
+   "link": "https://www.nefes.com.tr/yazarlar/damla-turgutlu-soybas/salca-ve-baharat-da-luks-oldu-ayni-carsi-ayni-tezgah-bir-yilda-75e-varan-zam-171364",
+   "author": "Damla Turgutlu Soybaş",
+   "date": "2026-12-16T05:00:00+03:00",
+   "photo": "https://img.nefes.com.tr/rcman/Cw150h84q95gc/storage/files/images/2026/11/18/damla-turgutlu-soybas-ihni.jpg",
+   "source": "Nefes",
+   "derived": true
+  },
+  {
+   "title": "Bu kuyuya taşı kim attı, çıkarmak için kaç kişi lâzım?..",
+   "link": "https://www.nefes.com.tr/yazarlar/memduh-bayraktaroglu/bu-kuyuya-tasi-kim-atti-cikarmak-icin-kac-kisi-lazim-171366",
+   "author": "Memduh Bayraktaroğlu",
+   "date": "2026-12-16T05:00:00+03:00",
+   "photo": "https://img.nefes.com.tr/rcman/Cw150h84q95gc/storage/files/images/2026/11/18/memduh-bayraktaroglu-a5bz.jpg",
+   "source": "Nefes",
+   "derived": true
+  },
+  {
+   "title": "Dönüşte bunları sorsanıza",
+   "link": "https://www.nefes.com.tr/yazarlar/can-atakli/donuste-bunlari-sorsaniza-171367",
+   "author": "Can Ataklı",
+   "date": "2026-12-16T05:00:00+03:00",
+   "photo": "https://img.nefes.com.tr/rcman/Cw150h84q95gc/storage/files/images/2026/11/18/can-atakli-kz2v.jpg",
+   "source": "Nefes",
+   "derived": true
+  },
+  {
+   "title": "Masadaki asıl mesele",
+   "link": "https://www.nefes.com.tr/yazarlar/soner-yalcin/masadaki-asil-mesele-171368",
+   "author": "Soner Yalçın",
+   "date": "2026-12-16T05:00:00+03:00",
+   "photo": "https://img.nefes.com.tr/rcman/Cw150h84q95gc/storage/files/images/2026/11/18/soner-yalcin-i3eg.jpg",
+   "source": "Nefes",
+   "derived": true
+  },
+  {
+   "title": "“O buğday depoya girmemiş olabilir!”",
+   "link": "https://www.nefes.com.tr/yazarlar/deniz-zeyrek/o-bugday-depoya-girmemis-olabilir-171370",
+   "author": "Deniz Zeyrek",
+   "date": "2026-12-16T05:00:00+03:00",
+   "photo": "https://img.nefes.com.tr/rcman/Cw150h84q95gc/storage/files/images/2026/11/18/deniz-zeyrek-oyfs.jpg",
+   "source": "Nefes",
+   "derived": true
+  },
+  {
+   "title": "Altın ve evdeki bulgur!",
+   "link": "https://www.nefes.com.tr/yazarlar/mahmut-aydogmus/altin-ve-evdeki-bulgur-171371",
+   "author": "Mahmut Aydoğmuş",
+   "date": "2026-12-16T05:00:00+03:00",
+   "photo": "https://img.nefes.com.tr/rcman/Cw150h84q95gc/storage/files/images/2026/11/18/mahmut-aydogmus-61rz.jpg",
+   "source": "Nefes",
+   "derived": true
+  },
+  {
+   "title": "Elektronik oylama tartışması… Seçim güvenliğinin tam zamanı",
+   "link": "https://www.nefes.com.tr/yazarlar/nuray-babacan/elektronik-oylama-tartismasi-secim-guvenliginin-tam-zamani-171373",
+   "author": "Nuray Babacan",
+   "date": "2026-12-16T05:00:00+03:00",
+   "photo": "https://img.nefes.com.tr/rcman/Cw150h84q95gc/storage/files/images/2026/11/18/nuray-babacan-kvda.jpg",
+   "source": "Nefes",
+   "derived": true
+  },
+  {
+   "title": "Fener kazandı Aslan sevindi",
+   "link": "https://www.nefes.com.tr/yazarlar/argun-darici/fener-kazandi-aslan-sevindi-171375",
+   "author": "Argun Darıcı",
+   "date": "2026-12-16T05:00:00+03:00",
+   "photo": "https://img.nefes.com.tr/rcman/Cw150h84q95gc/storage/files/images/2026/11/18/argun-darici-ifdd.jpg",
+   "source": "Nefes",
+   "derived": true
+  },
   {
    "title": "Kâğıthane’de Sadabad Camii",
    "link": "https://www.yenisafak.com/yazarlar/mustafa-kutlu/kagithanede-sadabad-camii-4883212",
@@ -64,6 +200,62 @@
    "date": "2026-12-16T04:00:00+03:00",
    "photo": "https://img.piri.net/piri/ys/img/2026/12/04/59ae92bf-1t8hhu7npfon0t9jtmugnq.webp",
    "source": "Yeni Şafak"
+  },
+  {
+   "title": "Düzen",
+   "link": "https://www.cumhuriyet.com.tr/yazarlar/erman-kunter/duzen-2565267",
+   "author": "Erman Kunter",
+   "date": "2026-12-16T03:37:51+00:00",
+   "photo": "https://media.cumhuriyet.com.tr/Authors/yazarlar/foto/yazar457.png",
+   "source": "Cumhuriyet"
+  },
+  {
+   "title": "G20 Miami toplantısı",
+   "link": "https://www.cumhuriyet.com.tr/yazarlar/ahmet-suha-umar/g20-miami-toplantisi-2565263",
+   "author": "Ahmet Süha Umar",
+   "date": "2026-12-16T03:37:51+00:00",
+   "photo": "https://media.cumhuriyet.com.tr/Authors/yazarlar/foto/yazar479.png",
+   "source": "Cumhuriyet"
+  },
+  {
+   "title": "Siyasette zorunlu göç mevsimi",
+   "link": "https://www.cumhuriyet.com.tr/yazarlar/deniz-tansi/siyasette-zorunlu-goc-mevsimi-2565260",
+   "author": "Deniz Tansi",
+   "date": "2026-12-16T03:37:51+00:00",
+   "photo": "https://media.cumhuriyet.com.tr/Authors/1ffb1970-89d9-4334-a628-f765d1016b03.png",
+   "source": "Cumhuriyet"
+  },
+  {
+   "title": "Her 4 emekliden 1’i çalışıyor",
+   "link": "https://www.hurriyet.com.tr/yazarlar/noyan-dogan/her-4-emekliden-1i-calisiyor-43415630",
+   "author": "Noyan Doğan",
+   "date": "2026-12-16T03:09:45+00:00",
+   "photo": "https://image.hurimg.com/i/hurriyet/90/140x140/55ea09f5f018fbaf44942340.jpg",
+   "source": "Hürriyet"
+  },
+  {
+   "title": "G20’nin arka sırasında kalanlar",
+   "link": "https://www.hurriyet.com.tr/yazarlar/gokce-aytulu/g20nin-arka-sirasinda-kalanlar-43415624",
+   "author": "Gökçe Aytulu",
+   "date": "2026-12-16T03:08:46+00:00",
+   "photo": "https://image.hurimg.com/i/hurriyet/90/140x140/685255091f20a2984e66017c.jpg",
+   "source": "Hürriyet"
+  },
+  {
+   "title": "FETÖ’cü hâkimlerin sizi yargılamasını ister misiniz",
+   "link": "https://www.hurriyet.com.tr/yazarlar/nedim-sener/fetocu-hakimlerin-sizi-yargilamasini-ister-misiniz-43415631",
+   "author": "Nedim ŞENER",
+   "date": "2026-12-16T03:07:32+00:00",
+   "photo": "https://image.hurimg.com/i/hurriyet/90/140x140/5dfe6f2a2269a2205c12e3b5.jpg",
+   "source": "Hürriyet"
+  },
+  {
+   "title": "S-400 düğümü nasıl çözüldü Erdoğan Trump’ı nasıl ikna etti",
+   "link": "https://www.hurriyet.com.tr/yazarlar/abdulkadir-selvi/s-400-dugumu-nasil-cozuldu-erdogan-trumpi-nasil-ikna-etti-43415626",
+   "author": "Abdulkadir SELVÄ°",
+   "date": "2026-12-16T03:06:16+00:00",
+   "photo": "https://image.hurimg.com/i/hurriyet/90/140x140/5701682267b0a90bdc503454.jpg",
+   "source": "Hürriyet"
   },
   {
    "title": "Vahdettin, Colani ve TBMM",
