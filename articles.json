@@ -1,6 +1,134 @@
 {
- "updated": "2026-12-15T22:09:18+00:00",
+ "updated": "2026-12-16T01:01:23+00:00",
  "articles": [
+  {
+   "title": "Kâğıthane’de Sadabad Camii",
+   "link": "https://www.yenisafak.com/yazarlar/mustafa-kutlu/kagithanede-sadabad-camii-4883212",
+   "author": "Mustafa Kutlu",
+   "date": "2026-12-16T04:00:00+03:00",
+   "photo": "https://img.piri.net/resim/imagecrop/2017/06/14/01/37/554x554resized_fb058-8a1ac299mustafakutlu.png",
+   "source": "Yeni Şafak"
+  },
+  {
+   "title": "Çekilişle, indirimle cinsiyet cinayeti: Bu suçun adı yok!",
+   "link": "https://www.yenisafak.com/yazarlar/ersin-celik/cekilisle-indirimle-cinsiyet-cinayeti-bu-sucun-adi-yok-4883218",
+   "author": "Ersin Çelik",
+   "date": "2026-12-16T04:00:00+03:00",
+   "photo": "https://img.piri.net/piri/upload/3/2026/1/23/f8a61d13-h9r5b334qw53u3w84brjqh.webp",
+   "source": "Yeni Şafak"
+  },
+  {
+   "title": "Kahire rotaları",
+   "link": "https://www.yenisafak.com/yazarlar/taha-kilinc/kahire-rotalari-4883264",
+   "author": "Taha Kılınç",
+   "date": "2026-12-16T04:00:00+03:00",
+   "photo": "https://img.piri.net/resim/imagecrop/2017/06/14/02/26/554x554resized_75d1b-234e5aedddd.png",
+   "source": "Yeni Şafak"
+  },
+  {
+   "title": "Ateşkes, şimdi İsrail’in elinde savaştan daha güçlü bir silah",
+   "link": "https://www.yenisafak.com/yazarlar/yasin-aktay/ateskes-simdi-israilin-elinde-savastan-daha-guclu-bir-silah-4883263",
+   "author": "Yasin Aktay",
+   "date": "2026-12-16T04:00:00+03:00",
+   "photo": "https://img.piri.net/resim/imagecrop/2015/06/08/resized_a3775-85d5yasinaktay2.png",
+   "source": "Yeni Şafak"
+  },
+  {
+   "title": "Vardiyayı ilk keşfeden Ford",
+   "link": "https://www.yenisafak.com/yazarlar/yasar-sungu/vardiyayi-ilk-kesfeden-ford-4883221",
+   "author": "Yaşar Süngü",
+   "date": "2026-12-16T04:00:00+03:00",
+   "photo": "https://img.piri.net/resim/imagecrop/2015/11/25/resized_306f3-d6d4b525yasarsungu2.png",
+   "source": "Yeni Şafak"
+  },
+  {
+   "title": "G20 otopsisi: ‘Aile fotoğrafında’ sadece ön sıraya bakılmaz…",
+   "link": "https://www.yenisafak.com/yazarlar/nedret-ersanel/g20-otopsisi-aile-fotografinda-sadece-on-siraya-bakilmaz-4883249",
+   "author": "Nedret Ersanel",
+   "date": "2026-12-16T04:00:00+03:00",
+   "photo": "https://img.piri.net/resim/imagecrop/2015/06/07/resized_08e0c-12b7nedretersanel2.png",
+   "source": "Yeni Şafak"
+  },
+  {
+   "title": "Küresel krizlere çare olarak ‘bölgesel sahiplenme’ kavramı",
+   "link": "https://www.yenisafak.com/yazarlar/kadir-ustun/kuresel-krizlere-care-olarak-bolgesel-sahiplenme-kavrami-4883234",
+   "author": "Kadir Üstün",
+   "date": "2026-12-16T04:00:00+03:00",
+   "photo": "https://img.piri.net/piri/upload/3/2023/1/17/9d98e76e-dox2inqa1glom9g7fm326k.png",
+   "source": "Yeni Şafak"
+  },
+  {
+   "title": "Dondurma satışları yasaklansın!",
+   "link": "https://www.yenisafak.com/yazarlar/ozgur-bayram-soylu/dondurma-satislari-yasaklansin-4883232",
+   "author": "Özgür Bayram Soylu",
+   "date": "2026-12-16T04:00:00+03:00",
+   "photo": "https://img.piri.net/piri/ys/img/2026/12/04/59ae92bf-1t8hhu7npfon0t9jtmugnq.webp",
+   "source": "Yeni Şafak"
+  },
+  {
+   "title": "Vahdettin, Colani ve TBMM",
+   "link": "https://www.cumhuriyet.com.tr/yazarlar/zulal-kalkandelen/vahdettin-colani-ve-tbmm-2565262",
+   "author": "Zülal Kalkandelen",
+   "date": "2026-12-16T01:01:23+00:00",
+   "photo": "https://media.cumhuriyet.com.tr/Authors/yazarlar/foto/yazar381.png",
+   "source": "Cumhuriyet"
+  },
+  {
+   "title": "Meğer neler dönüyormuş!",
+   "link": "https://www.cumhuriyet.com.tr/yazarlar/baris-pehlivan/meger-neler-donuyormus-2565261",
+   "author": "Barış Pehlivan",
+   "date": "2026-12-16T01:01:23+00:00",
+   "photo": "https://media.cumhuriyet.com.tr/Authors/yazarlar/foto/yazar434.png",
+   "source": "Cumhuriyet"
+  },
+  {
+   "title": "Savunma bütçesi ve Türkiye!",
+   "link": "https://www.cumhuriyet.com.tr/yazarlar/arif-kizilyalin/savunma-butcesi-ve-turkiye-2565264",
+   "author": "Arif Kızılyalın",
+   "date": "2026-12-16T01:01:23+00:00",
+   "photo": "https://media.cumhuriyet.com.tr/Authors/yazarlar/foto/yazar11.png",
+   "source": "Cumhuriyet"
+  },
+  {
+   "title": "Ülkede ikili yapı",
+   "link": "https://www.cumhuriyet.com.tr/yazarlar/oztin-akguc/ulkede-ikili-yapi-2565265",
+   "author": "Öztin Akgüç",
+   "date": "2026-12-16T01:01:23+00:00",
+   "photo": "https://media.cumhuriyet.com.tr/Authors/yazarlar/foto/yazar75.png",
+   "source": "Cumhuriyet"
+  },
+  {
+   "title": "İlyun Bürkev, Gürer Aykal ve BİFO",
+   "link": "https://www.cumhuriyet.com.tr/yazarlar/evin-ilyasoglu/ilyun-burkev-gurer-aykal-ve-bifo-2565266",
+   "author": "Evin İlyasoğlu",
+   "date": "2026-12-16T01:01:23+00:00",
+   "photo": "https://media.cumhuriyet.com.tr/Authors/yazarlar/foto/yazar30.png",
+   "source": "Cumhuriyet"
+  },
+  {
+   "title": "Mesleki özerklik, tıp etiği ve toplum sağlığı - Pınar Saip",
+   "link": "https://www.cumhuriyet.com.tr/yazarlar/olaylar-ve-gorusler/mesleki-ozerklik-tip-etigi-ve-toplum-sagligi-pinar-saip-2565256",
+   "author": "Olaylar Ve Görüşler",
+   "date": "2026-12-16T01:01:23+00:00",
+   "photo": "https://media.cumhuriyet.com.tr/Authors/yazarlar/foto/yazar160.png",
+   "source": "Cumhuriyet"
+  },
+  {
+   "title": "Postmodernizmin siyasal mirası: Parçalanma - Haydar Aksoy",
+   "link": "https://www.cumhuriyet.com.tr/yazarlar/olaylar-ve-gorusler/postmodernizmin-siyasal-mirasi-parcalanma-haydar-aksoy-2565258",
+   "author": "Olaylar Ve Görüşler",
+   "date": "2026-12-16T01:01:23+00:00",
+   "photo": "https://media.cumhuriyet.com.tr/Authors/yazarlar/foto/yazar160.png",
+   "source": "Cumhuriyet"
+  },
+  {
+   "title": "Atı alan!",
+   "link": "https://www.cumhuriyet.com.tr/yazarlar/hayri-guner/ati-alan-2565269",
+   "author": "Hayri Güner",
+   "date": "2026-12-16T01:01:23+00:00",
+   "photo": "https://media.cumhuriyet.com.tr/Authors/yazarlar/foto/yazar35.png",
+   "source": "Cumhuriyet"
+  },
   {
    "title": "S-400, F-35 pazarlığı… Bu işte bir bit yeniği var",
    "link": "https://www.aydinlik.com.tr/koseyazisi/s-400-f-35-pazarligi-bu-iste-bir-bit-yenigi-var-603785",
