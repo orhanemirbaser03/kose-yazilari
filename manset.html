@@ -22,9 +22,8 @@ h1{font-size:1.4rem;margin:8px 0}
 .card .t{padding:6px 8px;font:13px system-ui,sans-serif}
 .card .t b{display:block}.card .t span{color:var(--mut);font-size:12px}
 #big{position:fixed;inset:0;background:rgba(0,0,0,.88);display:none;overflow:auto;z-index:9;padding:12px;text-align:center}
-#big img{max-width:100%;height:auto;touch-action:pan-y pinch-zoom}
-#big .nv{position:fixed;top:50%;transform:translateY(-50%);font:32px system-ui,sans-serif;color:#fff;background:rgba(0,0,0,.45);border-radius:50%;width:44px;height:44px;line-height:40px;text-align:center;text-decoration:none;margin:0;user-select:none}
-#big #prev{left:8px}#big #next{right:8px}
+#big img{max-width:100%;height:auto;touch-action:auto}
+#big .nv{display:inline-block;margin:6px;padding:6px 12px;background:rgba(255,255,255,.18);border-radius:8px}
 #big #cnt{color:#bbb;font:13px system-ui,sans-serif;margin:0 8px}
 #big a{display:inline-block;margin:8px;color:#fff;font:15px system-ui,sans-serif}
 #upd{color:var(--mut);font:12px system-ui,sans-serif}
@@ -41,7 +40,7 @@ h1{font-size:1.4rem;margin:8px 0}
 <div id="grid"></div>
 <p id="upd"></p>
 </main>
-<div id="big"><a class="nv" id="prev" href="#">‹</a><a class="nv" id="next" href="#">›</a><a id="close" href="#">✕ Kapat</a><a id="orig" target="_blank" rel="noopener noreferrer" href="#">Gazete sayfasında aç ↗</a><span id="cnt"></span><br><img id="bigimg" referrerpolicy="no-referrer" alt=""></div>
+<div id="big"><div id="top"><a class="nv" id="prev" href="#">‹ Önceki</a><a class="nv" id="next" href="#">Sonraki ›</a><a id="close" href="#">✕ Kapat</a><a id="orig" target="_blank" rel="noopener noreferrer" href="#">Gazete sayfasında aç ↗</a><span id="cnt"></span></div><img id="bigimg" referrerpolicy="no-referrer" alt=""></div>
 <script>
 const $ = id => document.getElementById(id);
 const esc = s => String(s||"").replace(/[&<>"]/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
@@ -66,10 +65,6 @@ Promise.all([get("mansetler.json"), get("mansetler_tablet.json")]).then(([a,b])=
   $("next").onclick = e => { e.preventDefault(); show(cur+1); };
   document.addEventListener("keydown", e => { if($("big").style.display!=="block") return;
     if(e.key==="ArrowLeft") show(cur-1); else if(e.key==="ArrowRight") show(cur+1); else if(e.key==="Escape") $("big").style.display="none"; });
-  let sx=0, sy=0;
-  $("big").addEventListener("touchstart", e => { sx=e.touches[0].clientX; sy=e.touches[0].clientY; }, {passive:true});
-  $("big").addEventListener("touchend", e => { const dx=e.changedTouches[0].clientX-sx, dy=e.changedTouches[0].clientY-sy;
-    if(Math.abs(dx)>60 && Math.abs(dx)>Math.abs(dy)*1.5) show(dx<0?cur+1:cur-1); }, {passive:true});
   const u = [a.updated,b.updated].filter(Boolean).sort().pop()||"";
   $("upd").textContent = items.length ? "Son güncelleme: "+u.replace("T"," ").slice(0,16) : "Henüz manşet yok.";
 });
