@@ -1,6 +1,65 @@
 {
- "updated": "2026-12-22T06:00:06+00:00",
+ "updated": "2026-12-22T13:52:05+00:00",
  "articles": [
+  {
+   "title": "Özgür Özel nereye koşuyor?",
+   "link": "https://www.haberturk.com/ozel-icerikler/nasuhi-gungor/3936947-ozgur-ozel-nereye-kosuyor",
+   "author": "Nasuhi Güngör",
+   "date": "2026-12-22T13:52:05+00:00",
+   "photo": "https://im.haberturk.com/cdn/ozel-icerik-banner/nasuhi-gungor.png",
+   "derived": true,
+   "source": "Habertürk"
+  },
+  {
+   "title": "Paris daha ne kadar yanacak",
+   "link": "https://www.haberturk.com/ozel-icerikler/oray-egin/3936892-paris-daha-ne-kadar-yanacak",
+   "author": "Oray Egin",
+   "date": "2026-12-22T13:52:05+00:00",
+   "photo": "https://im.haberturk.com/cdn/ozel-icerik-banner/oray-egin.png",
+   "derived": true,
+   "source": "Habertürk"
+  },
+  {
+   "title": "\"Parti projesi değil, devlet projesi\"",
+   "link": "https://www.haberturk.com/ozel-icerikler/nihal-bengisu-karaca/3936826-parti-projesi-degil-devlet-projesi",
+   "author": "Nihal Bengisu Karaca",
+   "date": "2026-12-22T13:52:05+00:00",
+   "photo": "https://im.haberturk.com/cdn/ozel-icerik-banner/nihal-bengisu-karaca.png",
+   "derived": true,
+   "source": "Habertürk"
+  },
+  {
+   "title": "Koruyucu iğne bebeklerinizi RSV’den uzak tutar",
+   "link": "https://www.sabah.com.tr/yazarlar/osman-muftuoglu/2026/12/22/koruyucu-igne-bebeklerinizi-rsvden-uzak-tutar",
+   "author": "Osman Müftüoğlu",
+   "date": "2026-12-22T13:52:05+00:00",
+   "photo": "https://iasbh.tmgrup.com.tr/26dc4f/147/124/0/6/1024/870?u=https://isbh.tmgrup.com.tr/sbh/2026/12/04/1796365113568.png",
+   "source": "Sabah"
+  },
+  {
+   "title": "İki mektup, tek gerçek",
+   "link": "https://www.cumhuriyet.com.tr/yazarlar/cigdem-bayraktar-or/iki-mektup-tek-gercek-2567054",
+   "author": "Çiğdem Bayraktar Ör",
+   "date": "2026-12-22T13:52:05+00:00",
+   "photo": "https://media.cumhuriyet.com.tr/Authors/24e5b13c-f703-41ea-8f47-2064addca6ab.png",
+   "source": "Cumhuriyet"
+  },
+  {
+   "title": "Belki de üç aydır “Ne dersin?” diye yanlış kişiye soruyorum",
+   "link": "https://t24.com.tr/yazarlar/bekir-agirdir/belki-de-uc-aydir-ne-dersin-diye-yanlis-kisiye-soruyorum,60439",
+   "author": "Bekir Ağırdır",
+   "date": "2026-12-22T13:52:05+00:00",
+   "photo": "https://media-cdn.t24.com.tr/media/authors/page/bekir-agirdir.png",
+   "source": "T24"
+  },
+  {
+   "title": "Adana’nın üretim üssü hazır, Ankara'dan destek bekliyor!",
+   "link": "https://www.hurriyet.com.tr/yazarlar/erdal-fernergiz/adananin-uretim-ussu-hazir-ankaradan-destek-bekliyor-43422962",
+   "author": "Erdal Fernergiz",
+   "date": "2026-12-22T11:13:00+00:00",
+   "photo": "https://image.hurimg.com/i/hurriyet/90/140x140/5b9f69cd18c7730244347c25.jpg",
+   "source": "Hürriyet"
+  },
   {
    "title": "Gazze için bir sabah",
    "link": "https://www.haberturk.com/ozel-icerikler/idris-kardas/3936798-gazze-icin-bir-sabah",
@@ -1067,6 +1126,14 @@
    "date": "2026-12-21T09:04:14+03:00",
    "photo": "https://img.aydinlik.com.tr/rcman/Cw100h100q95gc/file/aydinlik-bucket/2020/3/29/ff3dd795-1cb2-44a5-8780-d2ae74412e3f.jpg",
    "source": "Aydınlık"
+  },
+  {
+   "title": "Championship Günlükleri: Charlton Athletic; Güney Londra derbisinde puanlar kardeş payı",
+   "link": "https://www.birgun.net/makale/championship-gunlukleri-charlton-athletic-guney-londra-derbisinde-puanlar-kardes-payi-753376",
+   "author": "Ziya Adnan",
+   "date": "2026-12-21T08:15:00+03:00",
+   "photo": "https://static.birgun.net/resim/yazar-profil/2019/08/04/ziya-adnan-341-4.jpg",
+   "source": "BirGün"
   },
   {
    "title": "Koltuk ağır",
