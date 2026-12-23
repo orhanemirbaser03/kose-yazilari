@@ -1,6 +1,409 @@
 {
- "updated": "2026-12-23T01:09:00+00:00",
+ "updated": "2026-12-23T09:42:00+00:00",
  "articles": [
+  {
+   "title": "İnişe geçiyoruz lütfen kemerlerinizi sıkınız",
+   "link": "https://www.aydinlik.com.tr/koseyazisi/inise-geciyoruz-lutfen-kemerlerinizi-sikiniz-604894",
+   "author": "Akın Çavdarlı",
+   "date": "2026-12-23T11:19:29+03:00",
+   "photo": "https://img.aydinlik.com.tr/rcman/Cw150h84q95gc/storage/files/images/2026/10/07/akin-cavdarli-1wg1-1-1280x720-yc21.jpg",
+   "source": "Aydınlık"
+  },
+  {
+   "title": "Numan Hoca’nın hediye paketi",
+   "link": "https://www.sabah.com.tr/yazarlar/donat/2026/12/23/numan-hocanin-hediye-paketi",
+   "author": "Yavuz Donat",
+   "date": "2026-12-23T09:42:00+00:00",
+   "photo": "https://iasbh.tmgrup.com.tr/94a5dd/147/124/0/81/1024/946?u=https://isbh.tmgrup.com.tr/sbh/2026/12/04/1796364745915.png",
+   "source": "Sabah"
+  },
+  {
+   "title": "Her 100 TL’nin 47.6’sını en zenginler aldı!",
+   "link": "https://www.sabah.com.tr/yazarlar/dilek-gungor/2026/12/23/her-100-tlnin-476sini-en-zenginler-aldi",
+   "author": "Dilek Güngör",
+   "date": "2026-12-23T09:42:00+00:00",
+   "photo": "https://iasbh.tmgrup.com.tr/b1332f/147/124/0/8/1024/872?u=https://isbh.tmgrup.com.tr/sbh/2026/12/04/1796364527536.png",
+   "source": "Sabah"
+  },
+  {
+   "title": "Efendisi olmayan köle",
+   "link": "https://www.sabah.com.tr/yazarlar/hilalkaplan/2026/12/23/efendisi-olmayan-kole",
+   "author": "Hilal Kaplan",
+   "date": "2026-12-23T09:42:00+00:00",
+   "photo": "https://iasbh.tmgrup.com.tr/83c48a/147/124/0/12/1024/876?u=https://isbh.tmgrup.com.tr/sbh/2026/12/04/1796364583069.png",
+   "source": "Sabah"
+  },
+  {
+   "title": "Türkiye’nin olası karşı hamleleri",
+   "link": "https://www.sabah.com.tr/yazarlar/melihaltinok/2026/12/23/turkiyenin-olasi-karsi-hamleleri",
+   "author": "Melih Altınok",
+   "date": "2026-12-23T09:42:00+00:00",
+   "photo": "https://iasbh.tmgrup.com.tr/4343d1/147/124/0/49/1024/913?u=https://isbh.tmgrup.com.tr/sbh/2026/12/04/1796365708343.png",
+   "source": "Sabah"
+  },
+  {
+   "title": "Kafam acayip karıştı",
+   "link": "https://www.sabah.com.tr/yazarlar/salih-tuna/2026/12/23/kafam-acayip-karisti",
+   "author": "Salih Tuna",
+   "date": "2026-12-23T09:42:00+00:00",
+   "photo": "https://iasbh.tmgrup.com.tr/9e2c0a/147/124/0/100/1024/964?u=https://isbh.tmgrup.com.tr/sbh/2026/12/04/1796364682623.png",
+   "source": "Sabah"
+  },
+  {
+   "title": "KOBİ’lere internetle birlikte güvenlik ve depolama hizmeti",
+   "link": "https://www.sabah.com.tr/yazarlar/sirt/2026/12/23/kobilere-internetle-birlikte-guvenlik-ve-depolama-hizmeti",
+   "author": "Timur Sırt",
+   "date": "2026-12-23T09:42:00+00:00",
+   "photo": "https://iasbh.tmgrup.com.tr/0100ef/147/124/0/47/1024/911?u=https://isbh.tmgrup.com.tr/sbh/2026/12/04/1796368447836.png",
+   "source": "Sabah"
+  },
+  {
+   "title": "Dışlamanın maliyetini hatırlamanın neresi sorun?",
+   "link": "https://www.sabah.com.tr/yazarlar/nebi_mis/2026/12/23/dislamanin-maliyetini-hatirlamanin-neresi-sorun",
+   "author": "Nebi Miş",
+   "date": "2026-12-23T09:42:00+00:00",
+   "photo": "https://iasbh.tmgrup.com.tr/6a6327/147/124/0/0/1024/864?u=https://isbh.tmgrup.com.tr/sbh/2026/12/08/1796739654291.png",
+   "source": "Sabah"
+  },
+  {
+   "title": "Yaşlılar nereye gidiyor?",
+   "link": "https://www.sabah.com.tr/yazarlar/gunaydin/sb-mevlut_tezel/2026/12/23/yaslilar-nereye-gidiyor",
+   "author": "Mevlüt Tezel",
+   "date": "2026-12-23T09:42:00+00:00",
+   "photo": "https://iasbh.tmgrup.com.tr/3cc8c8/147/124/0/36/1024/901?u=https://isbh.tmgrup.com.tr/sbh/2026/12/04/1796365194411.png",
+   "source": "Sabah"
+  },
+  {
+   "title": "Restoran kazığında akıl almaz yöntem",
+   "link": "https://www.sabah.com.tr/yazarlar/gunaydin/aytug/2026/12/23/restoran-kaziginda-akil-almaz-yontem",
+   "author": "Yüksel Aytuğ",
+   "date": "2026-12-23T09:42:00+00:00",
+   "photo": "https://iasbh.tmgrup.com.tr/f19bf3/147/124/0/0/1024/864?u=https://isbh.tmgrup.com.tr/sbh/2026/12/04/1796364924602.png",
+   "source": "Sabah"
+  },
+  {
+   "title": "Balayı adasına DJ sevgilisiyle gitmiş",
+   "link": "https://www.sabah.com.tr/yazarlar/gunaydin/cankurt/2026/12/23/balayi-adasina-dj-sevgilisiyle-gitmis",
+   "author": "Bülent Cankurt",
+   "date": "2026-12-23T09:42:00+00:00",
+   "photo": "https://iasbh.tmgrup.com.tr/980da4/147/124/0/63/1024/927?u=https://isbh.tmgrup.com.tr/sbh/2026/12/04/1796364982935.png",
+   "source": "Sabah"
+  },
+  {
+   "title": "Ceza ve Semicenk’ten Filistin için iki özel şarkı",
+   "link": "https://www.sabah.com.tr/yazarlar/gunaydin/hakan-uc/2026/12/23/ceza-ve-semicenkten-filistin-icin-iki-ozel-sarki",
+   "author": "Hakan Uç",
+   "date": "2026-12-23T09:42:00+00:00",
+   "photo": "https://iasbh.tmgrup.com.tr/96c0be/147/124/0/0/1024/864?u=https://isbh.tmgrup.com.tr/sbh/2026/12/04/1796365259425.png",
+   "source": "Sabah"
+  },
+  {
+   "title": "Dizi akşamına ne hazırlasam?",
+   "link": "https://www.sabah.com.tr/yazarlar/gunaydin/idil-cimrin/2026/12/23/dizi-aksamina-ne-hazirlasam",
+   "author": "İdil Açıkalın",
+   "date": "2026-12-23T09:42:00+00:00",
+   "photo": "https://iasbh.tmgrup.com.tr/b4716e/147/124/0/28/1024/892?u=https://isbh.tmgrup.com.tr/sbh/2026/12/03/1796296392996.png",
+   "source": "Sabah"
+  },
+  {
+   "title": "Nabız icat ediyorlar",
+   "link": "https://www.sabah.com.tr/yazarlar/bolgeler/ramoglu/2026/12/23/nabiz-icat-ediyorlar",
+   "author": "Ersin Ramoğlu (güney)",
+   "date": "2026-12-23T09:42:00+00:00",
+   "photo": "https://iasbh.tmgrup.com.tr/f3df8a/147/124/0/0/1024/864?u=https://isbh.tmgrup.com.tr/sbh/2026/12/04/1796372399547.png",
+   "source": "Sabah"
+  },
+  {
+   "title": "Yunanistan’ın yeni başbakanı, eski düşmanlıkları…",
+   "link": "https://www.milliyet.com.tr/yazarlar/ozay-sendir/yunanistanin-yeni-basbakani-eski-dusmanliklari-7727458",
+   "author": "Özay Şendir",
+   "date": "2026-12-23T09:42:00+00:00",
+   "photo": "https://image.milimaj.com/i/milliyet/75/120x120/5f5f84d355428103b0dcdd14.jpg",
+   "source": "Milliyet"
+  },
+  {
+   "title": "Elon Musk, eğitim ve gelecek?..",
+   "link": "https://www.milliyet.com.tr/yazarlar/abbas-guclu/elon-musk-egitim-ve-gelecek-7727436",
+   "author": "Abbas Güçlü",
+   "date": "2026-12-23T09:42:00+00:00",
+   "photo": "https://image.milimaj.com/i/milliyet/75/120x120/5f5f856155428103b0dcdd2c.jpg",
+   "source": "Milliyet"
+  },
+  {
+   "title": "Diyabette yeni yol haritası",
+   "link": "https://www.milliyet.com.tr/yazarlar/dilara-kocak/diyabette-yeni-yol-haritasi-7727460",
+   "author": "Dilara Koçak",
+   "date": "2026-12-23T09:42:00+00:00",
+   "photo": "https://image.milimaj.com/i/milliyet/75/120x120/5c8bbc2145d2a081948190ab.jpg",
+   "source": "Milliyet"
+  },
+  {
+   "title": "Müzikli yeni yıl takvimi",
+   "link": "https://www.milliyet.com.tr/yazarlar/asu-maro/muzikli-yeni-yil-takvimi-7727442",
+   "author": "Asu Maro",
+   "date": "2026-12-23T09:42:00+00:00",
+   "photo": "https://image.milimaj.com/i/milliyet/75/120x120/6638cc791751aa014a9fc050.jpg",
+   "source": "Milliyet"
+  },
+  {
+   "title": "Avrupa karar veremedi Türkiye zaman kazandı",
+   "link": "https://www.milliyet.com.tr/yazarlar/servet-yildirim/avrupa-karar-veremedi-turkiye-zaman-kazandi-7727417",
+   "author": "Servet Yıldırım",
+   "date": "2026-12-23T09:42:00+00:00",
+   "photo": "https://image.milimaj.com/i/milliyet/75/120x120/6565c0c386b24a38b4788759.jpg",
+   "source": "Milliyet"
+  },
+  {
+   "title": "Altılı ganyanda bugün (23 Aralık)",
+   "link": "https://www.milliyet.com.tr/skorer/afsin-yakuboglu/altili-ganyanda-bugun-23-aralik-7727449",
+   "author": "Afşın Yakuboğlu",
+   "date": "2026-12-23T09:42:00+00:00",
+   "source": "Milliyet"
+  },
+  {
+   "title": "İnan'ın gözü Avrupa'da",
+   "link": "https://www.milliyet.com.tr/skorer/attila-gokce/inanin-gozu-avrupada-7727443",
+   "author": "Attila Gökçe",
+   "date": "2026-12-23T09:42:00+00:00",
+   "source": "Milliyet"
+  },
+  {
+   "title": "Hedef, Çin’in Z kuşağı",
+   "link": "https://www.milliyet.com.tr/yazarlar/osman-gencer/hedef-cinin-z-kusagi-7727329",
+   "author": "Osman Gençer",
+   "date": "2026-12-23T09:42:00+00:00",
+   "photo": "https://image.milimaj.com/i/milliyet/75/120x120/662e6df8400ec10336344b1d.jpg",
+   "source": "Milliyet"
+  },
+  {
+   "title": "Ekrem ve trol terörü",
+   "link": "https://www.aksam.com.tr/yazarlar/turgay-guler/ekrem-ve-trol-teroru/haber-1724589",
+   "author": "Turgay Güler",
+   "date": "2026-12-23T09:42:00+00:00",
+   "photo": "https://img3.aksam.com.tr/fotogaleri/yazar/turgay-guler2.jpg",
+   "source": "Akşam"
+  },
+  {
+   "title": "Nalıncı keseri",
+   "link": "https://www.aksam.com.tr/yazarlar/yusuf-alabarda/nalinci-keseri/haber-1724588",
+   "author": "Yusuf Alabarda",
+   "date": "2026-12-23T09:42:00+00:00",
+   "photo": "https://img3.aksam.com.tr/fotogaleri/yazar/yusuf-alabardaa.jpg",
+   "source": "Akşam"
+  },
+  {
+   "title": "Utanç ziyaretleri",
+   "link": "https://www.aksam.com.tr/yazarlar/kurtulus-tayiz/utanc-ziyaretleri/haber-1724590",
+   "author": "Kurtuluş Tayiz",
+   "date": "2026-12-23T09:42:00+00:00",
+   "photo": "https://img3.aksam.com.tr/fotogaleri/yazar/220220171351061167943.jpg",
+   "source": "Akşam"
+  },
+  {
+   "title": "Vay be tam 6 gol!",
+   "link": "https://www.aksam.com.tr/yazarlar/engin-verel/vay-be-tam-6-gol/haber-1724608",
+   "author": "Engin Verel",
+   "date": "2026-12-23T09:42:00+00:00",
+   "source": "Akşam"
+  },
+  {
+   "title": "İmamoğlu ve Özel; hadi bu belgelere de siyasî deyin",
+   "link": "https://m.star.com.tr/yazar/imamoglu-ve-ozel-hadi-bu-belgelere-de-siyasi-deyin-yazi-2061720/",
+   "author": "Hüseyin GÜLERCE",
+   "date": "2026-12-23T09:42:00+00:00",
+   "photo": "https://www.star.com.tr/_imgs/yazarlar2/163.png?v=1907.99",
+   "source": "Star"
+  },
+  {
+   "title": "Şalvarlı kadın hangi bakanlığa bağlıydı?",
+   "link": "https://m.star.com.tr/yazar/salvarli-kadin-hangi-bakanliga-bagliydi-yazi-2061713/",
+   "author": "Mustafa SABRİ BEŞER",
+   "date": "2026-12-23T09:42:00+00:00",
+   "photo": "https://www.star.com.tr/_imgs/yazarlar2/185.png?v=1907.99",
+   "source": "Star"
+  },
+  {
+   "title": "2M devrimi",
+   "link": "https://m.star.com.tr/yazar/2m-devrimi-yazi-2061755/",
+   "author": "Coşkun BAŞBUĞ",
+   "date": "2026-12-23T09:42:00+00:00",
+   "photo": "https://www.star.com.tr/_imgs/yazarlar2/187.png?v=1907.99",
+   "source": "Star"
+  },
+  {
+   "title": "Türk tarihi 1923'te başlamadı!",
+   "link": "https://m.star.com.tr/yazar/turk-tarihi-1923te-baslamadi-yazi-2061816/",
+   "author": "Betül Soysal Bozdoğan",
+   "date": "2026-12-23T09:42:00+00:00",
+   "photo": "https://www.star.com.tr/_imgs/yazarlar2/201.png?v=1907.99",
+   "source": "Star"
+  },
+  {
+   "title": "Siyasi Etik-3: Türkiye nereden başlamalı?",
+   "link": "https://m.star.com.tr/yazar/siyasi-etik-3-turkiye-nereden-baslamali-yazi-2061774/",
+   "author": "Cüneyd Altıparmak",
+   "date": "2026-12-23T09:42:00+00:00",
+   "photo": "https://www.star.com.tr/_imgs/yazarlar2/193.png?v=1907.99",
+   "source": "Star"
+  },
+  {
+   "title": "Alman demokrasisinin AfD paradoksu",
+   "link": "https://m.star.com.tr/yazar/alman-demokrasisinin-afd-paradoksu-yazi-2061817/",
+   "author": "Muhammed Ali Uçar",
+   "date": "2026-12-23T09:42:00+00:00",
+   "photo": "https://www.star.com.tr/_imgs/yazarlar2/203.png?v=1907.99",
+   "source": "Star"
+  },
+  {
+   "title": "Sağlık çalışanına şiddet bu kez başhekimden",
+   "link": "https://fatihaltayli.com.tr/yazarlar/fatih-altayli/2026-12-23/saglik-calisanina-siddet-bu-kez-bashekimden",
+   "author": "Fatih Altaylı",
+   "date": "2026-12-23T09:42:00+00:00",
+   "source": "Fatih Altaylı"
+  },
+  {
+   "title": "1 Ocak sabahı Galata'da mıyız?",
+   "link": "https://www.ensonhaber.com/yazarlar/adem-metan/1-ocak-sabahi-galatada-miyiz",
+   "author": "Adem Metan",
+   "date": "2026-12-23T09:42:00+00:00",
+   "photo": "https://s2.ensonhaber.com/assets/img/authors/37.png",
+   "source": "Ensonhaber"
+  },
+  {
+   "title": "O masada ne vardı?",
+   "link": "https://www.hurriyet.com.tr/yazarlar/salim-uzun/o-masada-ne-vardi-43423826",
+   "author": "Salim Uzun",
+   "date": "2026-12-23T07:25:00+00:00",
+   "photo": "https://image.hurimg.com/i/hurriyet/90/140x140/66ae57b18d678ec0c61e88ff.jpg",
+   "source": "Hürriyet"
+  },
+  {
+   "title": "Kanun-i Esasi'nin 150. Yılında Anayasa Riyakarlığı",
+   "link": "https://www.birgun.net/makale/kanun-i-esasi-nin-150-yilinda-anayasa-riyakarligi-753512",
+   "author": "İbrahim Ö. Kaboğlu",
+   "date": "2026-12-23T05:00:00+03:00",
+   "photo": "https://static.birgun.net/resim/yazar-profil/2019/08/04/ibrahim-o-kaboglu-361-4.jpg",
+   "source": "BirGün"
+  },
+  {
+   "title": "Bana iyi gelmiyor",
+   "link": "https://www.birgun.net/makale/bana-iyi-gelmiyor-753528",
+   "author": "Bülent Usta",
+   "date": "2026-12-23T05:00:00+03:00",
+   "photo": "https://static.birgun.net/resim/yazar-profil/2019/08/04/bulent-usta-327-4.jpg",
+   "source": "BirGün"
+  },
+  {
+   "title": "Başka Türlü | Düşünüyorum, öyleyse...",
+   "link": "https://www.birgun.net/makale/baska-turlu-dusunuyorum-oyleyse-753508",
+   "author": "Yankı Yazgan",
+   "date": "2026-12-23T05:00:00+03:00",
+   "photo": "https://static.birgun.net/resim/yazar-profil/2019/08/04/yanki-yazgan-443-4.jpg",
+   "source": "BirGün"
+  },
+  {
+   "title": "İkinci ‘Palu Ailesi’ vakası mı?",
+   "link": "https://www.birgun.net/makale/ikinci-palu-ailesi-vakasi-mi-753523",
+   "author": "Ayça Söylemez",
+   "date": "2026-12-23T05:00:00+03:00",
+   "photo": "https://static.birgun.net/resim/yazar-profil/2023/01/10/ayca-soylemez-997-4.jpg",
+   "source": "BirGün"
+  },
+  {
+   "title": "Türkiye'nin mezarlık öyküleri",
+   "link": "https://www.birgun.net/makale/turkiye-nin-mezarlik-oykuleri-753515",
+   "author": "Şükrü Aslan",
+   "date": "2026-12-23T05:00:00+03:00",
+   "photo": "https://static.birgun.net/resim/yazar-profil/2020/06/24/sukru-aslan-907-4.jpg",
+   "source": "BirGün"
+  },
+  {
+   "title": "AKP, MHP, CHP ve DEM’in imrendiren meclis uyumu: İş birliğinin daha ötesine gider mi?",
+   "link": "https://www.birgun.net/makale/akp-mhp-chp-ve-demin-imrendiren-meclis-uyumu-is-birliginin-daha-otesine-gider-mi-753513",
+   "author": "Yaşar Aydın",
+   "date": "2026-12-23T05:00:00+03:00",
+   "photo": "https://static.birgun.net/resim/yazar-profil/2021/05/17/yasar-aydin-941-4.jpg",
+   "source": "BirGün"
+  },
+  {
+   "title": "Doğu Akdeniz ve Türkiye - I: Bir çöküşün arka planı",
+   "link": "https://www.birgun.net/makale/dogu-akdeniz-ve-turkiye-i-bir-cokusun-arka-plani-753529",
+   "author": "İlhan Uzgel",
+   "date": "2026-12-23T05:00:00+03:00",
+   "photo": "https://static.birgun.net/resim/yazar-profil/2021/11/15/ilhan-uzgel-957-4.jpg",
+   "source": "BirGün"
+  },
+  {
+   "title": "Pırlanta alanı değil ısınmaya çalışanı destekle",
+   "link": "https://www.birgun.net/makale/pirlanta-alani-degil-isinmaya-calisani-destekle-753507",
+   "author": "Özgür Gürbüz",
+   "date": "2026-12-23T05:00:00+03:00",
+   "photo": "https://static.birgun.net/resim/profile/2024/11/16/ozgur-gurbuz.jpg",
+   "source": "BirGün"
+  },
+  {
+   "title": "Cihana sığmamışken bir mezara sığdı İskender",
+   "link": "https://www.nefes.com.tr/yazarlar/memduh-bayraktaroglu/cihana-sigmamisken-bir-mezara-sigdi-iskender-172933",
+   "author": "Memduh Bayraktaroğlu",
+   "date": "2026-12-23T05:00:00+03:00",
+   "photo": "https://img.nefes.com.tr/rcman/Cw122h122q95gc/storage/files/images/2024/12/05/memduh-bayraktaroglu-sryk.png",
+   "source": "Nefes",
+   "derived": true
+  },
+  {
+   "title": "Kahvaltının Efsanesi Tarihe mi Karışıyor? Sucuklu Yumurtaya %40 Zam",
+   "link": "https://www.nefes.com.tr/yazarlar/damla-turgutlu-soybas/kahvaltinin-efsanesi-tarihe-mi-karisiyor-sucuklu-yumurtaya-40-zam-172934",
+   "author": "Damla Turgutlu Soybaş",
+   "date": "2026-12-23T05:00:00+03:00",
+   "photo": "https://img.nefes.com.tr/rcman/Cw122h122q95gc/storage/files/images/2025/06/12/damla-turgutlu-soybas-hhan.jpg",
+   "source": "Nefes",
+   "derived": true
+  },
+  {
+   "title": "Eyvah yine aynı sözler",
+   "link": "https://www.nefes.com.tr/yazarlar/can-atakli/eyvah-yine-ayni-sozler-172936",
+   "author": "Can Ataklı",
+   "date": "2026-12-23T05:00:00+03:00",
+   "photo": "https://img.nefes.com.tr/rcman/Cw122h122q95gc/storage/files/images/2024/12/05/can-atakli-obxu.png",
+   "source": "Nefes",
+   "derived": true
+  },
+  {
+   "title": "Vahdettin’e farklı bakış",
+   "link": "https://www.nefes.com.tr/yazarlar/soner-yalcin/vahdettine-farkli-bakis-172938",
+   "author": "Soner Yalçın",
+   "date": "2026-12-23T05:00:00+03:00",
+   "photo": "https://img.nefes.com.tr/rcman/Cw122h122q95gc/storage/files/images/2024/12/05/soner-yalcin-wuot.png",
+   "source": "Nefes",
+   "derived": true
+  },
+  {
+   "title": "Neden çözmek yerine bedel ödeyelim?",
+   "link": "https://www.nefes.com.tr/yazarlar/deniz-zeyrek/neden-cozmek-yerine-bedel-odeyelim-172939",
+   "author": "Deniz Zeyrek",
+   "date": "2026-12-23T05:00:00+03:00",
+   "photo": "https://img.nefes.com.tr/rcman/Cw122h122q95gc/storage/files/images/2024/12/18/deniz-zeyrek-26w1.png",
+   "source": "Nefes",
+   "derived": true
+  },
+  {
+   "title": "Açlığın pazarlığı olmaz!",
+   "link": "https://www.nefes.com.tr/yazarlar/mahmut-aydogmus/acligin-pazarligi-olmaz-172942",
+   "author": "Mahmut Aydoğmuş",
+   "date": "2026-12-23T05:00:00+03:00",
+   "photo": "https://img.nefes.com.tr/rcman/Cw122h122q95gc/storage/files/images/2026/11/16/mahmut-aydogdu-tstv.jpg",
+   "source": "Nefes",
+   "derived": true
+  },
+  {
+   "title": "Diyarbakır-Mardin gezisindeki ayrıntı: “Süreç” sandalyesinin dördüncü AYAĞI",
+   "link": "https://www.nefes.com.tr/yazarlar/aytunc-erkin/diyarbakir-mardin-gezisindeki-ayrinti-surec-sandalyesinin-dorduncu-ayagi-172943",
+   "author": "Aytunç Erkin",
+   "date": "2026-12-23T05:00:00+03:00",
+   "photo": "https://img.nefes.com.tr/rcman/Cw122h122q95gc/storage/files/images/2024/12/05/aytunc-erkin-9buj.png",
+   "source": "Nefes",
+   "derived": true
+  },
   {
    "title": "Kâğıthane’de dut kokusu",
    "link": "https://www.yenisafak.com/yazarlar/mustafa-kutlu/kagithanede-dut-kokusu-4885254",
@@ -80,6 +483,126 @@
    "date": "2026-12-23T04:00:00+03:00",
    "photo": "https://img.piri.net/piri/ys/img/2026/12/04/59ae92bf-1t8hhu7npfon0t9jtmugnq.webp",
    "source": "Yeni Şafak"
+  },
+  {
+   "title": "Binlerce şirketin temsilcisi kararını verdi: İş dünyası ‘mütekabiliyet’ istiyor",
+   "link": "https://www.hurriyet.com.tr/yazarlar/yasemin-salih/binlerce-sirketin-temsilcisi-kararini-verdi-is-dunyasi-mutekabiliyet-istiyor-43423636",
+   "author": "Yasemin SALİH",
+   "date": "2026-12-23T03:41:03+00:00",
+   "photo": "https://image.hurimg.com/i/hurriyet/90/140x140/6b0e6e44bb1c24f618127d57.jpg",
+   "source": "Hürriyet"
+  },
+  {
+   "title": "Karda güneş yanığı olur mu?",
+   "link": "https://www.hurriyet.com.tr/yazarlar/suheyla-buyrukcu/karda-gunes-yanigi-olur-mu-43422848",
+   "author": "Süheyla Buyrukçu",
+   "date": "2026-12-23T03:28:17+00:00",
+   "photo": "https://image.hurimg.com/i/hurriyet/90/140x140/62ee14b418c7732134b06d20.jpg",
+   "source": "Hürriyet"
+  },
+  {
+   "title": "Çocuklarda influenza",
+   "link": "https://www.hurriyet.com.tr/yazarlar/serkan-kizilbayir/cocuklarda-influenza-43422855",
+   "author": "Serkan Kızılbayır",
+   "date": "2026-12-23T03:28:17+00:00",
+   "photo": "https://image.hurimg.com/i/hurriyet/90/140x140/61b390a8c03c0e1c9c95e8b1.jpg",
+   "source": "Hürriyet"
+  },
+  {
+   "title": "Eyüpsultan’da şehrin sesi biraz kısılmalı",
+   "link": "https://www.hurriyet.com.tr/yazarlar/fuat-bol/eyupsultanda-sehrin-sesi-biraz-kisilmali-43423577",
+   "author": "Fuat BOL",
+   "date": "2026-12-23T03:28:17+00:00",
+   "photo": "https://image.hurimg.com/i/hurriyet/90/140x140/5e0a0c460f25441618c0ac34.jpg",
+   "source": "Hürriyet"
+  },
+  {
+   "title": "Küresel yolcu uçağı pazarında rekabet dönemi başlıyor... Çin’den yeni uçak hamlesi",
+   "link": "https://www.hurriyet.com.tr/yazarlar/ugur-cebeci/kuresel-yolcu-ucagi-pazarinda-rekabet-donemi-basliyor-cinden-yeni-ucak-hamlesi-43423622",
+   "author": "Uğur CEBECİ",
+   "date": "2026-12-23T03:28:17+00:00",
+   "photo": "https://image.hurimg.com/i/hurriyet/90/140x140/5a9fe6170f254433d4b337c2.jpg",
+   "source": "Hürriyet"
+  },
+  {
+   "title": "Ali Nesin: Elinden oyuncağı alınmış çocuğa döndüm",
+   "link": "https://www.hurriyet.com.tr/yazarlar/ihsan-yilmaz/ali-nesin-elinden-oyuncagi-alinmis-cocuga-dondum-43423633",
+   "author": "İhsan Yılmaz",
+   "date": "2026-12-23T03:28:17+00:00",
+   "photo": "https://image.hurimg.com/i/hurriyet/90/140x140/5ad0533e7af50717b42b5992.jpg",
+   "source": "Hürriyet"
+  },
+  {
+   "title": "İki dost arasındaki espri",
+   "link": "https://www.hurriyet.com.tr/yazarlar/orkun-un/iki-dost-arasindaki-espri-43423531",
+   "author": "Orkun Ün",
+   "date": "2026-12-23T03:28:17+00:00",
+   "photo": "https://image.hurimg.com/i/hurriyet/90/140x140/63328fae4e3fe019b4db225d.jpg",
+   "source": "Hürriyet"
+  },
+  {
+   "title": "En düşük puanlı Marvel filmi",
+   "link": "https://www.hurriyet.com.tr/yazarlar/elif-zorlu-tapan/en-dusuk-puanli-marvel-filmi-43423535",
+   "author": "Elif Zorlu Tapan",
+   "date": "2026-12-23T03:28:17+00:00",
+   "photo": "https://image.hurimg.com/i/hurriyet/90/140x140/6628b83ead18366012bbe678.jpg",
+   "source": "Hürriyet"
+  },
+  {
+   "title": "Sanal kavganın gerçek seyircileri",
+   "link": "https://www.hurriyet.com.tr/yazarlar/savas-ozbey/sanal-kavganin-gercek-seyircileri-43423540",
+   "author": "Savaş ÖZBEY",
+   "date": "2026-12-23T03:28:17+00:00",
+   "photo": "https://image.hurimg.com/i/hurriyet/90/140x140/5a86c78418c7731c281986fd.jpg",
+   "source": "Hürriyet"
+  },
+  {
+   "title": "Kadıköy'de 338 A Milli!",
+   "link": "https://www.hurriyet.com.tr/sporarena/yazarlar/mehmet-ayan/kadikoyde-338-a-milli-43423613",
+   "author": "Mehmet Ayan",
+   "date": "2026-12-23T03:28:17+00:00",
+   "photo": "https://image.hurimg.com/i/hurriyet/90/140x140/6949585b2425fd04cb2e05ec.jpg",
+   "source": "Hürriyet"
+  },
+  {
+   "title": "Derbilerin rengi sarı-lacivert!",
+   "link": "https://www.hurriyet.com.tr/sporarena/yazarlar/unal-ozuak/derbilerin-rengi-sari-lacivert-43423619",
+   "author": "Ünal Özüak",
+   "date": "2026-12-23T03:28:17+00:00",
+   "photo": "https://image.hurimg.com/i/hurriyet/90/140x140/55ea09f8f018fbaf44942504.jpg",
+   "source": "Hürriyet"
+  },
+  {
+   "title": "Yapay zekâ çağında 300’ler kulübünün mesajı",
+   "link": "https://www.hurriyet.com.tr/yazarlar/gokce-aytulu/yapay-zeka-caginda-300ler-kulubunun-mesaji-43423629",
+   "author": "Gökçe Aytulu",
+   "date": "2026-12-23T03:08:25+00:00",
+   "photo": "https://image.hurimg.com/i/hurriyet/90/140x140/685255091f20a2984e66017c.jpg",
+   "source": "Hürriyet"
+  },
+  {
+   "title": "MİT FETÖ’nün Hakmar zincirini yakaladı, bilirkişi akladı",
+   "link": "https://www.hurriyet.com.tr/yazarlar/nedim-sener/mit-fetonun-hakmar-zincirini-yakaladi-bilirkisi-akladi-43423580",
+   "author": "Nedim ŞENER",
+   "date": "2026-12-23T03:07:26+00:00",
+   "photo": "https://image.hurimg.com/i/hurriyet/90/140x140/5dfe6f2a2269a2205c12e3b5.jpg",
+   "source": "Hürriyet"
+  },
+  {
+   "title": "Küba zaten Trump’ın peki ya askeri operasyon",
+   "link": "https://www.hurriyet.com.tr/yazarlar/yunus-paksoy/kuba-zaten-trumpin-peki-ya-askeri-operasyon-43423575",
+   "author": "Yunus Paksoy",
+   "date": "2026-12-23T03:06:02+00:00",
+   "photo": "https://image.hurimg.com/i/hurriyet/90/140x140/6761a8c54c39255d0d8316c5.jpg",
+   "source": "Hürriyet"
+  },
+  {
+   "title": "Riskli binalar hızlı tarama ile hemen tespit edilmeli",
+   "link": "https://www.hurriyet.com.tr/yazarlar/noyan-dogan/riskli-binalar-hizli-tarama-ile-hemen-tespit-edilmeli-43423627",
+   "author": "Noyan Doğan",
+   "date": "2026-12-23T03:03:43+00:00",
+   "photo": "https://image.hurimg.com/i/hurriyet/90/140x140/55ea09f5f018fbaf44942340.jpg",
+   "source": "Hürriyet"
   },
   {
    "title": "Bir şarkı eşliğinde Sivas'a yolculuk",
