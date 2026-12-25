@@ -1,6 +1,13 @@
 {
- "updated": "2026-12-25T10:05+03:00",
+ "updated": "2026-12-25T13:06+03:00",
  "items": [
+  {
+   "name": "Agos",
+   "page": "https://www.gazeteoku.com/gazeteler/agos-gazetesi-manseti",
+   "image": "https://i.gazeteoku.com/storage/files/images/2026/12/25/agos-2026-12-25-l9e7.jpg",
+   "date": "2026-12-25",
+   "src": "gazeteoku"
+  },
   {
    "name": "Akşam",
    "page": "https://www.gazeteoku.com/gazeteler/aksam-gazetesi-manseti",
