@@ -1,12 +1,102 @@
 {
- "updated": "2026-12-25T10:00:53+00:00",
+ "updated": "2026-12-25T18:30:32+00:00",
  "articles": [
+  {
+   "title": "Kırılan küresel sistem ve Türkiye",
+   "link": "https://www.haberturk.com/ozel-icerikler/nasuhi-gungor/3937828-kirilan-kuresel-sistem-ve-turkiye",
+   "author": "Nasuhi Güngör",
+   "date": "2026-12-25T18:30:32+00:00",
+   "photo": "https://im.haberturk.com/cdn/ozel-icerik-banner/nasuhi-gungor.png",
+   "derived": true,
+   "source": "Habertürk"
+  },
+  {
+   "title": "KAAN'da asıl sınav şimdi başlıyor",
+   "link": "https://www.haberturk.com/ozel-icerikler/guntay-simsek-1019/3937786-kaan-da-asil-sinav-simdi-basliyor",
+   "author": "Guntay Şimşek",
+   "date": "2026-12-25T18:30:32+00:00",
+   "photo": "https://im.haberturk.com/cdn/ozel-icerik-banner/guntay-simsek.png",
+   "derived": true,
+   "source": "Habertürk"
+  },
+  {
+   "title": "Turizmde doğrular ve yanlışlar",
+   "link": "https://fatihaltayli.com.tr/yazarlar/fatih-altayli/2026-12-25/turizmde-dogrular-ve-yanlislar",
+   "author": "Fatih Altaylı",
+   "date": "2026-12-25T18:30:32+00:00",
+   "source": "Fatih Altaylı"
+  },
+  {
+   "title": "Asgari Ücret Tespit Komisyonu asgari ücret tutarını basın yoluyla başka, Resmî Gazete’de başka açıklıyor",
+   "link": "https://t24.com.tr/yazarlar/murat-bati/asgari-ucret-tespit-komisyonu-asgari-ucret-tutarini-basin-yoluyla-baska-resm-gazetede-baska-acikliyor,60475",
+   "author": "Murat Batı",
+   "date": "2026-12-25T18:30:32+00:00",
+   "photo": "https://media-cdn.t24.com.tr/media/library/2021/12/1640950622139-bat.jpg",
+   "source": "T24"
+  },
+  {
+   "title": "Sosyal medyada güven çağı başlıyor",
+   "link": "https://www.ensonhaber.com/yazarlar/adem-metan/sosyal-medyada-guven-cagi-basliyor",
+   "author": "Adem Metan",
+   "date": "2026-12-25T18:30:32+00:00",
+   "photo": "https://s2.ensonhaber.com/assets/img/authors/37.png",
+   "source": "Ensonhaber"
+  },
+  {
+   "title": "2030’a doğru..",
+   "link": "https://www.ensonhaber.com/yazarlar/cuneyt-inay/2030a-dogru",
+   "author": "Cüneyt İnay",
+   "date": "2026-12-25T18:30:32+00:00",
+   "photo": "https://s2.ensonhaber.com/assets/img/authors/44.png",
+   "source": "Ensonhaber"
+  },
+  {
+   "title": "Acılı babaya değil, başhekime koştular",
+   "link": "https://www.ensonhaber.com/yazarlar/rojda-altintas/doktor-kime-emanet",
+   "author": "Rojda Altıntaş",
+   "date": "2026-12-25T18:30:32+00:00",
+   "photo": "https://s2.ensonhaber.com/assets/img/authors/45.png",
+   "source": "Ensonhaber"
+  },
+  {
+   "title": "Made in EU gerçekte nedir?",
+   "link": "https://www.veryansintv.com/kose-yazisi/ahmet-mufit/made-in-eu-gercekte-nedir",
+   "author": "Ahmet Müfit",
+   "date": "2026-12-25T18:30:32+00:00",
+   "photo": "https://cdn.veryansintv.com/2023/02/0Pbn8hhw-Ahmet-Mufit_avatar-150x150.jpeg",
+   "source": "Veryansın TV"
+  },
+  {
+   "title": "Enflasyon alevi",
+   "link": "https://www.aydinlik.com.tr/koseyazisi/enflasyon-alevi-605245",
+   "author": "Akın Çavdarlı",
+   "date": "2026-12-25T13:42:19+03:00",
+   "photo": "https://img.aydinlik.com.tr/rcman/Cw100h100q95gc/storage/files/images/2025/07/03/akin-cavdarli-c78y.jpg",
+   "source": "Aydınlık"
+  },
+  {
+   "title": "Çocuklarda gece gelen bacak ağrısı ne anlama gelir?",
+   "link": "https://www.hurriyet.com.tr/aile/yazarlar/ozan-ali-erdal/cocuklarda-gece-gelen-bacak-agrisi-ne-anlama-gelir-43426926",
+   "author": "Ozan Ali Erdal",
+   "date": "2026-12-25T12:40:58+00:00",
+   "photo": "https://image.hurimg.com/i/hurriyet/90/140x140/6ac38fbf9c703bb40ba4d972.jpg",
+   "source": "Hürriyet"
+  },
   {
    "title": "Şeyh Hasina’ya ‘Yumuşak İniş’",
    "link": "https://www.aydinlik.com.tr/koseyazisi/seyh-hasinaya-yumusak-inis-605223",
-   "author": "",
+   "author": "Ahmet Coşkunaydın",
    "date": "2026-12-25T11:25:07+03:00",
+   "photo": "https://img.aydinlik.com.tr/rcman/Cw100h100q95gc/storage/files/images/2025/04/04/ahmet-coskunaydin-7g03.jpg",
    "source": "Aydınlık"
+  },
+  {
+   "title": "2027’de burçları neler bekliyor?",
+   "link": "https://www.hurriyet.com.tr/yazarlar/nazan-nazligul/2027de-burclari-neler-bekliyor-43426756",
+   "author": "Nazan Nazlıgül",
+   "date": "2026-12-25T10:59:01+00:00",
+   "photo": "https://image.hurimg.com/i/hurriyet/90/140x140/6b2e4ba6052c311acfb60efc.jpg",
+   "source": "Hürriyet"
   },
   {
    "title": "Tebrikler Müsavat Dervişoğlu",
