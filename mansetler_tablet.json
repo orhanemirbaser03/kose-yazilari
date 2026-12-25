@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T04:03+03:00",
+ "updated": "2026-12-25T07:05+03:00",
  "items": [
   {
    "name": "Akşam",
@@ -32,8 +32,8 @@
   {
    "name": "Daily Sabah",
    "page": "https://www.gazeteoku.com/gazeteler/daily-sabah-gazetesi-manseti",
-   "image": "https://i.gazeteoku.com/storage/files/images/2026/12/24/daily-sabah-2026-12-24-mznf.jpg",
-   "date": "2026-12-24",
+   "image": "https://i.gazeteoku.com/storage/files/images/2026/12/25/daily-sabah-2026-12-25-0z0b.jpg",
+   "date": "2026-12-25",
    "src": "gazeteoku"
   },
   {
@@ -60,22 +60,22 @@
   {
    "name": "Fanatik",
    "page": "https://www.gazeteoku.com/gazeteler/fanatik-gazetesi-manseti",
-   "image": "https://i.gazeteoku.com/storage/files/images/2026/12/24/fanatik-2026-12-24-tww3.jpg",
-   "date": "2026-12-24",
+   "image": "https://i.gazeteoku.com/storage/files/images/2026/12/25/fanatik-2026-12-25-vlzp.jpg",
+   "date": "2026-12-25",
    "src": "gazeteoku"
   },
   {
    "name": "Fotomaç",
    "page": "https://www.gazeteoku.com/gazeteler/fotomac-gazetesi-manseti",
-   "image": "https://i.gazeteoku.com/storage/files/images/2026/12/24/fotomac-2026-12-24-qsmr.jpg",
-   "date": "2026-12-24",
+   "image": "https://i.gazeteoku.com/storage/files/images/2026/12/25/fotomac-2026-12-25-1m4j.jpg",
+   "date": "2026-12-25",
    "src": "gazeteoku"
   },
   {
    "name": "Hürriyet",
    "page": "https://www.gazeteoku.com/gazeteler/hurriyet-gazetesi-manseti",
-   "image": "https://i.gazeteoku.com/storage/files/images/2026/12/24/hurriyet-2026-12-24-anfn.jpg",
-   "date": "2026-12-24",
+   "image": "https://i.gazeteoku.com/storage/files/images/2026/12/25/hurriyet-2026-12-25-3lzu.jpg",
+   "date": "2026-12-25",
    "src": "gazeteoku"
   },
   {
@@ -95,8 +95,8 @@
   {
    "name": "Korkusuz",
    "page": "https://www.gazeteoku.com/gazeteler/korkusuz-gazetesi-manseti",
-   "image": "https://i.gazeteoku.com/storage/files/images/2026/12/24/korkusuz-2026-12-24-jeq7.jpg",
-   "date": "2026-12-24",
+   "image": "https://i.gazeteoku.com/storage/files/images/2026/12/25/korkusuz-2026-12-25-ypr6.jpg",
+   "date": "2026-12-25",
    "src": "gazeteoku"
   },
   {
@@ -116,8 +116,8 @@
   {
    "name": "Milliyet",
    "page": "https://www.gazeteoku.com/gazeteler/milliyet-gazetesi-manseti",
-   "image": "https://i.gazeteoku.com/storage/files/images/2026/12/24/milliyet-2026-12-24-ggti.jpg",
-   "date": "2026-12-24",
+   "image": "https://i.gazeteoku.com/storage/files/images/2026/12/25/milliyet-2026-12-25-oxko.jpg",
+   "date": "2026-12-25",
    "src": "gazeteoku"
   },
   {
@@ -128,38 +128,45 @@
    "src": "gazeteoku"
   },
   {
+   "name": "Oksijen",
+   "page": "https://www.gazeteoku.com/gazeteler/oksijen-gazetesi-gazetesi-manseti",
+   "image": "https://i.gazeteoku.com/storage/files/images/2026/12/25/oksijen-2026-12-25-cmpm.jpg",
+   "date": "2026-12-25",
+   "src": "gazeteoku"
+  },
+  {
    "name": "Posta",
    "page": "https://www.gazeteoku.com/gazeteler/posta-gazetesi-manseti",
-   "image": "https://i.gazeteoku.com/storage/files/images/2026/12/24/posta-2026-12-24-8gtc.jpg",
-   "date": "2026-12-24",
+   "image": "https://i.gazeteoku.com/storage/files/images/2026/12/25/posta-2026-12-25-yn0o.jpg",
+   "date": "2026-12-25",
    "src": "gazeteoku"
   },
   {
    "name": "Sabah",
    "page": "https://www.gazeteoku.com/gazeteler/sabah-gazetesi-manseti",
-   "image": "https://i.gazeteoku.com/storage/files/images/2026/12/24/sabah-2026-12-24-bwyo.jpg",
-   "date": "2026-12-24",
+   "image": "https://i.gazeteoku.com/storage/files/images/2026/12/25/sabah-2026-12-25-1mmu.jpg",
+   "date": "2026-12-25",
    "src": "gazeteoku"
   },
   {
    "name": "Sözcü",
    "page": "https://www.gazeteoku.com/gazeteler/sozcu-gazetesi-manseti",
-   "image": "https://i.gazeteoku.com/storage/files/images/2026/12/24/sozcu-2026-12-24-ktzh.jpg",
-   "date": "2026-12-24",
+   "image": "https://i.gazeteoku.com/storage/files/images/2026/12/25/sozcu-2026-12-25-y2u8.jpg",
+   "date": "2026-12-25",
    "src": "gazeteoku"
   },
   {
    "name": "Takvim",
    "page": "https://www.gazeteoku.com/gazeteler/takvim-gazetesi-manseti",
-   "image": "https://i.gazeteoku.com/storage/files/images/2026/12/24/takvim-2026-12-24-txcd.jpg",
-   "date": "2026-12-24",
+   "image": "https://i.gazeteoku.com/storage/files/images/2026/12/25/takvim-2026-12-25-lvqa.jpg",
+   "date": "2026-12-25",
    "src": "gazeteoku"
   },
   {
    "name": "Tavır Gazetesi",
    "page": "https://www.gazeteoku.com/gazeteler/tavir-gazetesi-manseti",
-   "image": "https://i.gazeteoku.com/storage/files/images/2026/12/24/tavir-gazetesi-2026-12-24-jqls.jpg",
-   "date": "2026-12-24",
+   "image": "https://i.gazeteoku.com/storage/files/images/2026/12/25/tavir-gazetesi-2026-12-25-gdsl.jpg",
+   "date": "2026-12-25",
    "src": "gazeteoku"
   },
   {
