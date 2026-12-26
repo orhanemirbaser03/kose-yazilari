@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T22:18+03:00",
+ "updated": "2026-12-27T01:19+03:00",
  "items": [
   {
    "name": "Agos",
@@ -18,15 +18,15 @@
   {
    "name": "Aydınlık Gazetesi",
    "page": "https://www.gazeteoku.com/gazeteler/aydinlik-gazetesi-gazetesi-manseti",
-   "image": "https://i.gazeteoku.com/storage/files/images/2026/12/26/aydinlik-gazetesi-2026-12-26-hden.jpg",
-   "date": "2026-12-26",
+   "image": "https://i.gazeteoku.com/storage/files/images/2026/12/27/aydinlik-gazetesi-2026-12-27-tnvi.jpg",
+   "date": "2026-12-27",
    "src": "gazeteoku"
   },
   {
    "name": "BirGün",
    "page": "https://www.gazeteoku.com/gazeteler/birgun-gazetesi-manseti",
-   "image": "https://i.gazeteoku.com/storage/files/images/2026/12/26/birgun-2026-12-26-n7ym.jpg",
-   "date": "2026-12-26",
+   "image": "https://i.gazeteoku.com/storage/files/images/2026/12/27/birgun-2026-12-27-bloi.jpg",
+   "date": "2026-12-27",
    "src": "gazeteoku"
   },
   {
@@ -46,8 +46,8 @@
   {
    "name": "Diriliş Postası",
    "page": "https://www.gazeteoku.com/gazeteler/dirilis-postasi-gazetesi-manseti",
-   "image": "https://i.gazeteoku.com/storage/files/images/2026/12/26/dirilis-postasi-2026-12-26-awiv.jpg",
-   "date": "2026-12-26",
+   "image": "https://i.gazeteoku.com/storage/files/images/2026/12/27/dirilis-postasi-2026-12-27-jzpe.jpg",
+   "date": "2026-12-27",
    "src": "gazeteoku"
   },
   {
@@ -60,8 +60,8 @@
   {
    "name": "Evrensel",
    "page": "https://www.gazeteoku.com/gazeteler/evrensel-gazetesi-manseti",
-   "image": "https://i.gazeteoku.com/storage/files/images/2026/12/26/evrensel-2026-12-26-caxv.jpg",
-   "date": "2026-12-26",
+   "image": "https://i.gazeteoku.com/storage/files/images/2026/12/27/evrensel-2026-12-27-chfd.jpg",
+   "date": "2026-12-27",
    "src": "gazeteoku"
   },
   {
@@ -95,8 +95,8 @@
   {
    "name": "Karar",
    "page": "https://www.gazeteoku.com/gazeteler/karar-gazetesi-manseti",
-   "image": "https://i.gazeteoku.com/storage/files/images/2026/12/26/karar-2026-12-26-inee.jpg",
-   "date": "2026-12-26",
+   "image": "https://i.gazeteoku.com/storage/files/images/2026/12/27/karar-2026-12-27-kx90.jpg",
+   "date": "2026-12-27",
    "src": "gazeteoku"
   },
   {
@@ -109,15 +109,15 @@
   {
    "name": "Milat",
    "page": "https://www.gazeteoku.com/gazeteler/milat-gazetesi-manseti",
-   "image": "https://i.gazeteoku.com/storage/files/images/2026/12/26/milat-2026-12-26-czdd.jpg",
-   "date": "2026-12-26",
+   "image": "https://i.gazeteoku.com/storage/files/images/2026/12/27/milat-2026-12-27-7ieu.jpg",
+   "date": "2026-12-27",
    "src": "gazeteoku"
   },
   {
    "name": "Milli Gazete",
    "page": "https://www.gazeteoku.com/gazeteler/milli-gazete-gazetesi-manseti",
-   "image": "https://i.gazeteoku.com/storage/files/images/2026/12/26/milli-gazete-2026-12-26-jfj1.jpg",
-   "date": "2026-12-26",
+   "image": "https://i.gazeteoku.com/storage/files/images/2026/12/27/milli-gazete-2026-12-27-xf6d.jpg",
+   "date": "2026-12-27",
    "src": "gazeteoku"
   },
   {
@@ -200,8 +200,8 @@
   {
    "name": "Yeni Asya",
    "page": "https://www.gazeteoku.com/gazeteler/yeni-asya-gazetesi-manseti",
-   "image": "https://i.gazeteoku.com/storage/files/images/2026/12/26/yeni-asya-2026-12-26-jkgb.jpg",
-   "date": "2026-12-26",
+   "image": "https://i.gazeteoku.com/storage/files/images/2026/12/27/yeni-asya-2026-12-27-mxa1.jpg",
+   "date": "2026-12-27",
    "src": "gazeteoku"
   },
   {
@@ -214,15 +214,15 @@
   {
    "name": "YeniBirlik",
    "page": "https://www.gazeteoku.com/gazeteler/yenibirlik-gazetesi-manseti",
-   "image": "https://i.gazeteoku.com/storage/files/images/2026/12/26/yenibirlik-2026-12-26-9voi.jpg",
-   "date": "2026-12-26",
+   "image": "https://i.gazeteoku.com/storage/files/images/2026/12/27/yenibirlik-2026-12-27-si7w.jpg",
+   "date": "2026-12-27",
    "src": "gazeteoku"
   },
   {
    "name": "Yeniçağ",
    "page": "https://www.gazeteoku.com/gazeteler/yenicag-gazetesi-manseti",
-   "image": "https://i.gazeteoku.com/storage/files/images/2026/12/26/yenicag-2026-12-26-9hr7.jpg",
-   "date": "2026-12-26",
+   "image": "https://i.gazeteoku.com/storage/files/images/2026/12/27/yenicag-2026-12-27-cbrf.jpg",
+   "date": "2026-12-27",
    "src": "gazeteoku"
   }
  ]
