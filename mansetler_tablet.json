@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T01:19+03:00",
+ "updated": "2026-12-27T04:21+03:00",
  "items": [
   {
    "name": "Agos",
@@ -11,8 +11,8 @@
   {
    "name": "Akşam",
    "page": "https://www.gazeteoku.com/gazeteler/aksam-gazetesi-manseti",
-   "image": "https://i.gazeteoku.com/storage/files/images/2026/12/26/aksam-2026-12-26-8eeh.jpg",
-   "date": "2026-12-26",
+   "image": "https://i.gazeteoku.com/storage/files/images/2026/12/27/aksam-2026-12-27-9zpk.jpg",
+   "date": "2026-12-27",
    "src": "gazeteoku"
   },
   {
@@ -32,8 +32,8 @@
   {
    "name": "Cumhuriyet",
    "page": "https://www.gazeteoku.com/gazeteler/cumhuriyet-gazetesi-manseti",
-   "image": "https://i.gazeteoku.com/storage/files/images/2026/12/26/cumhuriyet-2026-12-26-kxit.jpg",
-   "date": "2026-12-26",
+   "image": "https://i.gazeteoku.com/storage/files/images/2026/12/27/cumhuriyet-2026-12-27-j8ep.jpg",
+   "date": "2026-12-27",
    "src": "gazeteoku"
   },
   {
@@ -81,8 +81,8 @@
   {
    "name": "Hürriyet",
    "page": "https://www.gazeteoku.com/gazeteler/hurriyet-gazetesi-manseti",
-   "image": "https://i.gazeteoku.com/storage/files/images/2026/12/26/hurriyet-2026-12-26-dqqv.jpg",
-   "date": "2026-12-26",
+   "image": "https://i.gazeteoku.com/storage/files/images/2026/12/27/hurriyet-2026-12-27-qb2g.jpg",
+   "date": "2026-12-27",
    "src": "gazeteoku"
   },
   {
@@ -123,15 +123,15 @@
   {
    "name": "Milliyet",
    "page": "https://www.gazeteoku.com/gazeteler/milliyet-gazetesi-manseti",
-   "image": "https://i.gazeteoku.com/storage/files/images/2026/12/26/milliyet-2026-12-26-bs6o.jpg",
-   "date": "2026-12-26",
+   "image": "https://i.gazeteoku.com/storage/files/images/2026/12/27/milliyet-2026-12-27-wmyf.jpg",
+   "date": "2026-12-27",
    "src": "gazeteoku"
   },
   {
    "name": "Nefes",
    "page": "https://www.gazeteoku.com/gazeteler/nefes-gazetesi-manseti",
-   "image": "https://i.gazeteoku.com/storage/files/images/2026/12/26/nefes-2026-12-26-uacc.jpg",
-   "date": "2026-12-26",
+   "image": "https://i.gazeteoku.com/storage/files/images/2026/12/27/nefes-2026-12-27-d4y6.jpg",
+   "date": "2026-12-27",
    "src": "gazeteoku"
   },
   {
@@ -151,8 +151,8 @@
   {
    "name": "Sabah",
    "page": "https://www.gazeteoku.com/gazeteler/sabah-gazetesi-manseti",
-   "image": "https://i.gazeteoku.com/storage/files/images/2026/12/26/sabah-2026-12-26-usmk.jpg",
-   "date": "2026-12-26",
+   "image": "https://i.gazeteoku.com/storage/files/images/2026/12/27/sabah-2026-12-27-axg5.jpg",
+   "date": "2026-12-27",
    "src": "gazeteoku"
   },
   {
@@ -179,22 +179,22 @@
   {
    "name": "Türkgün",
    "page": "https://www.gazeteoku.com/gazeteler/turkgun-gazetesi-manseti",
-   "image": "https://i.gazeteoku.com/storage/files/images/2026/12/26/turkgun-2026-12-26-lwxx.jpg",
-   "date": "2026-12-26",
+   "image": "https://i.gazeteoku.com/storage/files/images/2026/12/27/turkgun-2026-12-27-ed8k.jpg",
+   "date": "2026-12-27",
    "src": "gazeteoku"
   },
   {
    "name": "Türkiye Gazetesi",
    "page": "https://www.gazeteoku.com/gazeteler/turkiye-gazetesi-gazetesi-manseti",
-   "image": "https://i.gazeteoku.com/storage/files/images/2026/12/26/turkiye-gazetesi-2026-12-26-jyqv.jpg",
-   "date": "2026-12-26",
+   "image": "https://i.gazeteoku.com/storage/files/images/2026/12/27/turkiye-gazetesi-2026-12-27-znqh.jpg",
+   "date": "2026-12-27",
    "src": "gazeteoku"
   },
   {
    "name": "Yeni Akit",
    "page": "https://www.gazeteoku.com/gazeteler/yeni-akit-gazetesi-manseti",
-   "image": "https://i.gazeteoku.com/storage/files/images/2026/12/26/yeni-akit-2026-12-26-tz9y.jpg",
-   "date": "2026-12-26",
+   "image": "https://i.gazeteoku.com/storage/files/images/2026/12/27/yeni-akit-2026-12-27-ykqy.jpg",
+   "date": "2026-12-27",
    "src": "gazeteoku"
   },
   {
@@ -207,8 +207,8 @@
   {
    "name": "Yeni Şafak",
    "page": "https://www.gazeteoku.com/gazeteler/yeni-safak-gazetesi-manseti",
-   "image": "https://i.gazeteoku.com/storage/files/images/2026/12/26/yeni-safak-2026-12-26-miwm.jpg",
-   "date": "2026-12-26",
+   "image": "https://i.gazeteoku.com/storage/files/images/2026/12/27/yeni-safak-2026-12-27-luc7.jpg",
+   "date": "2026-12-27",
    "src": "gazeteoku"
   },
   {
