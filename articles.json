@@ -1,12 +1,346 @@
 {
- "updated": "2026-12-29T17:00:21+00:00",
+ "updated": "2026-12-29T23:16:07+00:00",
  "articles": [
+  {
+   "title": "Savaş ABD topraklarına taşınır mı?",
+   "link": "https://www.aydinlik.com.tr/koseyazisi/savas-abd-topraklarina-tasinir-mi-605925",
+   "author": "İsmet Özçelik",
+   "date": "2026-12-30T00:01:00+03:00",
+   "photo": "https://img.aydinlik.com.tr/rcman/Cw100h100q95gc/file/aydinlik-bucket/2019/11/27/7784f227-8ed1-419d-8add-ef4564e1cdf3.jpg",
+   "source": "Aydınlık"
+  },
+  {
+   "title": "Webster’in kemikleri sızlar mı?",
+   "link": "https://www.aydinlik.com.tr/koseyazisi/websterin-kemikleri-sizlar-mi-605928",
+   "author": "Erdem İlker Mutlu",
+   "date": "2026-12-30T00:01:00+03:00",
+   "photo": "https://img.aydinlik.com.tr/rcman/Cw100h100q95gc/storage/files/images/2025/12/09/erdem-ilker-mutlu-nmzd.jpg",
+   "source": "Aydınlık"
+  },
+  {
+   "title": "Atatürk: Ya istiklal ya ölüm, Küba: Ya vatan ya ölüm",
+   "link": "https://www.aydinlik.com.tr/koseyazisi/ataturk-ya-istiklal-ya-olum-kuba-ya-vatan-ya-olum-605931",
+   "author": "Mehmet Yuva",
+   "date": "2026-12-30T00:01:00+03:00",
+   "photo": "https://img.aydinlik.com.tr/rcman/Cw100h100q95gc/storage/files/images/2022/02/09/mehmet-yuva-RrMb.jpg",
+   "source": "Aydınlık"
+  },
+  {
+   "title": "Latin Amerika’nın dört kelimelik destanı: Ya vatan ya ölüm!",
+   "link": "https://www.aydinlik.com.tr/koseyazisi/latin-amerikanin-dort-kelimelik-destani-ya-vatan-ya-olum-605932",
+   "author": "Gözen Esmer",
+   "date": "2026-12-30T00:01:00+03:00",
+   "photo": "https://img.aydinlik.com.tr/rcman/Cw100h100q95gc/storage/files/images/2022/02/09/gozen-esmer-vFqo.jpg",
+   "source": "Aydınlık"
+  },
+  {
+   "title": "Yıllıklar",
+   "link": "https://www.aydinlik.com.tr/koseyazisi/yilliklar-605933",
+   "author": "Burçak Evren",
+   "date": "2026-12-30T00:01:00+03:00",
+   "photo": "https://img.aydinlik.com.tr/rcman/Cw100h100q95gc/storage/files/images/2022/02/09/burcak-evren-8Sg8.jpg",
+   "source": "Aydınlık"
+  },
+  {
+   "title": "2026’nın voleybol bilançosu",
+   "link": "https://www.aydinlik.com.tr/koseyazisi/2026nin-voleybol-bilancosu-605934",
+   "author": "Savaş Eskigülek",
+   "date": "2026-12-30T00:01:00+03:00",
+   "photo": "https://img.aydinlik.com.tr/rcman/Cw100h100q95gc/storage/files/images/2022/09/16/savas-eskigulek-s27U.jpg",
+   "source": "Aydınlık"
+  },
+  {
+   "title": "Yapay zekanın ürettiği bir 'sanat eseri'ni beğenmek ayıp mı?",
+   "link": "https://www.haberturk.com/ozel-icerikler/kadir-kaymakci/3938756-yapay-zekanin-urettigi-bir-sanat-eseri-ni-begenmek-ayip-mi",
+   "author": "Kadir Kaymakci",
+   "date": "2026-12-29T23:16:07+00:00",
+   "photo": "https://im.haberturk.com/cdn/ozel-icerik-banner/kadir-kaymakci.png",
+   "derived": true,
+   "source": "Habertürk"
+  },
+  {
+   "title": "Soğuk Savaş'ın ortasında bir yazar",
+   "link": "https://www.haberturk.com/ozel-icerikler/mehmet-acar/3938801-soguk-savasin-ortasinda-bir-yazar",
+   "author": "Mehmet Acar",
+   "date": "2026-12-29T23:16:07+00:00",
+   "photo": "https://im.haberturk.com/cdn/ozel-icerik-banner/mehmet-acar.png",
+   "derived": true,
+   "source": "Habertürk"
+  },
+  {
+   "title": "Bir merhale değil, bir andır mutluluk",
+   "link": "https://www.haberturk.com/ozel-icerikler/muhsin-kizilkaya-2291/3938805-bir-merhale-degil-bir-andir-mutluluk",
+   "author": "Muhsin Kızılkaya",
+   "date": "2026-12-29T23:16:07+00:00",
+   "photo": "https://im.haberturk.com/cdn/ozel-icerik-banner/muhsin-kizilkaya.png",
+   "derived": true,
+   "source": "Habertürk"
+  },
+  {
+   "title": "Burhan Sönmez: Edirne’de, Silivri’de hapistekilerin taşıdığı ortak umudun, hem Türkler hem Kürtler için büyük bir güvence olduğuna inanıyorum",
+   "link": "https://t24.com.tr/yazarlar/murat-sabuncu/burhan-sonmez-edirnede-silivride-hapistekilerin-tasidigi-ortak-umudun-hem-turkler-hem-kurtler-icin-buyuk-bir-guvence-olduguna-inaniyorum,60538",
+   "author": "Murat Sabuncu",
+   "date": "2026-12-29T23:16:07+00:00",
+   "photo": "https://media-cdn.t24.com.tr/media/library/2023/10/1698325399775-sabuncu.jpg",
+   "source": "T24"
+  },
+  {
+   "title": "Fon vurgunu soruşturmasında yapılmayan 10 iş",
+   "link": "https://t24.com.tr/yazarlar/cigdem-toker/fon-vurgunu-sorusturmasinda-yapilmayan-10-is,60535",
+   "author": "Çiğdem Toker",
+   "date": "2026-12-29T23:16:07+00:00",
+   "photo": "https://media-cdn.t24.com.tr/media/library/2022/11/1669226781125-whats-app-image-2022-11-23-at-21.02",
+   "source": "T24"
+  },
+  {
+   "title": "Haymana’da öldürülen anne ve babanın çocuklarının yükünü kim taşıyacak?",
+   "link": "https://t24.com.tr/yazarlar/candan-yildiz/haymanada-oldurulen-anne-ve-babanin-cocuklarinin-yukunu-kim-tasiyacak,60532",
+   "author": "Candan Yıldız",
+   "date": "2026-12-29T23:16:07+00:00",
+   "photo": "https://media-cdn.t24.com.tr/media/library/2019/02/1549343993139-untitled-1.jpg",
+   "source": "T24"
+  },
+  {
+   "title": "Avrupa’yla palamarın çözüldüğü, Ortadoğu’ya çıpalanmanın güçlendiği bir yıl",
+   "link": "https://t24.com.tr/yazarlar/barcin-yinanc/avrupayla-palamarin-cozuldugu-ortadoguya-cipalanmanin-guclendigi-bir-yil,60533",
+   "author": "Barçın Yinanç",
+   "date": "2026-12-29T23:16:07+00:00",
+   "photo": "https://media-cdn.t24.com.tr/media/library/2020/12/1607102833290-barcin.jpg",
+   "source": "T24"
+  },
+  {
+   "title": "2026’nın ardından: Çin madalyonunun iki yüzü",
+   "link": "https://t24.com.tr/yazarlar/onur-turkmen/2026nin-ardindan-cin-madalyonunun-iki-yuzu,60525",
+   "author": "Onur Türkmen",
+   "date": "2026-12-29T23:16:07+00:00",
+   "photo": "https://media-cdn.t24.com.tr/media/library/2024/09/1727470421428-1727416491107-yeni-proje-7.jpg",
+   "source": "T24"
+  },
+  {
+   "title": "Edepsiz ittifakınız ablanıza sökmez, aç şunun sesini Rıfkı!",
+   "link": "https://t24.com.tr/yazarlar/selin-ongun/edepsiz-ittifakiniz-ablaniza-sokmez-ac-sunun-sesini-rifki,60539",
+   "author": "Selin Ongun",
+   "date": "2026-12-29T23:16:07+00:00",
+   "photo": "https://media-cdn.t24.com.tr/media/library/2026/12/bb9135fc-d199-484f-9478-e9ea85d00163.webp",
+   "source": "T24"
+  },
+  {
+   "title": "Santa Clara’nın 68 yıllık acısı: Bir eşkıyanın yeni macerası",
+   "link": "https://t24.com.tr/yazarlar/yalcin-dogan/santa-claranin-68-yillik-acisi-bir-eskiyanin-yeni-macerasi,60531",
+   "author": "Yalçın Doğan",
+   "date": "2026-12-29T23:16:07+00:00",
+   "photo": "https://media-cdn.t24.com.tr/media/authors/page/yalcin-dogan_482643783.jpg",
+   "source": "T24"
+  },
+  {
+   "title": "Pop YouTuber Sabahattin Hoca bu manasız karga fıkrasını kime anlattı?",
+   "link": "https://t24.com.tr/yazarlar/ertugrul-ozkok/pop-youtuber-sabahattin-hoca-bu-manasiz-karga-fikrasini-kime-anlatti,60537",
+   "author": "Ertuğrul Özkök",
+   "date": "2026-12-29T23:16:07+00:00",
+   "photo": "https://media-cdn.t24.com.tr/media/library/2026/08/7e9ecf35-a82f-4b18-a1fd-0c7db0ca86a1.webp",
+   "source": "T24"
+  },
+  {
+   "title": "Anneler devletten hasta çocuklarını geri istiyor!",
+   "link": "https://t24.com.tr/yazarlar/tugce-tatari/anneler-devletten-hasta-cocuklarini-geri-istiyor,60530",
+   "author": "Tuğçe Tatari",
+   "date": "2026-12-29T23:16:07+00:00",
+   "photo": "https://media-cdn.t24.com.tr/media/authors/page/tugce-tatari.jpg",
+   "source": "T24"
+  },
+  {
+   "title": "Şahane Hayat; her şeye rağmen",
+   "link": "https://t24.com.tr/yazarlar/ayse-acar/sahane-hayat-her-seye-ragmen,60529",
+   "author": "Ayşe Acar",
+   "date": "2026-12-29T23:16:07+00:00",
+   "photo": "https://media-cdn.t24.com.tr/media/library/2019/08/1566922838357-ayse-acar.jpg",
+   "source": "T24"
+  },
+  {
+   "title": "Vasıf Kortun: Bir şeylerin sonundayız; büyük kurumların sanatla hiç alakası yok, mal müzeleri var",
+   "link": "https://t24.com.tr/yazarlar/gulay-kazancioglu/vasif-kortun-bir-seylerin-sonundayiz-buyuk-kurumlarin-sanatla-hic-alakasi-yok-mal-muzeleri-var,60536",
+   "author": "Gülay Kazancıoğlu",
+   "date": "2026-12-29T23:16:07+00:00",
+   "photo": "https://media-cdn.t24.com.tr/media/library/2026/02/1770073093476-1765292266498-gulay-k.jpg",
+   "source": "T24"
+  },
+  {
+   "title": "Şirketler sorunları neden kişiselleştirir?",
+   "link": "https://t24.com.tr/yazarlar/tamer-yakut/sirketler-sorunlari-neden-kisisellestirir,60526",
+   "author": "Tamer Yakut",
+   "date": "2026-12-29T23:16:07+00:00",
+   "photo": "https://media-cdn.t24.com.tr/media/library/2026/07/ba431c4d-ccb2-4df0-9e86-098c0c64342f.webp",
+   "source": "T24"
+  },
+  {
+   "title": "Temsilci kitap",
+   "link": "https://t24.com.tr/yazarlar/necmiye-alpay/temsilci-kitap,60528",
+   "author": "Necmiye Alpay",
+   "date": "2026-12-29T23:16:07+00:00",
+   "photo": "https://media-cdn.t24.com.tr/media/library/2023/04/1681911943998-necmiye-alpay.jpeg",
+   "source": "T24"
+  },
+  {
+   "title": "Metin Keçeli’nin ardından, geciken bir yazı…",
+   "link": "https://t24.com.tr/yazarlar/asena-ozkan/metin-kecelinin-ardindan-geciken-bir-yazi,60534",
+   "author": "Asena Özkan",
+   "date": "2026-12-29T23:16:07+00:00",
+   "photo": "https://media-cdn.t24.com.tr/media/authors/page/asena-ozkan_861165931.jpg",
+   "source": "T24"
+  },
+  {
+   "title": "Aydan Çelik çiziyor…",
+   "link": "https://t24.com.tr/yazarlar/aydan-celilk/aydan-celik-ciziyor,38182",
+   "author": "Aydan Çelik",
+   "date": "2026-12-29T23:16:07+00:00",
+   "photo": "https://media-cdn.t24.com.tr/media/library/2023/02/1677596960777-whats-app-image-2023-02-28-at-16.22",
+   "source": "T24"
+  },
+  {
+   "title": "Danıştay’ın Kavcıoğlu kararı",
+   "link": "https://www.karar.com/yazarlar/taha-akyol/danistayin-kavcioglu-karari-1610382",
+   "author": "Taha Akyol",
+   "date": "2026-12-29T23:16:07+00:00",
+   "photo": "https://cdn.karar.com/author/86_s.jpg",
+   "source": "Karar"
+  },
+  {
+   "title": "Vurgunda kapatılan her dosya adaletin intiharı olur…",
+   "link": "https://www.karar.com/yazarlar/mehmet-ocaktan/vurgunda-kapatilan-her-dosya-adaletin-intihari-olur-1610381",
+   "author": "Mehmet Ocaktan",
+   "date": "2026-12-29T23:16:07+00:00",
+   "photo": "https://cdn.karar.com/author/2_s.jpg",
+   "source": "Karar"
+  },
+  {
+   "title": "Adam rahatsız",
+   "link": "https://www.karar.com/yazarlar/yusuf-ziya-comert/adam-rahatsiz-1610378",
+   "author": "Yusuf Ziya Cömert",
+   "date": "2026-12-29T23:16:07+00:00",
+   "photo": "https://cdn.karar.com/author/3_s.jpg",
+   "source": "Karar"
+  },
+  {
+   "title": "Ekonomi yeni yılda seçime hazır mı?",
+   "link": "https://www.karar.com/yazarlar/akif-beki/ekonomi-yeni-yilda-secime-hazir-mi-1610385",
+   "author": "Akif Beki",
+   "date": "2026-12-29T23:16:07+00:00",
+   "photo": "https://cdn.karar.com/author/69_s.jpg",
+   "source": "Karar"
+  },
+  {
+   "title": "Evini satan yoksullar",
+   "link": "https://www.karar.com/yazarlar/ibrahim-kahveci/evini-satan-yoksullar-1610379",
+   "author": "İbrahim Kahveci",
+   "date": "2026-12-29T23:16:07+00:00",
+   "photo": "https://cdn.karar.com/author/20_s.jpg",
+   "source": "Karar"
+  },
+  {
+   "title": "Yılın son büyük müdahalesi…",
+   "link": "https://www.karar.com/yazarlar/mensur-akgun/yilin-son-buyuk-mudahalesi-1610380",
+   "author": "Mensur Akgün",
+   "date": "2026-12-29T23:16:07+00:00",
+   "photo": "https://cdn.karar.com/author/7_s.jpg",
+   "source": "Karar"
+  },
+  {
+   "title": "“Emrolunduğun gibi dosdoğru ol”",
+   "link": "https://www.karar.com/yazarlar/mustafa-cagrici/emrolundugun-gibi-dosdogru-ol-1610383",
+   "author": "Mustafa Çağrıcı",
+   "date": "2026-12-29T23:16:07+00:00",
+   "photo": "https://cdn.karar.com/author/5_s.jpg",
+   "source": "Karar"
+  },
+  {
+   "title": "Ben hâlâ o günleri anarsam yaşıyorum...",
+   "link": "https://www.karar.com/yazarlar/taneray1/ben-hala-o-gunleri-anarsam-yasiyorum-1610386",
+   "author": "Taner Ay",
+   "date": "2026-12-29T23:16:07+00:00",
+   "photo": "https://cdn.karar.com/author/327_s.jpg",
+   "source": "Karar"
+  },
+  {
+   "title": "2027'nin fay hatları Türkiye'den geçiyor!",
+   "link": "https://www.karar.com/yazarlar/levent-isik/2027nin-fay-hatlari-turkiyeden-geciyor-1610376",
+   "author": "Levent Işık",
+   "date": "2026-12-29T23:16:07+00:00",
+   "photo": "https://cdn.karar.com/author/536_s.jpg",
+   "source": "Karar"
+  },
+  {
+   "title": "BİLSEM, özel yetenek ve sınavlarla kuşatılmış çocuklar",
+   "link": "https://www.karar.com/yazarlar/senol-kaluc/bilsem-ozel-yetenek-ve-sinavlarla-kusatilmis-cocuklar-1610384",
+   "author": "Şenol Kaluç",
+   "date": "2026-12-29T23:16:07+00:00",
+   "photo": "https://cdn.karar.com/author/9_s.jpg",
+   "source": "Karar"
+  },
+  {
+   "title": "Taraftar nereye gidiyor?",
+   "link": "https://www.karar.com/yazarlar/gokhan-akturk/spor-nereye-gidiyor-1610377",
+   "author": "Gökhan Aktürk",
+   "date": "2026-12-29T23:16:07+00:00",
+   "photo": "https://cdn.karar.com/author/88_s.jpg",
+   "source": "Karar"
+  },
+  {
+   "title": "İstanbul-New York: Kâr 20 bin dolar",
+   "link": "https://www.hurriyet.com.tr/yazarlar/ugur-cebeci/istanbul-new-york-kar-20-bin-dolar-43431309",
+   "author": "Uğur CEBECİ",
+   "date": "2026-12-29T23:02:19+00:00",
+   "photo": "https://image.hurimg.com/i/hurriyet/90/140x140/5a9fe6170f254433d4b337c2.jpg",
+   "source": "Hürriyet"
+  },
+  {
+   "title": "ABD’nin politik agorafobisi",
+   "link": "https://www.dunya.com/kose-yazisi/abdnin-politik-agorafobisi/852564",
+   "source": "Dünya",
+   "author": "Prof. Dr. Deniz Ülke Kaynak",
+   "date": "2026-12-29T22:44:52+00:00"
+  },
+  {
+   "title": "En alttakiler daha da yoksullaştı, konut bütçeyi ezdi",
+   "link": "https://www.dunya.com/kose-yazisi/en-alttakiler-daha-da-yoksullasti-konut-butceyi-ezdi/852566",
+   "source": "Dünya",
+   "author": "Naki Bakır",
+   "date": "2026-12-29T22:44:52+00:00"
+  },
+  {
+   "title": "Kim bu yapay zekâ?",
+   "link": "https://www.dunya.com/kose-yazisi/kim-bu-yapay-zeka/852582",
+   "source": "Dünya",
+   "author": "Talha Apak",
+   "date": "2026-12-29T22:44:52+00:00"
+  },
+  {
+   "title": "“Verimsiz 2026”dan alınan dersler, “Verimli 2027”ye vesile olur mu?",
+   "link": "https://www.dunya.com/kose-yazisi/verimsiz-2026dan-alinan-dersler-verimli-2027ye-vesile-olur-mu/852573",
+   "source": "Dünya",
+   "author": "Ferit Barış Parlak",
+   "date": "2026-12-29T22:44:52+00:00"
+  },
+  {
+   "title": "2026 ‘da Dünya ve Türkiye ekonomisine damga vuran 10 gelişme, 2027’ye devreden sorunlar",
+   "link": "https://www.dunya.com/kose-yazisi/2026-da-dunya-ve-turkiye-ekonomisine-damga-vuran-10-gelisme-2027ye-devreden-sorunlar/852570",
+   "source": "Dünya",
+   "author": "Şevket Sayılgan",
+   "date": "2026-12-29T22:44:52+00:00"
+  },
+  {
+   "title": "Ya barbarlık ya da…",
+   "link": "https://www.birgun.net/makale/ya-barbarlik-ya-da-754752",
+   "author": "Müslüm Gülhan",
+   "date": "2026-12-29T21:37:00+03:00",
+   "photo": "https://static.birgun.net/resim/profile/2023/12/22/muslum-gulhan.jpg",
+   "source": "BirGün"
+  },
   {
    "title": "Küba, 60 yıldır abluka vahşetinde",
    "link": "https://www.aydinlik.com.tr/koseyazisi/kuba-60-yildir-abluka-vahsetinde-605936",
    "author": "Akın Çavdarlı",
    "date": "2026-12-29T19:46:38+03:00",
-   "photo": "https://img.aydinlik.com.tr/rcman/Cw150h84q95gc/storage/files/images/2026/10/07/akin-cavdarli-1wg1-1-1280x720-yc21.jpg",
+   "photo": "https://img.aydinlik.com.tr/rcman/Cw100h100q95gc/storage/files/images/2025/07/03/akin-cavdarli-c78y.jpg",
    "source": "Aydınlık"
   },
   {
