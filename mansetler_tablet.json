@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T22:53+03:00",
+ "updated": "2026-12-31T01:55+03:00",
  "items": [
   {
    "name": "Agos",
@@ -11,22 +11,22 @@
   {
    "name": "Akşam",
    "page": "https://www.gazeteoku.com/gazeteler/aksam-gazetesi-manseti",
-   "image": "https://i.gazeteoku.com/storage/files/images/2026/12/30/aksam-2026-12-30-rhgt.jpg",
-   "date": "2026-12-30",
+   "image": "https://i.gazeteoku.com/storage/files/images/2026/12/31/aksam-2026-12-31-svm2.jpg",
+   "date": "2026-12-31",
    "src": "gazeteoku"
   },
   {
    "name": "Aydınlık Gazetesi",
    "page": "https://www.gazeteoku.com/gazeteler/aydinlik-gazetesi-gazetesi-manseti",
-   "image": "https://i.gazeteoku.com/storage/files/images/2026/12/30/aydinlik-gazetesi-2026-12-30-ldjh.jpg",
-   "date": "2026-12-30",
+   "image": "https://i.gazeteoku.com/storage/files/images/2026/12/31/aydinlik-gazetesi-2026-12-31-qjz4.jpg",
+   "date": "2026-12-31",
    "src": "gazeteoku"
   },
   {
    "name": "BirGün",
    "page": "https://www.gazeteoku.com/gazeteler/birgun-gazetesi-manseti",
-   "image": "https://i.gazeteoku.com/storage/files/images/2026/12/30/birgun-2026-12-30-v5t1.jpg",
-   "date": "2026-12-30",
+   "image": "https://i.gazeteoku.com/storage/files/images/2026/12/31/birgun-2026-12-31-fxn7.jpg",
+   "date": "2026-12-31",
    "src": "gazeteoku"
   },
   {
@@ -53,15 +53,15 @@
   {
    "name": "Dünya",
    "page": "https://www.gazeteoku.com/gazeteler/dunya-gazetesi-manseti",
-   "image": "https://i.gazeteoku.com/storage/files/images/2026/12/30/dunya-2026-12-30-vvof.jpg",
-   "date": "2026-12-30",
+   "image": "https://i.gazeteoku.com/storage/files/images/2026/12/31/dunya-2026-12-31-oknl.jpg",
+   "date": "2026-12-31",
    "src": "gazeteoku"
   },
   {
    "name": "Evrensel",
    "page": "https://www.gazeteoku.com/gazeteler/evrensel-gazetesi-manseti",
-   "image": "https://i.gazeteoku.com/storage/files/images/2026/12/30/evrensel-2026-12-30-ktod.jpg",
-   "date": "2026-12-30",
+   "image": "https://i.gazeteoku.com/storage/files/images/2026/12/31/evrensel-2026-12-31-gviv.jpg",
+   "date": "2026-12-31",
    "src": "gazeteoku"
   },
   {
@@ -95,8 +95,8 @@
   {
    "name": "Karar",
    "page": "https://www.gazeteoku.com/gazeteler/karar-gazetesi-manseti",
-   "image": "https://i.gazeteoku.com/storage/files/images/2026/12/30/karar-2026-12-30-oaay.jpg",
-   "date": "2026-12-30",
+   "image": "https://i.gazeteoku.com/storage/files/images/2026/12/31/karar-2026-12-31-zshx.jpg",
+   "date": "2026-12-31",
    "src": "gazeteoku"
   },
   {
@@ -109,15 +109,15 @@
   {
    "name": "Milat",
    "page": "https://www.gazeteoku.com/gazeteler/milat-gazetesi-manseti",
-   "image": "https://i.gazeteoku.com/storage/files/images/2026/12/30/milat-2026-12-30-rym9.jpg",
-   "date": "2026-12-30",
+   "image": "https://i.gazeteoku.com/storage/files/images/2026/12/31/milat-2026-12-31-gm1x.jpg",
+   "date": "2026-12-31",
    "src": "gazeteoku"
   },
   {
    "name": "Milli Gazete",
    "page": "https://www.gazeteoku.com/gazeteler/milli-gazete-gazetesi-manseti",
-   "image": "https://i.gazeteoku.com/storage/files/images/2026/12/30/milli-gazete-2026-12-30-3oeb.jpg",
-   "date": "2026-12-30",
+   "image": "https://i.gazeteoku.com/storage/files/images/2026/12/31/milli-gazete-2026-12-31-of6g.jpg",
+   "date": "2026-12-31",
    "src": "gazeteoku"
   },
   {
@@ -186,8 +186,8 @@
   {
    "name": "Türkiye Gazetesi",
    "page": "https://www.gazeteoku.com/gazeteler/turkiye-gazetesi-gazetesi-manseti",
-   "image": "https://i.gazeteoku.com/storage/files/images/2026/12/30/turkiye-gazetesi-2026-12-30-rhbe.jpg",
-   "date": "2026-12-30",
+   "image": "https://i.gazeteoku.com/storage/files/images/2026/12/31/turkiye-gazetesi-2026-12-31-ycot.jpg",
+   "date": "2026-12-31",
    "src": "gazeteoku"
   },
   {
@@ -200,8 +200,8 @@
   {
    "name": "Yeni Asya",
    "page": "https://www.gazeteoku.com/gazeteler/yeni-asya-gazetesi-manseti",
-   "image": "https://i.gazeteoku.com/storage/files/images/2026/12/30/yeni-asya-2026-12-30-vbio.jpg",
-   "date": "2026-12-30",
+   "image": "https://i.gazeteoku.com/storage/files/images/2026/12/31/yeni-asya-2026-12-31-veqe.jpg",
+   "date": "2026-12-31",
    "src": "gazeteoku"
   },
   {
@@ -214,15 +214,15 @@
   {
    "name": "YeniBirlik",
    "page": "https://www.gazeteoku.com/gazeteler/yenibirlik-gazetesi-manseti",
-   "image": "https://i.gazeteoku.com/storage/files/images/2026/12/30/yenibirlik-2026-12-30-xzdl.jpg",
-   "date": "2026-12-30",
+   "image": "https://i.gazeteoku.com/storage/files/images/2026/12/31/yenibirlik-2026-12-31-zarr.jpg",
+   "date": "2026-12-31",
    "src": "gazeteoku"
   },
   {
    "name": "Yeniçağ",
    "page": "https://www.gazeteoku.com/gazeteler/yenicag-gazetesi-manseti",
-   "image": "https://i.gazeteoku.com/storage/files/images/2026/12/30/yenicag-2026-12-30-yc0k.jpg",
-   "date": "2026-12-30",
+   "image": "https://i.gazeteoku.com/storage/files/images/2026/12/31/yenicag-2026-12-31-3cjd.jpg",
+   "date": "2026-12-31",
    "src": "gazeteoku"
   }
  ]
