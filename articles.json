@@ -1,6 +1,55 @@
 {
- "updated": "2027-01-01T05:57:55+00:00",
+ "updated": "2027-01-01T14:50:33+00:00",
  "articles": [
+  {
+   "title": "Aparat futbolun hukukla imtihanı",
+   "link": "https://www.birgun.net/makale/aparat-futbolun-hukukla-imtihani-755222",
+   "author": "Müslüm Gülhan",
+   "date": "2027-01-01T17:42:00+03:00",
+   "photo": "https://static.birgun.net/resim/profile/2023/12/22/muslum-gulhan.jpg",
+   "source": "BirGün"
+  },
+  {
+   "title": "2026'nın en iyi 20 filmi",
+   "link": "https://www.haberturk.com/ozel-icerikler/mehmet-acar/3939347-2026nin-en-iyi-20-filmi",
+   "author": "Mehmet Acar",
+   "date": "2027-01-01T14:50:33+00:00",
+   "photo": "https://im.haberturk.com/cdn/ozel-icerik-banner/mehmet-acar.png",
+   "derived": true,
+   "source": "Habertürk"
+  },
+  {
+   "title": "ABD emperyalizminin azgınlığı da son bulacaktır; nice geçmiş zorbalıklar gibi...",
+   "link": "https://m.star.com.tr/yazar/abd-emperyalizminin-azginligi-da-son-bulacaktir-nice-gecmis-zorbaliklar-gibi-yazi-2063649/",
+   "author": "Selahaddin E. ÇAKIRGİL",
+   "date": "2027-01-01T14:50:33+00:00",
+   "photo": "https://www.star.com.tr/_imgs/yazarlar2/162.png?v=1907.99",
+   "source": "Star"
+  },
+  {
+   "title": "Dünyayı yönetemeyenler",
+   "link": "https://m.star.com.tr/yazar/dunyayi-yonetemeyenler-yazi-2063648/",
+   "author": "Muhammed Ali Uçar",
+   "date": "2027-01-01T14:50:33+00:00",
+   "photo": "https://www.star.com.tr/_imgs/yazarlar2/203.png?v=1907.99",
+   "source": "Star"
+  },
+  {
+   "title": "Küba’nın stratejik madenleri ve ABD’yi korkutan jeostratejisi",
+   "link": "https://www.veryansintv.com/kose-yazisi/mustafa-ozgur-sancar/kubanin-stratejik-madenleri-ve-abdyi-korkutan-jeostratejisi",
+   "author": "Mustafa Özgür Sancar",
+   "date": "2027-01-01T14:50:33+00:00",
+   "photo": "https://cdn.veryansintv.com/2026/05/mustafa-ozgur-sancar-150x150.jpeg",
+   "source": "Veryansın TV"
+  },
+  {
+   "title": "Yeni bir yıl yeni bir kader inşası",
+   "link": "https://www.hurriyet.com.tr/yazarlar/nazan-nazligul/yeni-bir-yil-yeni-bir-kader-insasi-43434142",
+   "author": "Nazan Nazlıgül",
+   "date": "2027-01-01T06:38:32+00:00",
+   "photo": "https://image.hurimg.com/i/hurriyet/90/140x140/6b2e4ba6052c311acfb60efc.jpg",
+   "source": "Hürriyet"
+  },
   {
    "title": "Azgın kışlar içinde keskin baharlar...",
    "link": "https://www.sabah.com.tr/yazarlar/babaoglu/2027/01/01/azgin-kislar-icinde-keskin-baharlar",
@@ -464,6 +513,14 @@
    "source": "Ensonhaber"
   },
   {
+   "title": "Yeni yılda herkese bir mahlas",
+   "link": "https://www.hurriyet.com.tr/yazarlar/savas-ozbey/yeni-yilda-herkese-bir-mahlas-43434106",
+   "author": "Savaş ÖZBEY",
+   "date": "2027-01-01T05:57:21+00:00",
+   "photo": "https://image.hurimg.com/i/hurriyet/90/140x140/5a86c78418c7731c281986fd.jpg",
+   "source": "Hürriyet"
+  },
+  {
    "title": "Sağlıkta denetimden çok daha fazlası",
    "link": "https://www.birgun.net/makale/saglikta-denetimden-cok-daha-fazlasi-755137",
    "author": "Bayazıt İlhan",
@@ -540,6 +597,14 @@
    "photo": "https://img.nefes.com.tr/rcman/Cw122h122q95gc/storage/files/images/2024/12/05/nuray-babacan-ncdr.png",
    "source": "Nefes",
    "derived": true
+  },
+  {
+   "title": "Terörsüz 2027",
+   "link": "https://www.birgun.net/makale/terorsuz-2027-755180",
+   "author": "Zafer Arapkirli",
+   "date": "2027-01-01T05:00:00+03:00",
+   "photo": "https://static.birgun.net/resim/yazar-profil/2022/01/28/zafer-arapkirli-963-4.jpg",
+   "source": "BirGün"
   },
   {
    "title": "Yeni yılda birbirimizin umudu olabilir miyiz?",
@@ -929,6 +994,14 @@
    "title": "Arabaya el sallamayan çocuk",
    "link": "https://gazeteoksijen.com/yazarlar/hulya-celik/arabaya-el-sallamayan-cocuk-301450",
    "author": "Hülya Çelik",
+   "date": "2027-01-01T04:30:00+03:00",
+   "source": "Oksijen",
+   "derived": true
+  },
+  {
+   "title": "Otomotivin geleceği Las Vegas’ta!",
+   "link": "https://gazeteoksijen.com/yazarlar/emre-ozpeynirci/otomotivin-gelecegi-las-vegasta-301472",
+   "author": "Emre Özpeynirci",
    "date": "2027-01-01T04:30:00+03:00",
    "source": "Oksijen",
    "derived": true
